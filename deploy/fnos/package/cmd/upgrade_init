@@ -1,0 +1,7 @@
+#!/bin/bash
+# 升级前：数据目录与代码分离，无需迁移；仅确认目录存在。
+
+DATA_DIR="${TRIM_PKGVAR:-/var/apps/${TRIM_APPNAME:-nasnotes}/var}"
+mkdir -p "$DATA_DIR" 2>/dev/null || true
+
+exit 0

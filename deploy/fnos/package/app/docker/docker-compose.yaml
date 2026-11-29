@@ -1,0 +1,29 @@
+# 轻签（nas-notes）飞牛应用编排
+#
+# 由飞牛应用中心按 config/resource 的 docker-project 声明执行。
+# 镜像标签由 deploy/fnos/build-fpk.sh 在打包时按 manifest.version 注入
+# （__VERSION__ → 实际版本号），保证升级时 compose 一定重建镜像而不是复用旧层。
+services:
+  nasnotes:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: "nasnotes:__VERSION__"
+    container_name: nasnotes
+    restart: unless-stopped
+    ports:
+      # 宿主端口取 manifest.service_port（应用中心注入 TRIM_SERVICE_PORT）。
+      - "${TRIM_SERVICE_PORT:-18080}:8080"
+    environment:
+      PORT: "8080"
+      DATA_DIR: "/data"
+      TZ: "Asia/Shanghai"
+    volumes:
+      # 数据放在应用自身的 var 目录（/var/apps/nasnotes/var），随应用升级保留。
+      - "${TRIM_PKGVAR:-/var/apps/nasnotes/var}:/data"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/api/health', timeout=2)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s

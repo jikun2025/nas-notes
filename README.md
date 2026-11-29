@@ -84,6 +84,8 @@ https://ghfast.top/https://github.com/jikun2025/nas-notes/releases/download/v3.2
 
 飞牛 NAS 用户也可以使用图形界面：Docker → Compose → 新增项目 → 项目路径选择该目录 → 创建项目。
 
+**飞牛应用中心（`.fpk`）**：仓库已带一套应用包工程（`deploy/fnos/`），打包后可在飞牛应用中心「手动安装」直接装成桌面应用，端口 18080、数据在 `/var/apps/nasnotes/var`，与上面的 compose 部署互不冲突。构建与安装步骤见 [`deploy/fnos/README.md`](deploy/fnos/README.md)。
+
 **升级已有部署**：`server.py` 是打进镜像的（不是挂载），所以每次升级都要 `docker compose build && docker compose up -d`；只重建容器不会换代码。升级前先备份 `data/notes.db`。从 v2.5 及更早升到 v2.6 时，服务端会就地为 `notes` 表补 `rev` 列并回填历史条目，数据与 `vault` 不受影响；客户端（浏览器 PWA 强刷 / 手机换 APK）可以晚一步升级，老客户端不带 `since` 时服务端仍按全量返回。
 
 ### 手机端（安卓）

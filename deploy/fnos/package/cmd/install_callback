@@ -1,0 +1,15 @@
+#!/bin/bash
+# 安装后：准备数据目录（数据库与附件都在这里，随应用升级保留）。
+# 该脚本可能被重复执行，必须可重入。
+
+DATA_DIR="${TRIM_PKGVAR:-/var/apps/${TRIM_APPNAME:-nasnotes}/var}"
+
+if ! mkdir -p "$DATA_DIR" 2>/dev/null; then
+    echo "无法创建数据目录 ${DATA_DIR}，请检查存储空间权限。" > "$TRIM_TEMP_LOGFILE"
+    exit 1
+fi
+
+# 数据库内含加密后的笔记，仅允许应用自身访问。
+chmod 700 "$DATA_DIR" 2>/dev/null || true
+
+exit 0

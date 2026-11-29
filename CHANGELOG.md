@@ -3,6 +3,17 @@
 轻签（NasNotes）的本地版本史。每个版本对应一次提交，并在 git 里打了同名附注标签（`git tag -n` 可看摘要）。
 APK 的 `versionCode` / `versionName` 与此处版本号同步；PWA 只需强刷让 Service Worker 换缓存。
 
+## 新增：飞牛应用包（deploy/fnos）— 2026-11-29
+
+给 NAS 端加了一条「飞牛应用商城」交付形态，不改动应用自身的版本与代码。
+
+- **包结构**：`deploy/fnos/package/` 是 `fnpack` 的标准 Docker 应用骨架（`manifest`、`config/{privilege,resource}`、`cmd/*`、`wizard/{install,uninstall}`、`app/ui`、`app/docker`）；`build-fpk.sh` 在打包时把仓库的 `server.py` 与 `static/` 复制进 `app/docker/src/`，包内代码与仓库同版本，不重复入库。
+- **运行形态**：`app/docker/docker-compose.yaml` 单服务、`build: .` + 版本化镜像标签（`nasnotes:<version>`，打包时注入，保证升级一定重建）、宿主端口取 `TRIM_SERVICE_PORT`（18080）、数据挂 `TRIM_PKGVAR`（`/var/apps/nasnotes/var`）。`cmd/main` 只做 `docker inspect nasnotes` 的运行状态判断，启停交给应用中心。
+- **入口**：`type=url` + `protocol=http` + `port=18080`。不用 `iframe`——飞牛桌面本身走 HTTPS，内嵌 http 页面会被判混合内容；设备上现装的第三方 Docker 应用（FlatNas）同样是这套写法。
+- **实测**（设备 x86_64 / fnOS，`appcenter-cli install-fpk` + `start/stop`）：安装成功、容器 `nasnotes:3.2.1` healthy、`/api/health` 与首页 200、数据落在 `/vol1/@appdata/nasnotes/notes.db`、启停与状态显示均正常。
+- **签名**：`fnpack` 1.3.3 起强制开发者证书（自签会被判 `Invalid certificate`），本包当前用 1.2.3 打包；上架前需换成飞牛开发者平台签发的证书重打，脚本用 `FNPACK=` 切换即可。
+- 构建脚本内含必填文件、JSON、shell 语法与「包内不得含内网地址」四道自检。
+
 ## v3.2.1 — 2026-11-28
 
 线上事故修复：NAS 网页版把设置面板排到了正文末尾，要滚到最下面才看得见，且像是「关不掉」。

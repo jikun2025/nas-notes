@@ -1,0 +1,15 @@
+#!/bin/bash
+# 安装前检查：运行环境必须提供 Docker。
+# 失败信息会通过 TRIM_TEMP_LOGFILE 展示给用户。
+
+if ! command -v docker >/dev/null 2>&1; then
+    echo "未检测到 Docker 运行环境，无法安装轻签。请先在应用中心确认 Docker 服务可用。" > "$TRIM_TEMP_LOGFILE"
+    exit 1
+fi
+
+if [ -n "${TRIM_SERVICE_PORT:-}" ] && ! [ "$TRIM_SERVICE_PORT" -ge 1 ] 2>/dev/null; then
+    echo "服务端口 ${TRIM_SERVICE_PORT} 无效。" > "$TRIM_TEMP_LOGFILE"
+    exit 1
+fi
+
+exit 0

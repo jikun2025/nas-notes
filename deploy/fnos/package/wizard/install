@@ -1,0 +1,38 @@
+[
+  {
+    "stepTitle": "安装说明",
+    "items": [
+      {
+        "type": "tips",
+        "helpText": "轻签会在本机以随机密钥加密全部笔记后再写入磁盘，服务端与备份文件中只保存密文。首次打开请使用默认账户 <strong>admin / admin</strong> 登录，并在「设置 → 账户」中立即修改账户口令与本机口令。"
+      },
+      {
+        "type": "tips",
+        "helpText": "数据保存在应用目录 /var/apps/nasnotes/var 下，应用升级会保留该目录。卸载应用会一并清除，需要保留时请先备份此目录。"
+      },
+      {
+        "type": "tips",
+        "helpText": "应用默认使用宿主机端口 <strong>18080</strong>。若该端口已被占用，安装会中断，请先释放端口后重试。"
+      },
+      {
+        "type": "tips",
+        "helpText": "首次启动需要在本机构建运行镜像（基础镜像 python:3.13-alpine），网络较慢时可能等待数分钟，请耐心等待再打开应用。"
+      },
+      {
+        "type": "tips",
+        "helpText": "轻签是自托管应用：数据与口令均由本机保管，官方不提供找回服务，请自行做好备份与口令记录。"
+      },
+      {
+        "type": "switch",
+        "field": "wizard_notice_acknowledged",
+        "label": "我已阅读并了解上述说明",
+        "rules": [
+          {
+            "required": true,
+            "message": "请先确认已阅读安装说明"
+          }
+        ]
+      }
+    ]
+  }
+]

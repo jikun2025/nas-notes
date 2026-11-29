@@ -1,0 +1,9 @@
+#!/bin/bash
+# 升级后：新版镜像标签与旧版不同，compose 会在下次启动时重建镜像。
+# 这里清理旧版本镜像，避免长期占用空间（失败不影响升级结果）。
+
+if [ -n "${TRIM_OLD_APPVER:-}" ] && [ "$TRIM_OLD_APPVER" != "${TRIM_APPVER:-}" ]; then
+    docker image rm "nasnotes:${TRIM_OLD_APPVER}" >/dev/null 2>&1 || true
+fi
+
+exit 0
