@@ -74,17 +74,30 @@ bash deploy/fnos/build-fpk.sh
 
 ## 打包工具与签名
 
-- `fnpack` 1.3.3 起打包必须配置开发者证书（`fnpack cert import -key … -crt …`），
-  自行 `openssl` 生成的证书会被判 `Invalid certificate`；正式签名证书需在飞牛开发者平台申请。
-- 本包当前用 `fnpack` 1.2.3 打包（不校验证书），供本地安装测试与自用分发；
-  提交应用商店前需换成带官方开发者证书的 1.3.x 重新打包，`build-fpk.sh` 用
-  `FNPACK=/path/to/fnpack` 即可切换，无需改包内容。
+- `fnpack` 1.3.3 实测签名能力（`fnpack cert --help` / `fnpack build --help`）：
+  - `fnpack cert status` —— 查看证书状态（未配置时显示 `Key: missing / Cert: missing`）；
+  - `fnpack cert import -key ./developer.key -crt ./developer.crt` —— 导入开发者平台签发的证书；
+  - `fnpack build --key ./developer.key --cert ./developer.crt` —— 打包时直接指定签名（不带参则用已导入证书）；
+  - `fnpack build --nosign` —— 跳过签名，**仅本地调试**，提审包不可用。
+- 自行 `openssl` 生成的证书会被判 `Invalid certificate`；正式签名证书必须在
+  飞牛开发者平台（developer.fnnas.com）注册开发者后申请。
+- 本仓库当前 `dist/*.fpk` 用 `fnpack` 1.2.x 打包（不校验证书），供本地安装测试与自用分发；
+  提审前用 1.3.3 + 正式证书重打：
+  `FNPACK=/tmp/fnpack133 FNPACK_KEY=~/fnos-cert/developer.key FNPACK_CERT=~/fnos-cert/developer.crt bash deploy/fnos/build-fpk.sh`
 - 私钥不入库：证书与私钥只放在打包机本地（如 `~/fnos-cert/`）。
 
-## 上架提交要点
+## 上架提交流程（2025-12 实测通道）
 
-- 交付物就是 `.fpk`（不是 zip），由 `fnpack build` 产出，勿手工改包。
-- `manifest` 的 `appname`（nasnotes）、`desktop_applaunchname` 与入口 ID 前缀必须一致。
-- 图标：`ICON.PNG` 64×64、`ICON_256.PNG` 256×256、`app/ui/images/icon_64|256.png`。
-- 包内不得出现内网地址、自签证书、私钥；构建脚本已做守门。
-- 说明文档、隐私说明随 `LICENSE` 一起展示，提审时另附功能说明与截图。
+开发者后台自助上线尚未开放，官方文档（quick-started/publish-application）给的是人工通道：
+
+1. **注册开发者**：developer.fnnas.com 首页「注册成为开发者」。
+2. **申请证书**：开发者平台签发 `developer.key` / `developer.crt`（仅下载一次，妥善备份）。
+3. **重打签名包**：按上节命令用 1.3.3 重新 `build`，产物即提审交付物（`.fpk`，勿手工改包）。
+4. **提交审核**：fnos 官网右上角「关注飞牛」→ 加入粉丝微信群 → 联系社区主理人进
+   「应用中心开发者先锋交流群」→ 按工作人员指引提交：应用信息（名称/简介/分类/图标/截图）
+   + `.fpk` + 测试材料。截图必须是真实界面（见 `dist/store-submission/`）。
+5. `os_min_version` / `os_max_version` 按**实测过的 fnOS 版本**填写，不要声明超出真实支持范围。
+
+提审材料组装目录：`dist/store-submission/`（fpk + 图标 + shots 截图 + 提交说明.md + SHA256SUMS.txt），
+打包为 `dist/nas-notes-fnos-store-v<version>.zip` 交付群内/后台。
+截图可由 `node tools/shoot_store.js <干净实例地址> dist/store-submission/shots` 重新生成。

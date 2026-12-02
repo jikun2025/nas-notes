@@ -10,6 +10,9 @@
 #
 # 可选环境变量：
 #   FNPACK=/path/to/fnpack   指定 fnpack 路径
+#   FNPACK_KEY=...           开发者私钥（fnpack 1.3.x 签名用；不配则用已导入的证书）
+#   FNPACK_CERT=...          开发者证书（同上）
+#   FNPACK_NOSIGN=1          跳过签名（仅本地调试，fnpack 1.3.x）
 #   DIST_DIR=...             产物输出目录（默认 <repo>/dist）
 #   BUILD_DIR=...            中间目录（默认 <repo>/.tmp/fnos-build）
 
@@ -84,9 +87,21 @@ if grep -rEn '(^|[^0-9])(10\.[0-9]+\.[0-9]+\.[0-9]+|192\.168\.[0-9]+\.[0-9]+|172
     die "包内检测到内网地址，请清理后重试"
 fi
 
-# 6) 打包
+# 6) 打包（fnpack 1.3.x 支持签名；1.2.x 忽略这些参数也无害）
 cd "$WORK"
-"$FNPACK" build
+SIGN_ARGS=()
+if [ "${FNPACK_NOSIGN:-0}" = "1" ]; then
+    SIGN_ARGS+=(--nosign)
+    echo "[fnos] 签名：--nosign（仅本地调试，提审包不可用）"
+elif [ -n "${FNPACK_KEY:-}" ] && [ -n "${FNPACK_CERT:-}" ]; then
+    [ -f "$FNPACK_KEY" ] || die "找不到私钥：$FNPACK_KEY"
+    [ -f "$FNPACK_CERT" ] || die "找不到证书：$FNPACK_CERT"
+    SIGN_ARGS+=(--key "$FNPACK_KEY" --cert "$FNPACK_CERT")
+    echo "[fnos] 签名：--key/--cert（提审用正式开发者证书）"
+else
+    echo "[fnos] 签名：沿用 fnpack 已导入的证书（先执行 fnpack cert import -key … -crt …）"
+fi
+"$FNPACK" build "${SIGN_ARGS[@]}"
 FPK_SRC="$(ls -1 *.fpk 2>/dev/null | head -n 1 || true)"
 [ -n "$FPK_SRC" ] || die "fnpack 未产出 .fpk"
 
