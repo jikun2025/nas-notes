@@ -132,6 +132,7 @@ const els = {
   bodyInput: document.getElementById('bodyInput'),
   richPane: document.getElementById('richPane'),
   richEditor: document.getElementById('richEditor'),
+  searchHighlight: document.getElementById('searchHighlight'),
   mdToolbar: document.getElementById('mdToolbar'),
   mdPreview: document.getElementById('mdPreview'),
   folderRow: document.querySelector('.folder-row'),
@@ -285,6 +286,9 @@ function applyViewMode(next, persist = true) {
   if (viewMode === 'rich') renderRich();
   if (viewMode === 'source') autoGrowBody();
   if (viewMode === 'split' || viewMode === 'view') renderPreview();
+  // 切换视图后正文 DOM 重建，覆盖层需按新视图重新定位（没有搜索状态时内部早退）
+  if (searchState.id) scheduleSearchHighlight();
+  else if (els.searchHighlight) els.searchHighlight.innerHTML = '';
   if (persist) localStorage.setItem('nn-view-mode', viewMode);
   syncHeadingSelect();
   updateCounters();
@@ -406,9 +410,34 @@ function normalizePlain(plain) {
 function highlight(value, query) {
   const text = String(value || '');
   if (!query) return esc(text);
-  const index = text.toLowerCase().indexOf(query);
-  if (index < 0) return esc(text);
-  return esc(text.slice(0, index)) + '<mark>' + esc(text.slice(index, index + query.length)) + '</mark>' + esc(text.slice(index + query.length));
+  // 全局高亮：所有出现位置都标记出来（旧版只标第一处，搜常见词时看不到其余命中）
+  const lower = text.toLowerCase();
+  let out = '';
+  let cursor = 0;
+  let index = lower.indexOf(query);
+  while (index >= 0) {
+    out += esc(text.slice(cursor, index)) + '<mark>' + esc(text.slice(index, index + query.length)) + '</mark>';
+    cursor = index + query.length;
+    index = lower.indexOf(query, cursor);
+  }
+  return out + esc(text.slice(cursor));
+}
+
+// 列表摘要：搜索时以「首个命中位置」为中心截取上下文片段，而不是从头截 80 字——
+// 关键字在正文中段时旧版会把它整个切掉，用户看不到命中点。
+function listSnippet(text, query) {
+  const full = String(text || '');
+  if (!query) return (full.slice(0, 80) || '（空便签）');
+  const lower = full.toLowerCase();
+  const index = lower.indexOf(query);
+  if (index < 0) return (full.slice(0, 80) || '（空便签）');
+  const pad = 24;
+  const start = Math.max(0, index - pad);
+  const end = Math.min(full.length, index + query.length + pad);
+  let snippet = full.slice(start, end);
+  if (start > 0) snippet = '…' + snippet;
+  if (end < full.length) snippet += '…';
+  return snippet;
 }
 
 function formatTime(iso) {
@@ -1781,6 +1810,7 @@ async function clearLocalNotes() {
   notesCache.clear();
   plainCache.clear();
   if (noteIndex) noteIndex.clear();
+  clearSearchHighlightState();
   await resetSyncCursor();
   for (const store of [STORE_NOTES, STORE_OUT]) {
     try {
@@ -2117,6 +2147,7 @@ async function lockApp() {
   els.bodyInput.value = '';
   els.mdPreview.innerHTML = '';
   if (els.richEditor) els.richEditor.innerHTML = '';
+  clearSearchHighlightState();
   applyViewMode('rich', false);
   els.attachmentList.innerHTML = '';
   els.attachCount.textContent = '';
@@ -2927,7 +2958,7 @@ function noteItemHTML(item, query) {
   const images = inlineImageCount(item.plain);
   const audios = (item.plain.attachments || []).filter((att) => att.kind === 'audio').length;
   const attachmentHint = (images ? ` 🖼${images}` : '') + (audios ? ` 🎤${audios}` : '');
-  const snippet = ((item.text || bodyText(item.plain)).slice(0, 80) || '（空便签）') + attachmentHint;
+  const snippet = listSnippet(item.text || bodyText(item.plain), query) + attachmentHint;
   return '<button class="note-item' + (item.note.id === currentId ? ' active' : '') +
     '" type="button" data-id="' + esc(item.note.id) + '">' +
     '<div class="item-title">' + highlight(item.plain.title || '（无标题）', query) + '</div>' +
@@ -3013,6 +3044,8 @@ function renderPreview() {
   const plain = plainCache.get(currentId);
   if (!plain) { els.mdPreview.innerHTML = ''; return; }
   els.mdPreview.innerHTML = NN_MD.render(plain.body || '', imageAttachmentsOf(plain));
+  // 注意：这里不调度搜索高亮——编辑期间正文 DOM 每 180ms 重建一次，
+  // 每次重建都重套覆盖层会闪且浪费；高亮只在视图切换/选便签/编辑停顿后恢复。
 }
 
 // ---------- 富文本编辑（对标 Joplin 移动端「富文本」模式） ----------
@@ -3034,6 +3067,8 @@ function renderRich() {
   richCachedMd = plain ? (plain.body || '') : '';
   richDirty = false;
   updateRichPlaceholder();
+  // 注意：这里不调度搜索高亮——富文本每次按键都会整区重建，高频重套
+  // 覆盖层会闪烁且浪费；高亮只在视图切换/选便签/编辑停顿后恢复。
 }
 
 function updateRichPlaceholder() {
@@ -3108,6 +3143,164 @@ function renderEditor() {
   }
   updateEditorMeta();
   requestAnimationFrame(updateToolbarScrollState);
+  // 编辑区整体重建后覆盖层几何失效，重新套一遍（没有搜索词时内部直接清空）
+  if (searchState.id) scheduleSearchHighlight();
+  else if (els.searchHighlight) els.searchHighlight.innerHTML = '';
+}
+
+// ---------- 搜索定位与正文高亮 ----------
+// 点搜索结果打开便签后，把关键字在当前视图里全部高亮出来，并把滚动定位到
+// 第一个命中处。实现约束：
+//   - 正文高亮走 #searchHighlight 覆盖层（克隆副本），绝不碰 #richEditor 本体，
+//     contenteditable 编辑态与 html2md 序列化都不受影响；
+//   - 覆盖层挂到 .editor-page（position:relative），克隆内容按宿主 getBoundingClientRect
+//     对齐到视口，rich/split/view 三种视图通用，几何永不漂移；
+//   - 跨行内格式（**粗**、代码等）的命中用 Range 把文本节点拆段高亮；
+//   - 用户编辑当前便签时覆盖层先隐藏（保留状态），编辑停顿/保存/视图切换后恢复。
+const searchState = { id: '', query: '', first: null };
+let searchHighlightTimer = 0;
+
+function activeSearchQuery() {
+  return (els.searchInput.value || '').trim().toLowerCase();
+}
+
+// 渲染后刷新覆盖层：有搜索词且正打开搜索命中的便签时才重新定位高亮
+function scheduleSearchHighlight(delay) {
+  if (!searchState.id) return;
+  clearTimeout(searchHighlightTimer);
+  searchHighlightTimer = setTimeout(() => {
+    searchHighlightTimer = 0;
+    renderSearchHighlight();
+  }, delay || 0);
+}
+
+function clearSearchHighlightState() {
+  clearTimeout(searchHighlightTimer);
+  searchHighlightTimer = 0;
+  searchState.id = '';
+  searchState.query = '';
+  searchState.first = null;
+  if (els.searchHighlight) {
+    els.searchHighlight.innerHTML = '';
+    els.searchHighlight.style.display = 'none';
+  }
+}
+
+// 当前视图的正文宿主：rich → 编辑区本体，split/view → 预览区；source 无宿主
+function highlightHostNode() {
+  if (viewMode === 'rich') return els.richEditor;
+  if (viewMode === 'split' || viewMode === 'view') return els.mdPreview;
+  return null;
+}
+
+// 源码模式：textarea 无法插标记，只做滚动定位到命中行（无视觉高亮）
+function scrollSourceToQuery(query) {
+  const value = String(els.bodyInput.value || '');
+  const index = value.toLowerCase().indexOf(query);
+  if (index < 0) return;
+  const line = value.slice(0, index).split('\n').length;
+  const lineHeight = parseFloat(getComputedStyle(els.bodyInput).lineHeight) || 20;
+  const taTop = els.bodyInput.getBoundingClientRect().top - els.editorScroll.getBoundingClientRect().top;
+  els.editorScroll.scrollTop += Math.max(0, taTop + (line - 2) * lineHeight);
+}
+
+function renderSearchHighlight() {
+  if (!els.searchHighlight) return;
+  const host = highlightHostNode();
+  const plain = searchState.id && plainCache.get(searchState.id);
+  if (!host || !plain) {
+    if (viewMode === 'source') scrollSourceToQuery(searchState.query);
+    els.searchHighlight.innerHTML = '';
+    els.searchHighlight.style.display = 'none';
+    return;
+  }
+  const query = searchState.query;
+  if (!query) { clearSearchHighlightState(); return; }
+
+  // 克隆渲染结果到覆盖层：只改克隆，不动编辑区/预览区本体
+  const clone = host.cloneNode(true);
+  clone.querySelectorAll('input').forEach((node) => node.setAttribute('disabled', 'disabled'));
+  if (clone.hasAttribute('contenteditable')) {
+    clone.removeAttribute('contenteditable');
+    clone.classList.add('hl-readonly');
+  }
+  clone.setAttribute('aria-hidden', 'true');
+  clone.style.position = 'absolute';
+
+  const layer = els.searchHighlight;
+  layer.innerHTML = '';
+  layer.appendChild(clone);
+  layer.style.display = 'block';
+
+  // 克隆直接成为宿主的绝对定位替身：覆盖层挂在 .editor-page（position:relative），
+  // 所以必须用「宿主相对定位父级」的偏移，而不是视口坐标——
+  // 视口坐标在 editor-page 有 margin/padding 时会整体错位（右侧偏移）。
+  const hostRect = host.getBoundingClientRect();
+  const pageRect = els.searchHighlight.parentElement.getBoundingClientRect();
+  clone.style.left = (hostRect.left - pageRect.left) + 'px';
+  clone.style.top = (hostRect.top - pageRect.top) + 'px';
+  clone.style.width = hostRect.width + 'px';
+
+  const result = highlightTextInNode(clone, query);
+  searchState.first = result.first;
+  if (!result.first) return;
+  const top = result.first.getBoundingClientRect().top - els.editorScroll.getBoundingClientRect().top;
+  els.editorScroll.scrollTop += top - els.editorScroll.clientHeight * 0.35;
+  result.first.classList.add('search-hit-first');
+}
+
+// 在容器内对文本节点做大小写不敏感高亮，返回首个命中元素（供定位滚动）。
+// 跨行内格式的命中（如 **加密** 里搜「加密」）用 Range 把节点拆成多段分别包标记。
+// 返回命中总数与首个命中元素；命中为 0 时计数为 0。
+function highlightTextInNode(root, query) {
+  let first = null;
+  let count = 0;
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+    acceptNode(node) {
+      if (!node.nodeValue) return NodeFilter.FILTER_REJECT;
+      const parent = node.parentNode;
+      if (!parent) return NodeFilter.FILTER_REJECT;
+      const tag = parent.tagName || '';
+      // input/select/textarea 不参与；复选框等已禁用，跳过即可
+      if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_ACCEPT;
+    }
+  });
+  const texts = [];
+  let node;
+  while ((node = walker.nextNode())) texts.push(node);
+  const lower = query.toLowerCase();
+  for (const textNode of texts) {
+    const value = String(textNode.nodeValue || '');
+    let index = value.toLowerCase().indexOf(lower);
+    while (index >= 0) {
+      const mark = wrapTextNodeRange(textNode, index, index + query.length);
+      if (mark) {
+        count += 1;
+        if (!first) first = mark;
+      }
+      index = value.toLowerCase().indexOf(lower, index + query.length);
+    }
+  }
+  return { first, count };
+}
+
+// 用 Range 把 [start, end) 从文本节点里拆出来并包一层 <mark>。
+// 返回新插入的 mark 元素；失败返回 null。
+function wrapTextNodeRange(textNode, start, end) {
+  const parent = textNode.parentNode;
+  if (!parent) return null;
+  try {
+    const range = document.createRange();
+    range.setStart(textNode, start);
+    range.setEnd(textNode, end);
+    const mark = document.createElement('mark');
+    mark.className = 'search-hit';
+    range.surroundContents(mark);
+    return mark;
+  } catch (error) {
+    return null;
+  }
 }
 
 function selectNote(id) {
@@ -3120,7 +3313,32 @@ function selectNote(id) {
   // 换便签回到顶部，固定条上的投影也跟着复位
   if (els.editorScroll) els.editorScroll.scrollTop = 0;
   updateEditorStuck();
+  // 有搜索词且这条便签命中时，打开即把关键字高亮出来并定位到首个命中处
+  const query = activeSearchQuery();
+  if (query) {
+    const plain = plainCache.get(id);
+    if (plain && noteMatchesSearch(plain, query)) {
+      searchState.id = id;
+      searchState.query = query;
+      scheduleSearchHighlight(80);
+    } else {
+      clearSearchHighlightState();
+    }
+  } else {
+    clearSearchHighlightState();
+  }
   els.titleInput.focus();
+}
+
+// 与列表精确判定保持一致的便签命中检查（标题 / 分类 / 附件名 / 正文）
+function noteMatchesSearch(plain, query) {
+  if (String(plain.title || '').toLowerCase().includes(query)) return true;
+  if (String(plain.folder || '').toLowerCase().includes(query)) return true;
+  const atts = plain.attachments || [];
+  for (let i = 0; i < atts.length; i += 1) {
+    if (String(atts[i].name || '').toLowerCase().includes(query)) return true;
+  }
+  return bodyText(plain).toLowerCase().includes(query);
 }
 
 // ---------- 加密备份导出 / 导入 ----------
@@ -3436,6 +3654,7 @@ els.resetVaultConfirmBtn.addEventListener('click', async () => {
     notesCache.clear();
     plainCache.clear();
     folderRegistry = [];
+    clearSearchHighlightState();
     if (localOnlyReset) {
       // 本机优先模式没有账户概念：把会话与账户名残留一并抹掉，
       // 下次锁屏就是干净的「第一次使用」初始化流程。
@@ -3862,7 +4081,11 @@ els.folderDialogSelect.addEventListener('change', syncFolderDialogNew);
 let searchRenderTimer = 0;
 els.searchInput.addEventListener('input', () => {
   clearTimeout(searchRenderTimer);
-  searchRenderTimer = setTimeout(renderList, 120);
+  searchRenderTimer = setTimeout(() => {
+    // 搜索词清空时同步撤掉正文高亮；有词时只刷新列表，不自动打开命中便签
+    if (!activeSearchQuery()) clearSearchHighlightState();
+    renderList();
+  }, 120);
 });
 els.syncBtn.addEventListener('click', () => { clearTimeout(syncTimer); doManualSync(); });
 
@@ -4537,6 +4760,7 @@ async function deleteNoteById(id) {
   await queueDelete(id);
   if (currentId === id) {
     currentId = null;
+    clearSearchHighlightState();
     document.body.classList.remove('show-editor');
     setSaveState('已保存');
     renderEditor();
@@ -4567,6 +4791,17 @@ if (els.saveNowBtn) els.saveNowBtn.addEventListener('click', saveNow);
 function handleEdit() {
   const note = notesCache.get(currentId);
   if (!note || !cryptoKey) return;
+  // 编辑当前便签时先藏起搜索高亮（保留状态）：正文 DOM 即将变化，覆盖层
+  // 会立即过期；但不清 state，等编辑停顿/视图切换/保存后由调度重新套上，
+  // 避免「改一个字高亮就永久消失」。
+  if (searchState.id) {
+    clearTimeout(searchHighlightTimer);
+    searchHighlightTimer = 0;
+    if (els.searchHighlight) {
+      els.searchHighlight.innerHTML = '';
+      els.searchHighlight.style.display = 'none';
+    }
+  }
   const plain = plainCache.get(currentId) || { title: '', body: '', body_format: 'md', folder: '', attachments: [] };
   plain.title = els.titleInput.value;
   plain.body = currentBodyMd();
@@ -4583,6 +4818,9 @@ function handleEdit() {
     const target = notesCache.get(currentId);
     if (target) queueUpsert(target);
     renderList();   // 标题/分类改动及时反映到列表，不必等同步回来
+    // 编辑停顿（自动保存落定）后恢复搜索高亮：正文 DOM 已稳定，
+    // 覆盖层重新按最新内容套上，用户改完字高亮自动回来。
+    if (searchState.id) scheduleSearchHighlight();
   }, 450);
 }
 

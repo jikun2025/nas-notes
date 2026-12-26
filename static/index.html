@@ -170,6 +170,10 @@
       </div>
       <div class="editor-scroll" id="editorScroll">
         <div class="editor-page">
+          <!-- 搜索定位高亮层：以宿主正文区的克隆副本呈现关键字高亮，绝不改动
+               编辑区/预览区本体，保证 contenteditable 编辑态与 html2md 序列化不受影响。
+               定位用视口坐标（position:absolute 相对 editor-page），rich/split/view 通用。 -->
+          <div id="searchHighlight" class="search-highlight" style="display:none" aria-hidden="true"></div>
           <!-- 富文本编辑区：直接编辑渲染后的 DOM（对标 Joplin 移动端的「富文本」模式），
                保存时由 html2md.js 序列化回 Markdown。 -->
           <div class="rich-pane" id="richPane">
