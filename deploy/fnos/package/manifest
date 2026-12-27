@@ -1,5 +1,5 @@
 appname               = nasnotes
-version               = 3.2.1
+version               = 3.2.2
 display_name          = 轻签
 desc                  = 轻量、端到端加密的自托管笔记。所有笔记在本机以随机密钥加密后落盘，服务端只见密文；支持富文本/源码/分屏/阅读视图、全文搜索、语音记录、多端增量同步。<br>首次访问默认账户 admin / admin，登录后请立即在「设置」中修改账户口令与本机口令。
 source                = thirdparty

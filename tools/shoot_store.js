@@ -167,17 +167,32 @@ async function main() {
     await ev('clearSearch', `(() => { const s=document.getElementById('searchInput'); s.value=''; s.dispatchEvent(new Event('input',{bubbles:true})); return 'cleared'; })()`);
     await sleep(400);
 
+    console.log('== 8.5 搜索定位高亮（点击命中便签 → 正文定位并高亮）==');
+    await ev('searchAgain', `(() => { const s=document.getElementById('searchInput'); s.value='加密'; s.dispatchEvent(new Event('input',{bubbles:true})); return 'typed'; })()`);
+    await sleep(700);
+    await ev('openHit', `(() => { const it=document.querySelector('#noteList .note-item'); if(it) it.click(); return it?'clicked':'none'; })()`);
+    await sleep(900);
+    const hl = await ev('hlState', `(() => {
+      const layer=document.getElementById('searchHighlight');
+      const hits=layer?layer.querySelectorAll('mark.search-hit').length:0;
+      return JSON.stringify({ display: layer?getComputedStyle(layer).display:'none', hits });
+    })()`);
+    console.log('  ' + hl);
+    await shot('08-search-highlight');
+    await ev('clearSearch2', `(() => { const s=document.getElementById('searchInput'); s.value=''; s.dispatchEvent(new Event('input',{bubbles:true})); return 'cleared'; })()`);
+    await sleep(300);
+
     console.log('== 9. 设置 · 连接服务器 ==');
     await ev('openSettings', `document.getElementById('settingsBtn').click()`);
     await sleep(600);
     await ev('settingsSync', `(() => { const b=document.querySelector('[data-settings-panel="sync"]'); if(b) b.click(); return b?'clicked':'none'; })()`);
     await sleep(600);
-    await shot('08-settings-sync');
+    await shot('09-settings-sync');
 
     console.log('== 10. 设置 · 关于 ==');
     await ev('settingsAbout', `(() => { const b=document.querySelector('[data-settings-panel="about"]'); if(b) b.click(); return b?'clicked':'none'; })()`);
     await sleep(500);
-    await shot('09-settings-about');
+    await shot('10-settings-about');
     await ev('closeSettings', `(() => { const b=document.getElementById('cancelSettings'); if(b) b.click(); return b?'clicked':'none'; })()`);
     await sleep(400);
 
