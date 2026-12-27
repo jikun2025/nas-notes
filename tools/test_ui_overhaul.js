@@ -168,7 +168,9 @@ ok('视图切换固定在编辑器顶部，不再藏在横向工具栏里', () =
   });
   assert.doesNotMatch(head, /md-toolbar/);
   const toolbar = html.slice(html.indexOf('id="mdToolbar"'), html.indexOf('class="rich-pane"'));
-  assert.doesNotMatch(toolbar, /data-view|预览/);
+  // 工具栏区不得出现视图切换按钮；「预览区」只允许出现在搜索高亮层的说明注释里
+  const toolbarNoComment = toolbar.replace(/<!--[\s\S]*?-->/g, '');
+  assert.doesNotMatch(toolbarNoComment, /data-view|预览/);
   assert.match(app, /function applyViewMode\(next, persist = true\)/);
   assert.match(app, /localStorage\.setItem\('nn-view-mode', viewMode\)/);
 });
@@ -269,7 +271,10 @@ ok('大列表分批渲染：只画前 200 条，其余按需展开', () => {
 ok('搜索输入防抖，连打字不逐字重建列表', () => {
   assert.match(app, /let searchRenderTimer = 0;/);
   assert.match(app, /clearTimeout\(searchRenderTimer\)/);
-  assert.match(app, /searchRenderTimer = setTimeout\(renderList, 120\)/);
+  // 防抖回调里同步处理搜索高亮清理（v3.2.2 起），再渲染列表
+  assert.match(app, /searchRenderTimer = setTimeout\(\(\) => \{/);
+  assert.match(app, /clearSearchHighlightState\(\)/);
+  assert.match(app, /renderList\(\);/);
   assert.doesNotMatch(app, /searchInput\.addEventListener\('input', renderList\)/);
 });
 
