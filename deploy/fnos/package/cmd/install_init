@@ -1,15 +1,1 @@
-#!/bin/bash
-# 安装前检查：运行环境必须提供 Docker。
-# 失败信息会通过 TRIM_TEMP_LOGFILE 展示给用户。
-
-if ! command -v docker >/dev/null 2>&1; then
-    echo "未检测到 Docker 运行环境，无法安装轻签。请先在应用中心确认 Docker 服务可用。" > "$TRIM_TEMP_LOGFILE"
-    exit 1
-fi
-
-if [ -n "${TRIM_SERVICE_PORT:-}" ] && ! [ "$TRIM_SERVICE_PORT" -ge 1 ] 2>/dev/null; then
-    echo "服务端口 ${TRIM_SERVICE_PORT} 无效。" > "$TRIM_TEMP_LOGFILE"
-    exit 1
-fi
-
-exit 0
+IyEvYmluL2Jhc2gKIyDlronoo4XliY3mo4Dmn6XvvJrov5DooYznjq/looPlv4Xpobvmj5DkvpsgRG9ja2Vy44CCCiMg5aSx6LSl5L+h5oGv5Lya6YCa6L+HIFRSSU1fVEVNUF9MT0dGSUxFIOWxleekuue7meeUqOaIt+OAggoKaWYgISBjb21tYW5kIC12IGRvY2tlciA+L2Rldi9udWxsIDI+JjE7IHRoZW4KICAgIGVjaG8gIuacquajgOa1i+WIsCBEb2NrZXIg6L+Q6KGM546v5aKD77yM5peg5rOV5a6J6KOF6L27562+44CC6K+35YWI5Zyo5bqU55So5Lit5b+D56Gu6K6kIERvY2tlciDmnI3liqHlj6/nlKjjgIIiID4gIiRUUklNX1RFTVBfTE9HRklMRSIKICAgIGV4aXQgMQpmaQoKaWYgWyAtbiAiJHtUUklNX1NFUlZJQ0VfUE9SVDotfSIgXSAmJiAhIFsgIiRUUklNX1NFUlZJQ0VfUE9SVCIgLWdlIDEgXSAyPi9kZXYvbnVsbDsgdGhlbgogICAgZWNobyAi5pyN5Yqh56uv5Y+jICR7VFJJTV9TRVJWSUNFX1BPUlR9IOaXoOaViOOAgiIgPiAiJFRSSU1fVEVNUF9MT0dGSUxFIgogICAgZXhpdCAxCmZpCgpleGl0IDAK

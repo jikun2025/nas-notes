@@ -1,15 +1,1 @@
-{
-  "name": "轻签 NAS Notes",
-  "short_name": "轻签",
-  "description": "轻量便签，支持 NAS 与安卓端离线读写和同步",
-  "start_url": "/",
-  "scope": "/",
-  "display": "standalone",
-  "background_color": "#f5f6f8",
-  "theme_color": "#2f6fed",
-  "icons": [
-    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
-    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
-  ]
-}
+ewogICJuYW1lIjogIui9u+etviBOQVMgTm90ZXMiLAogICJzaG9ydF9uYW1lIjogIui9u+etviIsCiAgImRlc2NyaXB0aW9uIjogIui9u+mHj+S+v+etvu+8jOaUr+aMgSBOQVMg5LiO5a6J5Y2T56uv56a757q/6K+75YaZ5ZKM5ZCM5q2lIiwKICAic3RhcnRfdXJsIjogIi8iLAogICJzY29wZSI6ICIvIiwKICAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwKICAiYmFja2dyb3VuZF9jb2xvciI6ICIjZjVmNmY4IiwKICAidGhlbWVfY29sb3IiOiAiIzJmNmZlZCIsCiAgImljb25zIjogWwogICAgeyAic3JjIjogIi9pY29uLnN2ZyIsICJzaXplcyI6ICJhbnkiLCAidHlwZSI6ICJpbWFnZS9zdmcreG1sIiwgInB1cnBvc2UiOiAiYW55IiB9LAogICAgeyAic3JjIjogIi9pY29uLTE5Mi5wbmciLCAic2l6ZXMiOiAiMTkyeDE5MiIsICJ0eXBlIjogImltYWdlL3BuZyIsICJwdXJwb3NlIjogImFueSIgfSwKICAgIHsgInNyYyI6ICIvaWNvbi01MTIucG5nIiwgInNpemVzIjogIjUxMng1MTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJtYXNrYWJsZSIgfQogIF0KfQo=

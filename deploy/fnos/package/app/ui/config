@@ -1,13 +1,1 @@
-{
-  ".url": {
-    "nasnotes.main": {
-      "title": "轻签",
-      "icon": "images/icon_{0}.png",
-      "type": "url",
-      "protocol": "http",
-      "port": "18080",
-      "url": "/",
-      "allUsers": true
-    }
-  }
-}
+ewogICIudXJsIjogewogICAgIm5hc25vdGVzLm1haW4iOiB7CiAgICAgICJ0aXRsZSI6ICLovbvnrb4iLAogICAgICAiaWNvbiI6ICJpbWFnZXMvaWNvbl97MH0ucG5nIiwKICAgICAgInR5cGUiOiAidXJsIiwKICAgICAgInByb3RvY29sIjogImh0dHAiLAogICAgICAicG9ydCI6ICIxODA4MCIsCiAgICAgICJ1cmwiOiAiLyIsCiAgICAgICJhbGxVc2VycyI6IHRydWUKICAgIH0KICB9Cn0K

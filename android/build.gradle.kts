@@ -1,3 +1,1 @@
-plugins {
-    id("com.android.application") version "8.13.0" apply false
-}
+cGx1Z2lucyB7CiAgICBpZCgiY29tLmFuZHJvaWQuYXBwbGljYXRpb24iKSB2ZXJzaW9uICI4LjEzLjAiIGFwcGx5IGZhbHNlCn0K

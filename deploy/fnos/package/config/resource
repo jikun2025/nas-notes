@@ -1,10 +1,1 @@
-{
-  "docker-project": {
-    "projects": [
-      {
-        "name": "nasnotes",
-        "path": "docker"
-      }
-    ]
-  }
-}
+ewogICJkb2NrZXItcHJvamVjdCI6IHsKICAgICJwcm9qZWN0cyI6IFsKICAgICAgewogICAgICAgICJuYW1lIjogIm5hc25vdGVzIiwKICAgICAgICAicGF0aCI6ICJkb2NrZXIiCiAgICAgIH0KICAgIF0KICB9Cn0K

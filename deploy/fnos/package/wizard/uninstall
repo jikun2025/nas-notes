@@ -1,15 +1,1 @@
-[
-  {
-    "stepTitle": "卸载确认",
-    "items": [
-      {
-        "type": "tips",
-        "helpText": "卸载会删除应用目录及其中的数据（/var/apps/nasnotes/var），其中包含全部笔记数据库。"
-      },
-      {
-        "type": "tips",
-        "helpText": "如需保留笔记，请先停止应用并备份上述目录，或在卸载前通过浏览器登录轻签导出所需内容。"
-      }
-    ]
-  }
-]
+WwogIHsKICAgICJzdGVwVGl0bGUiOiAi5Y246L2956Gu6K6kIiwKICAgICJpdGVtcyI6IFsKICAgICAgewogICAgICAgICJ0eXBlIjogInRpcHMiLAogICAgICAgICJoZWxwVGV4dCI6ICLljbjovb3kvJrliKDpmaTlupTnlKjnm67lvZXlj4rlhbbkuK3nmoTmlbDmja7vvIgvdmFyL2FwcHMvbmFzbm90ZXMvdmFy77yJ77yM5YW25Lit5YyF5ZCr5YWo6YOo56yU6K6w5pWw5o2u5bqT44CCIgogICAgICB9LAogICAgICB7CiAgICAgICAgInR5cGUiOiAidGlwcyIsCiAgICAgICAgImhlbHBUZXh0IjogIuWmgumcgOS/neeVmeeslOiusO+8jOivt+WFiOWBnOatouW6lOeUqOW5tuWkh+S7veS4iui/sOebruW9le+8jOaIluWcqOWNuOi9veWJjemAmui/h+a1j+iniOWZqOeZu+W9lei9u+etvuWvvOWHuuaJgOmcgOWGheWuueOAgiIKICAgICAgfQogICAgXQogIH0KXQo=

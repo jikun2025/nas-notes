@@ -1,16 +1,1 @@
-FROM python:3.13-alpine
-
-ENV PYTHONUNBUFFERED=1 \
-    PORT=8080 \
-    DATA_DIR=/data \
-    TZ=Asia/Shanghai
-
-WORKDIR /app
-COPY server.py /app/server.py
-COPY static /app/static
-RUN mkdir -p /data
-
-EXPOSE 8080
-VOLUME ["/data"]
-
-CMD ["python", "/app/server.py"]
+RlJPTSBweXRob246My4xMy1hbHBpbmUKCkVOViBQWVRIT05VTkJVRkZFUkVEPTEgXAogICAgUE9SVD04MDgwIFwKICAgIERBVEFfRElSPS9kYXRhIFwKICAgIFRaPUFzaWEvU2hhbmdoYWkKCldPUktESVIgL2FwcApDT1BZIHNlcnZlci5weSAvYXBwL3NlcnZlci5weQpDT1BZIHN0YXRpYyAvYXBwL3N0YXRpYwpSVU4gbWtkaXIgLXAgL2RhdGEKCkVYUE9TRSA4MDgwClZPTFVNRSBbIi9kYXRhIl0KCkNNRCBbInB5dGhvbiIsICIvYXBwL3NlcnZlci5weSJdCg==

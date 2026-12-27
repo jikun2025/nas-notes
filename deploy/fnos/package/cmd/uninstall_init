@@ -1,5 +1,1 @@
-#!/bin/bash
-# 卸载前：不自动删除用户数据，交由系统在卸载流程中处理。
-# 如需保留数据，请在卸载前备份 /var/apps/nasnotes/var。
-
-exit 0
+IyEvYmluL2Jhc2gKIyDljbjovb3liY3vvJrkuI3oh6rliqjliKDpmaTnlKjmiLfmlbDmja7vvIzkuqTnlLHns7vnu5/lnKjljbjovb3mtYHnqIvkuK3lpITnkIbjgIIKIyDlpoLpnIDkv53nlZnmlbDmja7vvIzor7flnKjljbjovb3liY3lpIfku70gL3Zhci9hcHBzL25hc25vdGVzL3ZhcuOAggoKZXhpdCAwCg==
