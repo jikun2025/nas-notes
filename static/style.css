@@ -617,6 +617,15 @@ dialog input:focus, dialog select:focus { border-color: var(--primary); }
 .settings-foot { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 20px; border-top: 1px solid var(--border); background: var(--panel-soft); flex: none; }
 .about-card { margin: 14px 0; padding: 18px; border: 1px solid var(--border); border-radius: 12px; }
 .about-card .lock-logo { margin-bottom: 10px; }
+.about-version { margin: 4px 0 10px; font-size: 13px; color: var(--text-soft); }
+.about-version span { font-weight: 600; color: var(--primary); }
+.about-changelog { margin: 14px 0; padding: 18px; border: 1px solid var(--border); border-radius: 12px; }
+.about-changelog h5 { margin: 0 0 10px; font-size: 13px; color: var(--text); }
+.about-changelog-list { list-style: none; margin: 0; padding: 0; }
+.about-changelog-list li { display: flex; gap: 10px; padding: 7px 0; border-bottom: 1px dashed var(--border); font-size: 12px; line-height: 1.6; }
+.about-changelog-list li:last-child { border-bottom: 0; }
+.about-changelog-list .about-ver { flex: none; min-width: 44px; font-weight: 600; color: var(--primary); }
+.about-changelog-list .about-note { color: var(--muted); }
 
 .context-menu {
   position: fixed; z-index: 250; min-width: 172px; padding: 6px;

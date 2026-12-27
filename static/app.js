@@ -11,8 +11,29 @@ const LEGACY_DB_NAME = 'nas-notes';
 const STORE_NOTES = 'notes';
 const STORE_OUT = 'outbox';
 const STORE_META = 'meta';
+const APP_VERSION = '3.2.2';
 const VAULT_VERSION = 1;
 const PBKDF2_ITERATIONS = 310000;
+// 「设置 → 关于」里的历史版本记录（简要说明，倒序排列）。
+const APP_CHANGELOG = [
+  { v: '3.2.2', d: '搜索定位高亮：命中词在正文中高亮并自动定位到第一处；列表命中片段预览。' },
+  { v: '3.2.1', d: '修复设置面板被排到正文末尾、像是关不掉的线上问题；弹窗固定层兜底加固。' },
+  { v: '3.2', d: '本机口令门禁回归：每次启动须输口令，默认 admin 首启强制改密；老库静默迁移。' },
+  { v: '3.1', d: '鸿蒙壳录音权限修复（资源名改为 TYPE_AUDIO_CAPTURE）。' },
+  { v: '3.0', d: '门禁交给系统锁屏、连接服务器集中到设置、随包零内网 IP；修复录音失败与弹窗关不掉。' },
+  { v: '2.9', d: '本机优先上架形态；同步面板连接 NAS 与导入自家 CA 证书。' },
+  { v: '2.8', d: '自签场景浏览体验修复：撤销 HSTS，旧 http 地址自动升级 https。' },
+  { v: '2.7', d: 'NAS HTTPS 反代 + 壳内 pin：免装手机证书直连自签 NAS。' },
+  { v: '2.6', d: '增量同步、内存全文索引、鸿蒙 7.0 / 卓易通兼容加固。' },
+  { v: '2.5', d: '大规模数据性能：分批渲染与搜索防抖（3000 条列表 136→9ms）。' },
+  { v: '2.4', d: '编辑区固定头 + 设置长面板可滚动。' },
+  { v: '2.3', d: '手机端 UI 修正：分类栏改滑出抽屉、安全区 insets。' },
+  { v: '2.2', d: '修复壳内 502（虚拟域加载路径未注入桥接脚本）。' },
+  { v: '2.1', d: '离线优先与登录页填地址。' },
+  { v: '2.0', d: '修复 APK 白屏；加载降级为全内联页。' },
+  { v: '1.7', d: '富文本与界面重构：四视图、分类清单、应用内 dialog。' },
+  { v: '1.0', d: '首个可部署版本：端到端加密、离线优先、附件、加密备份。' }
+];
 const BACKUP_FORMAT = 'nas-notes-encrypted-backup-v2';
 const MAX_PLAIN_JSON = 8 * 1024 * 1024;      // 加密前明文 JSON 上限（含附件 base64）
 const MAX_RECORD_MS = 5 * 60 * 1000;         // 单条录音最长 5 分钟
@@ -165,6 +186,8 @@ const els = {
   confirmMessage: document.getElementById('confirmMessage'),
   confirmCancel: document.getElementById('confirmCancel'),
   confirmOk: document.getElementById('confirmOk'),
+  appVersion: document.getElementById('appVersion'),
+  aboutChangelog: document.getElementById('aboutChangelog'),
   toast: document.getElementById('toast')
 };
 
@@ -4914,6 +4937,18 @@ function showSettingsPanel(name) {
   els.settingsDialog.querySelector('.settings-body').scrollTop = 0;
 }
 
+// 「设置 → 关于」：版本号 + 历史更新记录（数据来自 APP_CHANGELOG，静态内置）。
+function renderAbout() {
+  if (!els.appVersion || !els.aboutChangelog) return;
+  els.appVersion.textContent = APP_VERSION;
+  let html = '<h5>历史更新记录</h5><ul class="about-changelog-list">';
+  APP_CHANGELOG.forEach((item) => {
+    html += '<li><span class="about-ver">v' + item.v + '</span><span class="about-note">' + item.d + '</span></li>';
+  });
+  html += '</ul>';
+  els.aboutChangelog.innerHTML = html;
+}
+
 els.settingsNav.addEventListener('click', (event) => {
   const btn = event.target.closest('[data-settings-panel]');
   if (btn) showSettingsPanel(btn.dataset.settingsPanel);
@@ -4936,6 +4971,7 @@ async function openSettingsTo(panel) {
   els.acctConfirmInput.value = '';
   els.acctError.hidden = true;
   els.saveAccount.disabled = !cryptoKey;
+  renderAbout();
   openDialog(els.settingsDialog);
   updateSyncUI();
   updateServerLabel();
