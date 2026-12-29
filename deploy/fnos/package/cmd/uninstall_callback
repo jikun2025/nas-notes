@@ -1,1 +1,9 @@
-IyEvYmluL2Jhc2gKIyDljbjovb3lkI7vvJrmuIXnkIbmnKzlupTnlKjmnoTlu7rlh7rmnaXnmoTplZzlg4/jgILmlbDmja7lupPnlLHns7vnu5/pmo/lupTnlKjmlbDmja7nm67lvZXlpITnkIbjgIIKIyDlpLHotKXkuI3lvbHlk43ljbjovb3nu5PmnpzjgIIKCmlmIFsgLW4gIiR7VFJJTV9BUFBWRVI6LX0iIF07IHRoZW4KICAgIGRvY2tlciBpbWFnZSBybSAibmFzbm90ZXM6JHtUUklNX0FQUFZFUn0iID4vZGV2L251bGwgMj4mMSB8fCB0cnVlCmZpCgpleGl0IDAK
+#!/bin/bash
+# 卸载后：清理本应用构建出来的镜像。数据库由系统随应用数据目录处理。
+# 失败不影响卸载结果。
+
+if [ -n "${TRIM_APPVER:-}" ]; then
+    docker image rm "nasnotes:${TRIM_APPVER}" >/dev/null 2>&1 || true
+fi
+
+exit 0

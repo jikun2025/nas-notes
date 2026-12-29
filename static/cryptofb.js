@@ -1,1 +1,526 @@
-LyogY3J5cHRvZmIuanMg4oCUIOmdnuWuieWFqOS4iuS4i+aWh++8iGh0dHA6Ly/lsYDln5/nvZFJUCDnrYnvvInkuIvnmoQgV2ViQ3J5cHRvIOWFvOWuueWxguOAggogKgogKiDmtY/op4jlmajlj6rlnKjigJzlronlhajkuIrkuIvmlofigJ3vvIhIVFRQUyAvIGxvY2FsaG9zdO+8ieaatOmcsiBjcnlwdG8uc3VidGxl77yb6YCa6L+HCiAqIGh0dHA6Ly/lhoXnvZFJUDrnq6/lj6Mg6K6/6Zeu5pe2IGNyeXB0by5zdWJ0bGUg5Li6IHVuZGVmaW5lZO+8jOmmluasoeWIm+W7ugogKiDlj6Pku6TkvJrlnKggaW1wb3J0S2V5IOWkhOaKmyAiQ2Fubm90IHJlYWQgcHJvcGVydGllcyBvZiB1bmRlZmluZWQi44CC5pys5paH5Lu2CiAqIOS7heWcqCBjcnlwdG8uc3VidGxlIOe8uuWkseaXtuijhei9ve+8jOeUqOmbtuS+nei1lue6ryBKUyDooaXpvZAgYXBwLmpzIOeUqOWIsOeahOacgOWwjwogKiDmjqXlj6PpnaLvvJppbXBvcnRLZXkoJ3Jhdycs4oCmLCdQQktERjInKSDihpIgZGVyaXZlS2V5KFBCS0RGMi1ITUFDLVNIQTI1NiDihpIKICogQUVTLTI1Ni1HQ00pIOKGkiBlbmNyeXB0L2RlY3J5cHTvvIgxMkIgSVbvvIzovpPlh7ogPSDlr4bmlocgfHwgMTZCIHRhZ++8ieOAggogKiDlr4bmlofmoLzlvI/kuI7ljp/nlJ8gV2ViQ3J5cHRvIC8gTm9kZSBjcnlwdG8g5a6M5YWo5LiA6Ie077yM5LiN5pS55Y+Y5a2Y5YKo57uT5p6E77ybCiAqIOWOn+eUn+WPr+eUqO+8iEhUVFBT44CBbG9jYWxob3N077yJ5pe25pys5paH5Lu25LiN5YGa5Lu75L2V5LqL44CCCiAqCiAqIOivtOaYju+8mui/meaYr+WPr+eUqOaAp+WFnOW6le+8jOe6ryBKUyDlrp7njrDml6DmgZLlrprml7bpl7Tkv53or4HvvJvoi6Xmg7Pmm7TnqLPlpqXku43lu7rorq7phY0KICogSFRUUFMg5Y+N5Luj44CC5Y+j5Luk5rS+55Sf55qE5a+G6ZKl5rC45LiN5Ye66K6+5aSH44CB5pyN5Yqh56uv5Y+q6KeB5a+G5paH77yM5oCn6LSo5LiN5Y+Y44CCCiAqLwooZnVuY3Rpb24gKCkgewogICd1c2Ugc3RyaWN0JzsKICAvLyDkuI3mioogRVMyMDIwIOeahOWFqOWxgOWvueixoeW9k+aIkOWUr+S4gOS+nei1lu+8iOiAgSBXZWJWaWV3IC8g5YW85a655bGC5Y+v6IO95rKh5pyJ77yJ77yaCiAgLy8g5rWP6KeI5Zmo6LWwIHdpbmRvd++8jE5vZGUg6LWwIGdsb2JhbO+8jHZtIHNhbmRib3gg6LWwIGdsb2JhbFRoaXPvvIzlhajpg6jnlKggdHlwZW9mIOWuieWFqOaOoua1i+OAggogIHZhciBnID0gKHR5cGVvZiB3aW5kb3cgIT09ICd1bmRlZmluZWQnKSA/IHdpbmRvdwogICAgICAgIDogKHR5cGVvZiBnbG9iYWwgIT09ICd1bmRlZmluZWQnKSA/IGdsb2JhbAogICAgICAgIDogKHR5cGVvZiBzZWxmICE9PSAndW5kZWZpbmVkJykgPyBzZWxmCiAgICAgICAgOiAodHlwZW9mIGdsb2JhbFRoaXMgIT09ICd1bmRlZmluZWQnKSA/IGdsb2JhbFRoaXMgOiB0aGlzOwogIHZhciBleHBvc2UgPSBnLl9fY3J5cHRvZmJfZXhwb3J0X2ludGVybmFsc19fID09PSB0cnVlOyAvLyBOb2RlIOahqea1i+mSqeWtkAogIGlmICghZXhwb3NlICYmIGcuY3J5cHRvICYmIGcuY3J5cHRvLnN1YnRsZSAmJgogICAgICB0eXBlb2YgZy5jcnlwdG8uc3VidGxlLmltcG9ydEtleSA9PT0gJ2Z1bmN0aW9uJykgewogICAgcmV0dXJuOyAvLyDljp/nlJ/lj6/nlKjvvIzml6DpnIDlhZzlupUKICB9CgogIC8vIC0tLS0tLS0tLS0gU0hBLTI1Nu+8iEZJUFMgMTgwLTTvvIzluLjph4/lr7nnhafmoIflh4blrp7njrDmoLjpqozvvIkgLS0tLS0tLS0tLQogIHZhciBLID0gWwogICAgMHg0MjhhMmY5OCwgMHg3MTM3NDQ5MSwgMHhiNWMwZmJjZiwgMHhlOWI1ZGJhNSwgMHgzOTU2YzI1YiwgMHg1OWYxMTFmMSwgMHg5MjNmODJhNCwgMHhhYjFjNWVkNSwKICAgIDB4ZDgwN2FhOTgsIDB4MTI4MzViMDEsIDB4MjQzMTg1YmUsIDB4NTUwYzdkYzMsIDB4NzJiZTVkNzQsIDB4ODBkZWIxZmUsIDB4OWJkYzA2YTcsIDB4YzE5YmYxNzQsCiAgICAweGU0OWI2OWMxLCAweGVmYmU0Nzg2LCAweDBmYzE5ZGM2LCAweDI0MGNhMWNjLCAweDJkZTkyYzZmLCAweDRhNzQ4NGFhLCAweDVjYjBhOWRjLCAweDc2Zjk4OGRhLAogICAgMHg5ODNlNTE1MiwgMHhhODMxYzY2ZCwgMHhiMDAzMjdjOCwgMHhiZjU5N2ZjNywgMHhjNmUwMGJmMywgMHhkNWE3OTE0NywgMHgwNmNhNjM1MSwgMHgxNDI5Mjk2NywKICAgIDB4MjdiNzBhODUsIDB4MmUxYjIxMzgsIDB4NGQyYzZkZmMsIDB4NTMzODBkMTMsIDB4NjUwYTczNTQsIDB4NzY2YTBhYmIsIDB4ODFjMmM5MmUsIDB4OTI3MjJjODUsCiAgICAweGEyYmZlOGExLCAweGE4MWE2NjRiLCAweGMyNGI4YjcwLCAweGM3NmM1MWEzLCAweGQxOTJlODE5LCAweGQ2OTkwNjI0LCAweGY0MGUzNTg1LCAweDEwNmFhMDcwLAogICAgMHgxOWE0YzExNiwgMHgxZTM3NmMwOCwgMHgyNzQ4Nzc0YywgMHgzNGIwYmNiNSwgMHgzOTFjMGNiMywgMHg0ZWQ4YWE0YSwgMHg1YjljY2E0ZiwgMHg2ODJlNmZmMywKICAgIDB4NzQ4ZjgyZWUsIDB4NzhhNTYzNmYsIDB4ODRjODc4MTQsIDB4OGNjNzAyMDgsIDB4OTBiZWZmZmEsIDB4YTQ1MDZjZWIsIDB4YmVmOWEzZjcsIDB4YzY3MTc4ZjIKICBdOwoKICBmdW5jdGlvbiByb3RyKHgsIG4pIHsgcmV0dXJuICgoeCA+Pj4gbikgfCAoeCA8PCAoMzIgLSBuKSkpID4+PiAwOyB9CgogIGZ1bmN0aW9uIHNoYTI1NkJ5dGVzKG1zZykgewogICAgdmFyIEggPSBbMHg2YTA5ZTY2NywgMHhiYjY3YWU4NSwgMHgzYzZlZjM3MiwgMHhhNTRmZjUzYSwgMHg1MTBlNTI3ZiwgMHg5YjA1Njg4YywgMHgxZjgzZDlhYiwgMHg1YmUwY2QxOV07CiAgICB2YXIgaSwgb2ZmLCBsID0gbXNnLmxlbmd0aDsKICAgIHZhciBwYWRMZW4gPSAoKChsICsgOSArIDYzKSA+PiA2KSA8PCA2KTsKICAgIHZhciBidWYgPSBuZXcgVWludDhBcnJheShwYWRMZW4pOwogICAgYnVmLnNldChtc2cpOwogICAgYnVmW2xdID0gMHg4MDsKICAgIHZhciBkdiA9IG5ldyBEYXRhVmlldyhidWYuYnVmZmVyKTsKICAgIGR2LnNldFVpbnQzMihwYWRMZW4gLSA4LCBNYXRoLmZsb29yKGwgKiA4IC8gNDI5NDk2NzI5NikpOwogICAgZHYuc2V0VWludDMyKHBhZExlbiAtIDQsIChsICogOCkgPj4+IDApOwogICAgdmFyIFcgPSBuZXcgVWludDMyQXJyYXkoNjQpOwogICAgZm9yIChvZmYgPSAwOyBvZmYgPCBwYWRMZW47IG9mZiArPSA2NCkgewogICAgICBmb3IgKGkgPSAwOyBpIDwgMTY7IGkrKykgV1tpXSA9IGR2LmdldFVpbnQzMihvZmYgKyBpICogNCk7CiAgICAgIGZvciAoaSA9IDE2OyBpIDwgNjQ7IGkrKykgewogICAgICAgIHZhciB4ID0gV1tpIC0gMTVdLCB5ID0gV1tpIC0gMl07CiAgICAgICAgdmFyIHMwID0gKHJvdHIoeCwgNykgXiByb3RyKHgsIDE4KSBeICh4ID4+PiAzKSkgPj4+IDA7CiAgICAgICAgdmFyIHMxID0gKHJvdHIoeSwgMTcpIF4gcm90cih5LCAxOSkgXiAoeSA+Pj4gMTApKSA+Pj4gMDsKICAgICAgICBXW2ldID0gKFdbaSAtIDE2XSArIHMwICsgV1tpIC0gN10gKyBzMSkgPj4+IDA7CiAgICAgIH0KICAgICAgdmFyIGEgPSBIWzBdLCBiID0gSFsxXSwgYyA9IEhbMl0sIGQgPSBIWzNdLCBlID0gSFs0XSwgZiA9IEhbNV0sIGgyID0gSFs2XSwgaCA9IEhbN107CiAgICAgIGZvciAoaSA9IDA7IGkgPCA2NDsgaSsrKSB7CiAgICAgICAgdmFyIFMxID0gKHJvdHIoZSwgNikgXiByb3RyKGUsIDExKSBeIHJvdHIoZSwgMjUpKSA+Pj4gMDsKICAgICAgICB2YXIgY2ggPSAoKGUgJiBmKSBeICgofmUpICYgaDIpKSA+Pj4gMDsKICAgICAgICB2YXIgVDEgPSAoaCArIFMxICsgY2ggKyBLW2ldICsgV1tpXSkgPj4+IDA7CiAgICAgICAgdmFyIFMwID0gKHJvdHIoYSwgMikgXiByb3RyKGEsIDEzKSBeIHJvdHIoYSwgMjIpKSA+Pj4gMDsKICAgICAgICB2YXIgbWFqID0gKChhICYgYikgXiAoYSAmIGMpIF4gKGIgJiBjKSkgPj4+IDA7CiAgICAgICAgdmFyIFQyID0gKFMwICsgbWFqKSA+Pj4gMDsKICAgICAgICBoID0gaDI7IGgyID0gZjsgZiA9IGU7IGUgPSAoZCArIFQxKSA+Pj4gMDsKICAgICAgICBkID0gYzsgYyA9IGI7IGIgPSBhOyBhID0gKFQxICsgVDIpID4+PiAwOwogICAgICB9CiAgICAgIEhbMF0gPSAoSFswXSArIGEpID4+PiAwOyBIWzFdID0gKEhbMV0gKyBiKSA+Pj4gMDsgSFsyXSA9IChIWzJdICsgYykgPj4+IDA7IEhbM10gPSAoSFszXSArIGQpID4+PiAwOwogICAgICBIWzRdID0gKEhbNF0gKyBlKSA+Pj4gMDsgSFs1XSA9IChIWzVdICsgZikgPj4+IDA7IEhbNl0gPSAoSFs2XSArIGgyKSA+Pj4gMDsgSFs3XSA9IChIWzddICsgaCkgPj4+IDA7CiAgICB9CiAgICB2YXIgb3V0ID0gbmV3IFVpbnQ4QXJyYXkoMzIpOwogICAgdmFyIG9kdiA9IG5ldyBEYXRhVmlldyhvdXQuYnVmZmVyKTsKICAgIGZvciAoaSA9IDA7IGkgPCA4OyBpKyspIG9kdi5zZXRVaW50MzIoaSAqIDQsIEhbaV0pOwogICAgcmV0dXJuIG91dDsKICB9CgogIGZ1bmN0aW9uIGhtYWNTaGEyNTYoa2V5Qnl0ZXMsIG1zZ0J5dGVzKSB7CiAgICB2YXIga2V5ID0ga2V5Qnl0ZXMsIGk7CiAgICBpZiAoa2V5Lmxlbmd0aCA+IDY0KSBrZXkgPSBzaGEyNTZCeXRlcyhrZXkpOwogICAgdmFyIGlubmVyID0gbmV3IFVpbnQ4QXJyYXkoNjQgKyBtc2dCeXRlcy5sZW5ndGgpOwogICAgdmFyIG91dGVyID0gbmV3IFVpbnQ4QXJyYXkoOTYpOwogICAgZm9yIChpID0gMDsgaSA8IDY0OyBpKyspIHsKICAgICAgdmFyIGtiID0gaSA8IGtleS5sZW5ndGggPyBrZXlbaV0gOiAwOwogICAgICBpbm5lcltpXSA9IGtiIF4gMHgzNjsKICAgICAgb3V0ZXJbaV0gPSBrYiBeIDB4NWM7CiAgICB9CiAgICBpbm5lci5zZXQobXNnQnl0ZXMsIDY0KTsKICAgIG91dGVyLnNldChzaGEyNTZCeXRlcyhpbm5lciksIDY0KTsKICAgIHJldHVybiBzaGEyNTZCeXRlcyhvdXRlcik7CiAgfQoKICAvLyAtLS0tLS0tLS0tIFBCS0RGMi1ITUFDLVNIQTI1Nu+8iFdlYkNyeXB0byDpu5jorqQgU0hBLTI1Nu+8iSAtLS0tLS0tLS0tCiAgZnVuY3Rpb24gcGJrZGYyKHBhc3N3b3JkLCBzYWx0LCBpdGVyYXRpb25zLCBka0xlbikgewogICAgdmFyIHB3ID0gaG1hY1BhZEtleShwYXNzd29yZCk7CiAgICB2YXIgYmxvY2tzID0gTWF0aC5jZWlsKGRrTGVuIC8gMzIpOwogICAgdmFyIG91dCA9IG5ldyBVaW50OEFycmF5KGJsb2NrcyAqIDMyKTsKICAgIHZhciBtc2dMZW4gPSBzYWx0Lmxlbmd0aCArIDQ7CiAgICB2YXIgbXNnID0gbmV3IFVpbnQ4QXJyYXkobXNnTGVuKTsKICAgIG1zZy5zZXQoc2FsdCk7CiAgICB2YXIgZHYgPSBuZXcgRGF0YVZpZXcobXNnLmJ1ZmZlcik7CiAgICB2YXIgbyA9IDA7CiAgICBmb3IgKHZhciBiID0gMTsgYiA8PSBibG9ja3M7IGIrKykgewogICAgICBkdi5zZXRVaW50MzIoc2FsdC5sZW5ndGgsIGIpOwogICAgICB2YXIgdSA9IGhtYWNXaXRoUGFkKHB3LCBtc2cpOyAgICAgICAgICAvLyBVMSA9IFBSRihQLCBTIHx8IElOVChiKSkKICAgICAgdmFyIHQgPSB1LnNsaWNlKCk7CiAgICAgIGZvciAodmFyIGl0ID0gMTsgaXQgPCBpdGVyYXRpb25zOyBpdCsrKSB7CiAgICAgICAgdSA9IGhtYWNXaXRoUGFkKHB3LCB1KTsgICAgICAgICAgICAgIC8vIFVjID0gUFJGKFAsIFVjLTEpCiAgICAgICAgZm9yICh2YXIgaSA9IDA7IGkgPCAzMjsgaSsrKSB0W2ldIF49IHVbaV07CiAgICAgIH0KICAgICAgb3V0LnNldCh0LnN1YmFycmF5KDAsIE1hdGgubWluKDMyLCBka0xlbiAtIG8pKSwgbyk7CiAgICAgIG8gKz0gMzI7CiAgICB9CiAgICByZXR1cm4gb3V0LnN1YmFycmF5KDAsIGRrTGVuKTsKICB9CgogIC8vIOWIhuWdl+W8guatpSBQQktERjLvvJozMTBrIOasoei/reS7o+WcqOaJi+acuuS4iuimgeWlveWHoOenku+8jOWQjOatpei3keS8muWGu+e7k+mhtemdouOAggogIC8vIOavjyBjaHVuayDmrKHov63ku6Porqnlh7rkuIDkuKrlro/ku7vliqHvvIxVSSDkv53mjIHlk43lupTvvIjmjInpkq7mraTml7blt7LnpoHnlKjvvInjgIIKICBmdW5jdGlvbiBwYmtkZjJBc3luYyhwYXNzd29yZCwgc2FsdCwgaXRlcmF0aW9ucywgZGtMZW4pIHsKICAgIHZhciBwdyA9IGhtYWNQYWRLZXkocGFzc3dvcmQpOwogICAgdmFyIGJsb2NrcyA9IE1hdGguY2VpbChka0xlbiAvIDMyKTsKICAgIHZhciBvdXQgPSBuZXcgVWludDhBcnJheShibG9ja3MgKiAzMik7CiAgICB2YXIgbXNnID0gbmV3IFVpbnQ4QXJyYXkoc2FsdC5sZW5ndGggKyA0KTsKICAgIG1zZy5zZXQoc2FsdCk7CiAgICB2YXIgZHYgPSBuZXcgRGF0YVZpZXcobXNnLmJ1ZmZlcik7CiAgICB2YXIgY2h1bmsgPSAyNTAwMDsKICAgIHJldHVybiBuZXcgUHJvbWlzZShmdW5jdGlvbiAocmVzb2x2ZSwgcmVqZWN0KSB7CiAgICAgIHZhciBiID0gMSwgbyA9IDAsIHQsIHUsIHJlbWFpbmluZzsKICAgICAgZnVuY3Rpb24gc3RhcnRCbG9jaygpIHsKICAgICAgICBpZiAoYiA+IGJsb2NrcykgeyByZXNvbHZlKG91dC5zdWJhcnJheSgwLCBka0xlbikpOyByZXR1cm47IH0KICAgICAgICBkdi5zZXRVaW50MzIoc2FsdC5sZW5ndGgsIGIpOwogICAgICAgIHUgPSBobWFjV2l0aFBhZChwdywgbXNnKTsKICAgICAgICB0ID0gdS5zbGljZSgpOwogICAgICAgIHJlbWFpbmluZyA9IGl0ZXJhdGlvbnMgLSAxOwogICAgICAgIHNldFRpbWVvdXQoc3RlcCwgMCk7CiAgICAgIH0KICAgICAgZnVuY3Rpb24gc3RlcCgpIHsKICAgICAgICB0cnkgewogICAgICAgICAgdmFyIHN0b3BBdCA9IE1hdGgubWF4KDAsIHJlbWFpbmluZyAtIGNodW5rKTsKICAgICAgICAgIHdoaWxlIChyZW1haW5pbmcgPiBzdG9wQXQpIHsKICAgICAgICAgICAgdSA9IGhtYWNXaXRoUGFkKHB3LCB1KTsKICAgICAgICAgICAgZm9yICh2YXIgaSA9IDA7IGkgPCAzMjsgaSsrKSB0W2ldIF49IHVbaV07CiAgICAgICAgICAgIHJlbWFpbmluZy0tOwogICAgICAgICAgfQogICAgICAgICAgaWYgKHJlbWFpbmluZyA+IDApIHsgc2V0VGltZW91dChzdGVwLCAwKTsgcmV0dXJuOyB9CiAgICAgICAgICBvdXQuc2V0KHQuc3ViYXJyYXkoMCwgTWF0aC5taW4oMzIsIGRrTGVuIC0gbykpLCBvKTsKICAgICAgICAgIG8gKz0gMzI7IGIrKzsKICAgICAgICAgIHN0YXJ0QmxvY2soKTsKICAgICAgICB9IGNhdGNoIChlcnJvcikgeyByZWplY3QoZXJyb3IpOyB9CiAgICAgIH0KICAgICAgc3RhcnRCbG9jaygpOwogICAgfSk7CiAgfQoKICAvLyBQQktERjIg54Ot6Lev5b6E77ya5a+G6ZKl5Y+q5aGr5YWF5LiA5qyh77yM5q+P6L2u5LuF5Y6L57yp5Lik5Liq5Z2X44CCCiAgZnVuY3Rpb24gaG1hY1BhZEtleShrZXkpIHsKICAgIHZhciBrID0ga2V5Lmxlbmd0aCA+IDY0ID8gc2hhMjU2Qnl0ZXMoa2V5KSA6IGtleTsKICAgIHZhciBpcGFkID0gbmV3IFVpbnQ4QXJyYXkoNjQpLCBvcGFkID0gbmV3IFVpbnQ4QXJyYXkoNjQpOwogICAgZm9yICh2YXIgaSA9IDA7IGkgPCA2NDsgaSsrKSB7CiAgICAgIHZhciBrYiA9IGkgPCBrLmxlbmd0aCA/IGtbaV0gOiAwOwogICAgICBpcGFkW2ldID0ga2IgXiAweDM2OwogICAgICBvcGFkW2ldID0ga2IgXiAweDVjOwogICAgfQogICAgcmV0dXJuIHsgaXBhZDogaXBhZCwgb3BhZDogb3BhZCB9OwogIH0KCiAgZnVuY3Rpb24gaG1hY1dpdGhQYWQocGFkZGVkLCBtc2cpIHsKICAgIHZhciBpbm5lciA9IG5ldyBVaW50OEFycmF5KDY0ICsgbXNnLmxlbmd0aCk7CiAgICBpbm5lci5zZXQocGFkZGVkLmlwYWQpOwogICAgaW5uZXIuc2V0KG1zZywgNjQpOwogICAgdmFyIG91dGVyID0gbmV3IFVpbnQ4QXJyYXkoOTYpOwogICAgb3V0ZXIuc2V0KHBhZGRlZC5vcGFkKTsKICAgIG91dGVyLnNldChzaGEyNTZCeXRlcyhpbm5lciksIDY0KTsKICAgIHJldHVybiBzaGEyNTZCeXRlcyhvdXRlcik7CiAgfQoKICAvLyAtLS0tLS0tLS0tIEFFU++8iOS7heWKoOWvhuaWueWQke+8m0dDTSDop6Plr4bkuZ/lj6rnlKjmraPlkJHliIbnu4TvvIkgLS0tLS0tLS0tLQogIC8vIFMtYm94IOeUsSBHRigyXjgpIOaxgumAhiArIOS7v+WwhOWPmOaNoueUn+aIkO+8jOWFjeaJi+WGmSAyNTYg6aG55bi46YeP6KGo5Ye66ZSZ44CCCiAgdmFyIFNCT1ggPSAoZnVuY3Rpb24gKCkgewogICAgdmFyIGV4cCA9IG5ldyBVaW50OEFycmF5KDI1NiksIGxvZyA9IG5ldyBVaW50OEFycmF5KDI1Nik7CiAgICB2YXIgeCA9IDE7CiAgICBmb3IgKHZhciBpID0gMDsgaSA8IDI1NTsgaSsrKSB7CiAgICAgIGV4cFtpXSA9IHg7CiAgICAgIGxvZ1t4XSA9IGk7CiAgICAgIC8vIDMg5pivIEdGKDJeOCkg55qE5pys5Y6f5YWD77yIMiDkuI3mmK/vvJrlroPlj6rnlJ/miJAgNTEg6Zi25a2Q576k77yJ77yMeMK3MyA9IHjCtzIg4oqVIHgKICAgICAgeCA9ICh4IF4gKCh4IDw8IDEpIF4gKCh4ICYgMHg4MCkgPyAweDFiIDogMCkpKSAmIDB4ZmY7CiAgICB9CiAgICB2YXIgc2JveCA9IG5ldyBVaW50OEFycmF5KDI1Nik7CiAgICBmb3IgKHZhciBiID0gMDsgYiA8IDI1NjsgYisrKSB7CiAgICAgIHZhciBpbnYgPSBiID09PSAwID8gMCA6IGV4cFsoMjU1IC0gbG9nW2JdKSAlIDI1NV07CiAgICAgIHZhciB2ID0gaW52OwogICAgICBpbnYgPSAoaW52IDw8IDEgfCBpbnYgPj4+IDcpICYgMHhmZjsKICAgICAgdiBePSBpbnY7CiAgICAgIGludiA9IChpbnYgPDwgMSB8IGludiA+Pj4gNykgJiAweGZmOwogICAgICB2IF49IGludjsKICAgICAgaW52ID0gKGludiA8PCAxIHwgaW52ID4+PiA3KSAmIDB4ZmY7CiAgICAgIHYgXj0gaW52OwogICAgICBpbnYgPSAoaW52IDw8IDEgfCBpbnYgPj4+IDcpICYgMHhmZjsKICAgICAgdiBePSBpbnY7CiAgICAgIHNib3hbYl0gPSAodiBeIDB4NjMpICYgMHhmZjsKICAgIH0KICAgIHJldHVybiBzYm94OwogIH0pKCk7CgogIHZhciBSQ09OID0gWzB4MDEsIDB4MDIsIDB4MDQsIDB4MDgsIDB4MTAsIDB4MjAsIDB4NDAsIDB4ODAsIDB4MWIsIDB4MzZdOwoKICBmdW5jdGlvbiBzdWJXb3JkKHcpIHsKICAgIHJldHVybiAoKFNCT1hbKHcgPj4+IDI0KSAmIDB4ZmZdIDw8IDI0KSB8IChTQk9YWyh3ID4+PiAxNikgJiAweGZmXSA8PCAxNikgfAogICAgICAgICAgICAoU0JPWFsodyA+Pj4gOCkgJiAweGZmXSA8PCA4KSB8IFNCT1hbdyAmIDB4ZmZdKSA+Pj4gMDsKICB9CgogIC8vIEFFUy0yNTYg5a+G6ZKl5omp5bGV77yITms9OCwgTnI9MTQsIDYwIOS4quWtl++8iQogIGZ1bmN0aW9uIGV4cGFuZEtleShrZXkpIHsKICAgIHZhciB3ID0gbmV3IFVpbnQzMkFycmF5KDYwKSwgaTsKICAgIHZhciBrdiA9IG5ldyBEYXRhVmlldyhrZXkuYnVmZmVyLCBrZXkuYnl0ZU9mZnNldCwga2V5LmJ5dGVMZW5ndGgpOwogICAgZm9yIChpID0gMDsgaSA8IDg7IGkrKykgd1tpXSA9IGt2LmdldFVpbnQzMihpICogNCk7CiAgICBmb3IgKGkgPSA4OyBpIDwgNjA7IGkrKykgewogICAgICB2YXIgdCA9IHdbaSAtIDFdOwogICAgICBpZiAoaSAlIDggPT09IDApIHsKICAgICAgICB0ID0gKCh0IDw8IDgpIHwgKHQgPj4+IDI0KSkgPj4+IDA7ICAgICAgICAgICAvLyBSb3RXb3JkCiAgICAgICAgLy8gUkNPTiDlvILmiJbliLDlrZfnmoTmnIDpq5jlrZfoioLvvIhhMO+8ie+8jOS4jeaYr+acgOS9juWtl+iKggogICAgICAgIHQgPSAoc3ViV29yZCh0KSBeIChSQ09OW2kgLyA4IC0gMV0gPDwgMjQpKSA+Pj4gMDsKICAgICAgfSBlbHNlIGlmIChpICUgOCA9PT0gNCkgewogICAgICAgIHQgPSBzdWJXb3JkKHQpOwogICAgICB9CiAgICAgIHdbaV0gPSAod1tpIC0gOF0gXiB0KSA+Pj4gMDsKICAgIH0KICAgIHJldHVybiB3OwogIH0KCiAgZnVuY3Rpb24geHRpbWUoYikgeyByZXR1cm4gKChiIDw8IDEpIF4gKChiICYgMHg4MCkgPyAweDFiIDogMCkpICYgMHhmZjsgfQoKICAvLyDljZXlnZcgQUVTIOWKoOWvhu+8mnN0YXRlIOS4uiAxNiDlrZfoioLvvIjliJfkuLvluo/vvIzmoIflh4bluIPlsYDvvIkKICBmdW5jdGlvbiBlbmNyeXB0QmxvY2sodywgc3RhdGUpIHsKICAgIHZhciByLCBjLCBpLCB0LCBzID0gc3RhdGU7CiAgICB2YXIgd3YgPSBuZXcgRGF0YVZpZXcocy5idWZmZXIsIHMuYnl0ZU9mZnNldCwgMTYpOwogICAgZm9yIChjID0gMDsgYyA8IDQ7IGMrKykgewogICAgICB2YXIgayA9IHdbY107CiAgICAgIHd2LnNldFVpbnQzMihjICogNCwgd3YuZ2V0VWludDMyKGMgKiA0KSBeIGspOwogICAgfQogICAgZm9yIChyID0gMTsgciA8PSAxNDsgcisrKSB7CiAgICAgIGZvciAoaSA9IDA7IGkgPCAxNjsgaSsrKSBzW2ldID0gU0JPWFtzW2ldXTsgICAgICAgICAgICAgICAgICAgIC8vIFN1YkJ5dGVzCiAgICAgIHQgPSBzLnNsaWNlKCk7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBTaGlmdFJvd3MKICAgICAgc1sxXSA9IHRbNV07ICBzWzVdID0gdFs5XTsgIHNbOV0gPSB0WzEzXTsgc1sxM10gPSB0WzFdOwogICAgICBzWzJdID0gdFsxMF07IHNbNl0gPSB0WzE0XTsgc1sxMF0gPSB0WzJdOyBzWzE0XSA9IHRbNl07CiAgICAgIHNbM10gPSB0WzE1XTsgc1s3XSA9IHRbM107ICBzWzExXSA9IHRbN107IHNbMTVdID0gdFsxMV07CiAgICAgIGlmIChyICE9PSAxNCkgeyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBNaXhDb2x1bW5zCiAgICAgICAgZm9yIChjID0gMDsgYyA8IDQ7IGMrKykgewogICAgICAgICAgdmFyIGIgPSBjICogNDsKICAgICAgICAgIHZhciBhMCA9IHNbYl0sIGExID0gc1tiICsgMV0sIGEyID0gc1tiICsgMl0sIGEzID0gc1tiICsgM107CiAgICAgICAgICBzW2JdICAgICA9IHh0aW1lKGEwKSBeICh4dGltZShhMSkgXiBhMSkgXiBhMiBeIGEzOwogICAgICAgICAgc1tiICsgMV0gPSBhMCBeIHh0aW1lKGExKSBeICh4dGltZShhMikgXiBhMikgXiBhMzsKICAgICAgICAgIHNbYiArIDJdID0gYTAgXiBhMSBeIHh0aW1lKGEyKSBeICh4dGltZShhMykgXiBhMyk7CiAgICAgICAgICBzW2IgKyAzXSA9ICh4dGltZShhMCkgXiBhMCkgXiBhMSBeIGEyIF4geHRpbWUoYTMpOwogICAgICAgIH0KICAgICAgfQogICAgICB2YXIgczIgPSBuZXcgRGF0YVZpZXcocy5idWZmZXIsIHMuYnl0ZU9mZnNldCwgMTYpOwogICAgICBmb3IgKGMgPSAwOyBjIDwgNDsgYysrKSB7CiAgICAgICAgdmFyIGtrID0gd1tyICogNCArIGNdOwogICAgICAgIHMyLnNldFVpbnQzMihjICogNCwgczIuZ2V0VWludDMyKGMgKiA0KSBeIGtrKTsKICAgICAgfQogICAgfQogICAgcmV0dXJuIHM7CiAgfQoKICAvLyAtLS0tLS0tLS0tIEdGKDJeMTI4KSDkuZjms5XkuI4gR0hBU0jvvIhTUCA4MDAtMzhE77yJIC0tLS0tLS0tLS0KICAvLyDkvY3luo/nuqblrprvvJpiaXQwID0g5a2X6IqCIDAg55qEIE1TQu+8m+S5mCB4ID0g5pW05L2T5Y+z56e7IDEg5L2N77yM5rqi5Ye65pe2IFhPUiAweGUxIOWIsOmmluWtl+iKguOAggogIC8vIOmbtuWIhumFjeWunueOsO+8mmdoYXNoIOWvueavjyBNQiDlr4bmlofpg73opoHotbDkuIDpgY3vvIzng63ngrnkuIrkuI3lgZrku7vkvZUgc2xpY2XjgIIKICBmdW5jdGlvbiBnbXVsSW50byhaLCBWLCBYKSB7CiAgICAvLyBaID0gWCDCtyBW77yI6LCD55So5ZCOIFYg5YaF5a655Lya6KKr56C05Z2P77yJCiAgICBmb3IgKHZhciBqID0gMDsgaiA8IDE2OyBqKyspIFpbal0gPSAwOwogICAgZm9yICh2YXIgaSA9IDA7IGkgPCAxMjg7IGkrKykgewogICAgICBpZiAoKFhbaSA+PiAzXSAmICgweDgwID4+IChpICYgNykpKSAhPT0gMCkgewogICAgICAgIGZvciAoaiA9IDA7IGogPCAxNjsgaisrKSBaW2pdIF49IFZbal07CiAgICAgIH0KICAgICAgdmFyIGxzYiA9IFZbMTVdICYgMTsKICAgICAgZm9yIChqID0gMTU7IGogPiAwOyBqLS0pIFZbal0gPSAoKFZbal0gPj4+IDEpIHwgKChWW2ogLSAxXSAmIDEpIDw8IDcpKSAmIDB4ZmY7CiAgICAgIFZbMF0gPj4+PSAxOwogICAgICBpZiAobHNiKSBWWzBdIF49IDB4ZTE7CiAgICB9CiAgfQoKICBmdW5jdGlvbiBnaGFzaChILCBkYXRhKSB7CiAgICB2YXIgWSA9IG5ldyBVaW50OEFycmF5KDE2KSwgWiA9IG5ldyBVaW50OEFycmF5KDE2KSwgViA9IG5ldyBVaW50OEFycmF5KDE2KTsKICAgIHZhciBqLCBvZmY7CiAgICBmb3IgKG9mZiA9IDA7IG9mZiA8IGRhdGEubGVuZ3RoOyBvZmYgKz0gMTYpIHsKICAgICAgZm9yIChqID0gMDsgaiA8IDE2OyBqKyspIFlbal0gXj0gZGF0YVtvZmYgKyBqXSB8fCAwOwogICAgICBWLnNldChIKTsKICAgICAgZ211bEludG8oWiwgViwgWSk7CiAgICAgIGZvciAoaiA9IDA7IGogPCAxNjsgaisrKSB7IFlbal0gPSBaW2pdOyB9CiAgICB9CiAgICByZXR1cm4gWTsKICB9CgogIC8vIDQtYml0IOafpeihqOWKoOmAn++8muavj+WvhumSpeW7uiAxNiDlvKDooajvvIjnuqYgNEtC77yJ77yM5q+P5Z2XIDMyIOasoeafpeihqOabv+S7oyAxMjgg6L2u6L+t5Luj44CCCiAgLy8gVFtqXVt2XSA9IEdGTVVMKHYg5pS+5Yiw56ysIGog5Liq5Y2K5a2X6IqC55qE5Z2XLCBIKeOAgmog5YG24oaS6auY5Y2K5a2X6IqC77yMaiDlpYfihpLkvY7ljYrlrZfoioLjgIIKICBmdW5jdGlvbiBidWlsZFRhYmxlcyhIKSB7CiAgICB2YXIgVCA9IFtdLCBqLCB2OwogICAgZm9yIChqID0gMDsgaiA8IDMyOyBqKyspIHsKICAgICAgdmFyIHRibCA9IFtdOwogICAgICBmb3IgKHYgPSAwOyB2IDwgMTY7IHYrKykgewogICAgICAgIHZhciBYID0gbmV3IFVpbnQ4QXJyYXkoMTYpOwogICAgICAgIFhbaiA+PiAxXSA9IChqICYgMSkgPyB2IDogKCh2IDw8IDQpICYgMHhmZik7CiAgICAgICAgdmFyIFogPSBuZXcgVWludDhBcnJheSgxNiksIFYgPSBILnNsaWNlKCk7CiAgICAgICAgZ211bEludG8oWiwgViwgWCk7CiAgICAgICAgdGJsLnB1c2goWik7CiAgICAgIH0KICAgICAgVC5wdXNoKHRibCk7CiAgICB9CiAgICByZXR1cm4gVDsKICB9CgogIGZ1bmN0aW9uIGdoYXNoVGFibGUoVCwgZGF0YSkgewogICAgdmFyIFkgPSBuZXcgVWludDhBcnJheSgxNiksIE4gPSBuZXcgVWludDhBcnJheSgxNik7CiAgICB2YXIgaywgaiwgb2ZmOwogICAgZm9yIChvZmYgPSAwOyBvZmYgPCBkYXRhLmxlbmd0aDsgb2ZmICs9IDE2KSB7CiAgICAgIGZvciAoayA9IDA7IGsgPCAxNjsgaysrKSBZW2tdIF49IGRhdGFbb2ZmICsga10gfHwgMDsKICAgICAgZm9yIChrID0gMDsgayA8IDE2OyBrKyspIE5ba10gPSAwOwogICAgICBmb3IgKGogPSAwOyBqIDwgMzI7IGorKykgewogICAgICAgIHZhciB5YiA9IFlbaiA+PiAxXTsKICAgICAgICB2YXIgbmliID0gKGogJiAxKSA/ICh5YiAmIDE1KSA6ICh5YiA+PiA0KTsKICAgICAgICB2YXIgdCA9IFRbal1bbmliXTsKICAgICAgICBmb3IgKGsgPSAwOyBrIDwgMTY7IGsrKykgTltrXSBePSB0W2tdOwogICAgICB9CiAgICAgIGZvciAoayA9IDA7IGsgPCAxNjsgaysrKSBZW2tdID0gTltrXTsKICAgIH0KICAgIHJldHVybiBZOwogIH0KCiAgLy8gLS0tLS0tLS0tLSBBRVMtR0NN77yITklTVCBTUCA4MDAtMzhE77yMSVY9MTJC77yMdGFnPTE2Qu+8jOaXoCBBQUTvvIkgLS0tLS0tLS0tLQogIC8vIDEyIOWtl+iKgiBJViDnmoQgR0NN77yaSjAgPSBJVnx8MHgwMDAwMDHvvIh0YWcg5o6p56CB77yJ77yM6aaW5LiqIEtleXN0cmVhbSDlnZfnlKggSVZ8fDB4MDAwMDAy44CCCiAgZnVuY3Rpb24gZ2NtRW5jcnlwdCh3LCBpdiwgcGxhaW50ZXh0LCBUKSB7CiAgICB2YXIgY291bnRlciA9IG5ldyBVaW50OEFycmF5KDE2KTsKICAgIHZhciBrcyA9IG5ldyBVaW50OEFycmF5KDE2KTsKICAgIHZhciBvdXQgPSBuZXcgVWludDhBcnJheShwbGFpbnRleHQubGVuZ3RoKTsKICAgIHZhciBqMCwgaSwgb2ZmLCBuOwogICAgY291bnRlci5zZXQoaXYpOwogICAgY291bnRlclsxNV0gPSAxOwogICAgdmFyIHNjcmF0Y2ggPSBuZXcgVWludDhBcnJheSgxNik7CiAgICBzY3JhdGNoLnNldChpdik7IHNjcmF0Y2hbMTVdID0gMTsKICAgIGowID0gZW5jcnlwdEJsb2NrKHcsIHNjcmF0Y2guc2xpY2UoKSk7ICAgICAgICAgLy8gdGFnIG1hc2sgPSBFKEssIEowKQogICAgdmFyIEggPSBlbmNyeXB0QmxvY2sodywgbmV3IFVpbnQ4QXJyYXkoMTYpKTsgICAvLyBIID0gRShLLCAwXjEyOCnvvIgxMkIgSVYg54m55L6L77yJCiAgICBpZiAoIVQpIFQgPSBidWlsZFRhYmxlcyhIKTsKICAgIGZvciAob2ZmID0gMDsgb2ZmIDwgcGxhaW50ZXh0Lmxlbmd0aDsgb2ZmICs9IDE2KSB7CiAgICAgIC8vIOiuoeaVsOWZqCArMe+8iDMyIOS9jeWkp+err++8jOS7jiBJVnx8MSDotbfvvIkKICAgICAgZm9yIChpID0gMTU7IGkgPj0gMTI7IGktLSkgeyBjb3VudGVyW2ldID0gKGNvdW50ZXJbaV0gKyAxKSAmIDB4ZmY7IGlmIChjb3VudGVyW2ldKSBicmVhazsgfQogICAgICBrcy5zZXQoY291bnRlcik7CiAgICAgIGVuY3J5cHRCbG9jayh3LCBrcyk7CiAgICAgIG4gPSBNYXRoLm1pbigxNiwgcGxhaW50ZXh0Lmxlbmd0aCAtIG9mZik7CiAgICAgIGZvciAoaSA9IDA7IGkgPCBuOyBpKyspIG91dFtvZmYgKyBpXSA9IHBsYWludGV4dFtvZmYgKyBpXSBeIGtzW2ldOwogICAgfQogICAgLy8gR0hBU0goQyDpm7bloavlhYXliLAgMTZCIOWdlyB8fCBsZW4oQSk9MCg2NGIpIHx8IGxlbihDKSo4KDY0Yikp4oCU4oCU5rOo5oSP5piv5a+55a+G5paHIEPvvIzkuI3mmK/mmI7mlocKICAgIHZhciB0b3RhbCA9IChwbGFpbnRleHQubGVuZ3RoICsgMTUgJiB+MTUpICsgMTY7CiAgICB2YXIgZ2hhc2hJbiA9IG5ldyBVaW50OEFycmF5KHRvdGFsKTsKICAgIGdoYXNoSW4uc2V0KG91dCk7CiAgICB2YXIgbHYgPSBuZXcgRGF0YVZpZXcoZ2hhc2hJbi5idWZmZXIpOwogICAgbHYuc2V0VWludDMyKHRvdGFsIC0gOCwgTWF0aC5mbG9vcihwbGFpbnRleHQubGVuZ3RoICogOCAvIDQyOTQ5NjcyOTYpKTsKICAgIGx2LnNldFVpbnQzMih0b3RhbCAtIDQsIChwbGFpbnRleHQubGVuZ3RoICogOCkgPj4+IDApOwogICAgdmFyIFMgPSBnaGFzaFRhYmxlKFQsIGdoYXNoSW4pOwogICAgLy8gdGFnID0gR0hBU0goLi4uKSDiipUgRShLLCBKMCkKICAgIHZhciB0YWcgPSBuZXcgVWludDhBcnJheSgxNik7CiAgICBmb3IgKGkgPSAwOyBpIDwgMTY7IGkrKykgdGFnW2ldID0gU1tpXSBeIGowW2ldOwogICAgcmV0dXJuIHsgY2lwaGVydGV4dDogb3V0LCB0YWc6IHRhZyB9OwogIH0KCiAgZnVuY3Rpb24gZ2NtRGVjcnlwdCh3LCBpdiwgY2lwaGVydGV4dCwgdGFnLCBUKSB7CiAgICAvLyBHQ00g6Kej5a+G5Y+q6ZyA5q2j5ZCR5YiG57uE77ya5YWIIEdIQVNIIOmqjCB0YWfvvIzlho0gQ1RSIOi/mOWOn+aYjuaWh+OAggogICAgdmFyIGowLCBzY3JhdGNoID0gbmV3IFVpbnQ4QXJyYXkoMTYpLCBpOwogICAgc2NyYXRjaC5zZXQoaXYpOyBzY3JhdGNoWzE1XSA9IDE7CiAgICBqMCA9IGVuY3J5cHRCbG9jayh3LCBzY3JhdGNoLnNsaWNlKCkpOwogICAgdmFyIEggPSBlbmNyeXB0QmxvY2sodywgbmV3IFVpbnQ4QXJyYXkoMTYpKTsgICAvLyBIID0gRShLLCAwXjEyOCkKICAgIGlmICghVCkgVCA9IGJ1aWxkVGFibGVzKEgpOwogICAgdmFyIHRvdGFsID0gKGNpcGhlcnRleHQubGVuZ3RoICsgMTUgJiB+MTUpICsgMTY7CiAgICB2YXIgZ2hhc2hJbiA9IG5ldyBVaW50OEFycmF5KHRvdGFsKTsKICAgIGdoYXNoSW4uc2V0KGNpcGhlcnRleHQpOwogICAgdmFyIGx2ID0gbmV3IERhdGFWaWV3KGdoYXNoSW4uYnVmZmVyKTsKICAgIGx2LnNldFVpbnQzMih0b3RhbCAtIDgsIE1hdGguZmxvb3IoY2lwaGVydGV4dC5sZW5ndGggKiA4IC8gNDI5NDk2NzI5NikpOwogICAgbHYuc2V0VWludDMyKHRvdGFsIC0gNCwgKGNpcGhlcnRleHQubGVuZ3RoICogOCkgPj4+IDApOwogICAgdmFyIFMgPSBnaGFzaFRhYmxlKFQsIGdoYXNoSW4pOwogICAgdmFyIGV4cGVjdGVkID0gbmV3IFVpbnQ4QXJyYXkoMTYpOwogICAgZm9yIChpID0gMDsgaSA8IDE2OyBpKyspIGV4cGVjdGVkW2ldID0gU1tpXSBeIGowW2ldOwogICAgLy8g5a6a6ZW/5q+U6L6D77yI5YWc5bqV5bGC5LiN6L+95rGC5Lil5qC85oGS5a6a5pe26Ze077yM5L2G5LiN5YGa55+t6Lev5pep6YCA77yJCiAgICB2YXIgZGlmZiA9IDA7CiAgICBmb3IgKGkgPSAwOyBpIDwgMTY7IGkrKykgZGlmZiB8PSBleHBlY3RlZFtpXSBeIHRhZ1tpXTsKICAgIGlmIChkaWZmICE9PSAwKSB0aHJvdyBuZXcgRXJyb3IoJ2RlY3J5cHQgZmFpbGVkJyk7CiAgICB2YXIgb3V0ID0gbmV3IFVpbnQ4QXJyYXkoY2lwaGVydGV4dC5sZW5ndGgpOwogICAgdmFyIGNvdW50ZXIgPSBuZXcgVWludDhBcnJheSgxNik7CiAgICBjb3VudGVyLnNldChpdik7CiAgICBjb3VudGVyWzE1XSA9IDE7ICAgLy8gQ1RSIOi1t+eCueS4juWKoOWvhuerr+S4gOiHtO+8mummluS4quaVsOaNruWdl+eUqCBJVuKAljLvvIhJVuKAljEg5b2SIEow77yJCiAgICB2YXIga3MgPSBuZXcgVWludDhBcnJheSgxNik7CiAgICB2YXIgb2ZmLCBuOwogICAgZm9yIChvZmYgPSAwOyBvZmYgPCBjaXBoZXJ0ZXh0Lmxlbmd0aDsgb2ZmICs9IDE2KSB7CiAgICAgIGZvciAoaSA9IDE1OyBpID49IDEyOyBpLS0pIHsgY291bnRlcltpXSA9IChjb3VudGVyW2ldICsgMSkgJiAweGZmOyBpZiAoY291bnRlcltpXSkgYnJlYWs7IH0KICAgICAga3Muc2V0KGNvdW50ZXIpOwogICAgICBlbmNyeXB0QmxvY2sodywga3MpOwogICAgICBuID0gTWF0aC5taW4oMTYsIGNpcGhlcnRleHQubGVuZ3RoIC0gb2ZmKTsKICAgICAgZm9yIChpID0gMDsgaSA8IG47IGkrKykgb3V0W29mZiArIGldID0gY2lwaGVydGV4dFtvZmYgKyBpXSBeIGtzW2ldOwogICAgfQogICAgcmV0dXJuIG91dDsKICB9CgogIC8vIC0tLS0tLS0tLS0gV2ViQ3J5cHRvIOmjjuagvOaOpeWPo++8iOS7heimhuebliBhcHAuanMg55qE6LCD55So6Z2i77yJIC0tLS0tLS0tLS0KICBmdW5jdGlvbiB0b0J5dGVzKHgpIHsKICAgIGlmICh4IGluc3RhbmNlb2YgQXJyYXlCdWZmZXIpIHJldHVybiBuZXcgVWludDhBcnJheSh4KTsKICAgIGlmIChBcnJheUJ1ZmZlci5pc1ZpZXcoeCkpIHJldHVybiBuZXcgVWludDhBcnJheSh4LmJ1ZmZlciwgeC5ieXRlT2Zmc2V0LCB4LmJ5dGVMZW5ndGgpOwogICAgdGhyb3cgbmV3IFR5cGVFcnJvcignZXhwZWN0ZWQgQnVmZmVyU291cmNlJyk7CiAgfQoKICBmdW5jdGlvbiBpbXBvcnRLZXkoZm9ybWF0LCBrZXlEYXRhLCBhbGcsIGV4dHJhY3RhYmxlLCBrZXlVc2FnZXMpIHsKICAgIGlmIChmb3JtYXQgIT09ICdyYXcnKSB7CiAgICAgIHJldHVybiBQcm9taXNlLnJlamVjdChuZXcgRXJyb3IoJ3Vuc3VwcG9ydGVkIGltcG9ydEtleTogJyArIGZvcm1hdCArICcvJyArIGFsZykpOwogICAgfQogICAgaWYgKGFsZyA9PT0gJ1BCS0RGMicpIHsKICAgICAgcmV0dXJuIFByb21pc2UucmVzb2x2ZSh7IF9fZmJrOiAnUEJLREYyLXJhdycsIGJ5dGVzOiB0b0J5dGVzKGtleURhdGEpIH0pOwogICAgfQogICAgaWYgKGFsZyA9PT0gJ0FFUy1HQ00nIHx8IChhbGcgJiYgYWxnLm5hbWUgPT09ICdBRVMtR0NNJykpIHsKICAgICAgLy8gd2tleSDlr7zlhaXvvJozMiDlrZfoioLljp/lp4vlr4bpkqXnm7TmjqXmianlsZXmiJAgQUVTIOi9ruWvhumSpe+8iEdDTSDmn6XooajlnKgKICAgICAgLy8gZW5jcnlwdC9kZWNyeXB0IOmHjOe7jyBsYXp5R2NtIOaDsOaAp+aMguS4iu+8ieOAggogICAgICB2YXIgcmF3ID0gdG9CeXRlcyhrZXlEYXRhKTsKICAgICAgaWYgKHJhdy5sZW5ndGggIT09IDMyKSByZXR1cm4gUHJvbWlzZS5yZWplY3QobmV3IEVycm9yKCdpbXBvcnRLZXk6IEFFUy1HQ00gbmVlZHMgMjU2LWJpdCBrZXknKSk7CiAgICAgIHJldHVybiBQcm9taXNlLnJlc29sdmUoeyBfX2ZiazogJ0FFUy1HQ00nLCB3OiBleHBhbmRLZXkocmF3KSB9KTsKICAgIH0KICAgIHJldHVybiBQcm9taXNlLnJlamVjdChuZXcgRXJyb3IoJ3Vuc3VwcG9ydGVkIGltcG9ydEtleTogJyArIGZvcm1hdCArICcvJyArIGFsZykpOwogIH0KCiAgZnVuY3Rpb24gZGVyaXZlQml0cyhhbGcsIGJhc2VLZXksIGxlbmd0aCkgewogICAgaWYgKCFiYXNlS2V5IHx8IGJhc2VLZXkuX19mYmsgIT09ICdQQktERjItcmF3JykgewogICAgICByZXR1cm4gUHJvbWlzZS5yZWplY3QobmV3IEVycm9yKCdkZXJpdmVCaXRzOiBpbnZhbGlkIGJhc2Uga2V5JykpOwogICAgfQogICAgaWYgKGFsZy5uYW1lICE9PSAnUEJLREYyJyB8fCBTdHJpbmcoYWxnLmhhc2gpLnRvVXBwZXJDYXNlKCkgIT09ICdTSEEtMjU2JykgewogICAgICByZXR1cm4gUHJvbWlzZS5yZWplY3QobmV3IEVycm9yKCdkZXJpdmVCaXRzOiB1bnN1cHBvcnRlZCBwYXJhbXMnKSk7CiAgICB9CiAgICBpZiAoIWxlbmd0aCB8fCBsZW5ndGggJSA4ICE9PSAwKSB7CiAgICAgIHJldHVybiBQcm9taXNlLnJlamVjdChuZXcgRXJyb3IoJ2Rlcml2ZUJpdHM6IGludmFsaWQgbGVuZ3RoJykpOwogICAgfQogICAgcmV0dXJuIHBia2RmMkFzeW5jKGJhc2VLZXkuYnl0ZXMsIHRvQnl0ZXMoYWxnLnNhbHQpLCBhbGcuaXRlcmF0aW9ucywgbGVuZ3RoIC8gOCkKICAgICAgLnRoZW4oZnVuY3Rpb24gKHJhdykgeyByZXR1cm4gcmF3LmJ1ZmZlcjsgfSk7CiAgfQoKICBmdW5jdGlvbiBkZXJpdmVLZXkoYWxnLCBiYXNlS2V5LCBkZXJpdmVkS2V5QWxnb3JpdGhtLCBleHRyYWN0YWJsZSwga2V5VXNhZ2VzKSB7CiAgICBpZiAoIWJhc2VLZXkgfHwgYmFzZUtleS5fX2ZiayAhPT0gJ1BCS0RGMi1yYXcnKSB7CiAgICAgIHJldHVybiBQcm9taXNlLnJlamVjdChuZXcgRXJyb3IoJ2Rlcml2ZUtleTogaW52YWxpZCBiYXNlIGtleScpKTsKICAgIH0KICAgIGlmIChhbGcubmFtZSAhPT0gJ1BCS0RGMicgfHwgU3RyaW5nKGFsZy5oYXNoKS50b1VwcGVyQ2FzZSgpICE9PSAnU0hBLTI1NicpIHsKICAgICAgcmV0dXJuIFByb21pc2UucmVqZWN0KG5ldyBFcnJvcignZGVyaXZlS2V5OiB1bnN1cHBvcnRlZCBwYXJhbXMnKSk7CiAgICB9CiAgICBpZiAoIWRlcml2ZWRLZXlBbGdvcml0aG0gfHwgZGVyaXZlZEtleUFsZ29yaXRobS5uYW1lICE9PSAnQUVTLUdDTScgfHwgZGVyaXZlZEtleUFsZ29yaXRobS5sZW5ndGggIT09IDI1NikgewogICAgICByZXR1cm4gUHJvbWlzZS5yZWplY3QobmV3IEVycm9yKCdkZXJpdmVLZXk6IHVuc3VwcG9ydGVkIHRhcmdldCcpKTsKICAgIH0KICAgIHJldHVybiBQcm9taXNlLnJlc29sdmUoKS50aGVuKGZ1bmN0aW9uICgpIHsKICAgICAgcmV0dXJuIHBia2RmMkFzeW5jKGJhc2VLZXkuYnl0ZXMsIHRvQnl0ZXMoYWxnLnNhbHQpLCBhbGcuaXRlcmF0aW9ucywgMzIpOwogICAgfSkudGhlbihmdW5jdGlvbiAocmF3KSB7CiAgICAgIHZhciBrZXkgPSB7IF9fZmJrOiAnQUVTLUdDTScsIHc6IGV4cGFuZEtleShyYXcpIH07CiAgICAgIC8vIEdDTSDnmoQgR0hBU0gg5a2Q5a+G6ZKl77yIRShLLDBeMTI4Ke+8ieS4jiAzMiDlvKDmn6Xooajlj6rnrpfkuIDmrKHvvIzmjILliLAga2V5IOS4iuWkjeeUqOOAggogICAgICB2YXIgSCA9IGVuY3J5cHRCbG9jayhrZXkudywgbmV3IFVpbnQ4QXJyYXkoMTYpKTsKICAgICAga2V5Ll9fZ2NtID0geyBIOiBILCBUOiBidWlsZFRhYmxlcyhIKSB9OwogICAgICByZXR1cm4ga2V5OwogICAgfSk7CiAgfQoKICBmdW5jdGlvbiBlbmNyeXB0KGFsZywga2V5LCBkYXRhKSB7CiAgICBpZiAoIWtleSB8fCBrZXkuX19mYmsgIT09ICdBRVMtR0NNJyB8fCBhbGcubmFtZSAhPT0gJ0FFUy1HQ00nKSB7CiAgICAgIHJldHVybiBQcm9taXNlLnJlamVjdChuZXcgRXJyb3IoJ2VuY3J5cHQ6IHVuc3VwcG9ydGVkJykpOwogICAgfQogICAgdHJ5IHsKICAgICAgdmFyIGl2ID0gdG9CeXRlcyhhbGcuaXYpOwogICAgICBpZiAoaXYubGVuZ3RoICE9PSAxMikgdGhyb3cgbmV3IEVycm9yKCdJViBtdXN0IGJlIDEyIGJ5dGVzJyk7CiAgICAgIHZhciBnMiA9IGtleS5fX2djbSB8fCAoa2V5Ll9fZ2NtID0gbGF6eUdjbShrZXkpKTsKICAgICAgdmFyIHIgPSBnY21FbmNyeXB0KGtleS53LCBpdiwgdG9CeXRlcyhkYXRhKSwgZzIuVCk7CiAgICAgIHZhciBvdXQgPSBuZXcgVWludDhBcnJheShyLmNpcGhlcnRleHQubGVuZ3RoICsgMTYpOwogICAgICBvdXQuc2V0KHIuY2lwaGVydGV4dCk7CiAgICAgIG91dC5zZXQoci50YWcsIHIuY2lwaGVydGV4dC5sZW5ndGgpOwogICAgICByZXR1cm4gUHJvbWlzZS5yZXNvbHZlKG91dC5idWZmZXIpOwogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgcmV0dXJuIFByb21pc2UucmVqZWN0KGVycm9yKTsKICAgIH0KICB9CgogIGZ1bmN0aW9uIGxhenlHY20oa2V5KSB7CiAgICB2YXIgSCA9IGVuY3J5cHRCbG9jayhrZXkudywgbmV3IFVpbnQ4QXJyYXkoMTYpKTsKICAgIHJldHVybiB7IEg6IEgsIFQ6IGJ1aWxkVGFibGVzKEgpIH07CiAgfQoKICBmdW5jdGlvbiBkZWNyeXB0KGFsZywga2V5LCBkYXRhKSB7CiAgICBpZiAoIWtleSB8fCBrZXkuX19mYmsgIT09ICdBRVMtR0NNJyB8fCBhbGcubmFtZSAhPT0gJ0FFUy1HQ00nKSB7CiAgICAgIHJldHVybiBQcm9taXNlLnJlamVjdChuZXcgRXJyb3IoJ2RlY3J5cHQ6IHVuc3VwcG9ydGVkJykpOwogICAgfQogICAgdHJ5IHsKICAgICAgdmFyIGJ1ZiA9IHRvQnl0ZXMoZGF0YSk7CiAgICAgIGlmIChidWYubGVuZ3RoIDwgMTYpIHRocm93IG5ldyBFcnJvcignY2lwaGVydGV4dCB0b28gc2hvcnQnKTsKICAgICAgdmFyIGl2ID0gdG9CeXRlcyhhbGcuaXYpOwogICAgICBpZiAoaXYubGVuZ3RoICE9PSAxMikgdGhyb3cgbmV3IEVycm9yKCdJViBtdXN0IGJlIDEyIGJ5dGVzJyk7CiAgICAgIHZhciBnMiA9IGtleS5fX2djbSB8fCAoa2V5Ll9fZ2NtID0gbGF6eUdjbShrZXkpKTsKICAgICAgdmFyIHBsYWluID0gZ2NtRGVjcnlwdChrZXkudywgaXYsIGJ1Zi5zdWJhcnJheSgwLCBidWYubGVuZ3RoIC0gMTYpLCBidWYuc3ViYXJyYXkoYnVmLmxlbmd0aCAtIDE2KSwgZzIuVCk7CiAgICAgIHJldHVybiBQcm9taXNlLnJlc29sdmUocGxhaW4uYnVmZmVyKTsKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIHJldHVybiBQcm9taXNlLnJlamVjdChlcnJvcik7CiAgICB9CiAgfQoKICBpZiAoZXhwb3NlKSB7CiAgICBnLl9fY3J5cHRvZmJfaW50ZXJuYWxzX18gPSB7CiAgICAgIHNoYTI1NkJ5dGVzOiBzaGEyNTZCeXRlcywgaG1hY1NoYTI1NjogaG1hY1NoYTI1NiwgcGJrZGYyOiBwYmtkZjIsCiAgICAgIGV4cGFuZEtleTogZXhwYW5kS2V5LCBlbmNyeXB0QmxvY2s6IGVuY3J5cHRCbG9jaywKICAgICAgZ2NtRW5jcnlwdDogZ2NtRW5jcnlwdCwgZ2NtRGVjcnlwdDogZ2NtRGVjcnlwdAogICAgfTsKICAgIHJldHVybjsKICB9CgogIC8vIOmdnuWuieWFqOS4iuS4i+aWh+mHjCBjcnlwdG8uc3VidGxlIOaYryBDcnlwdG8ucHJvdG90eXBlIOS4iueahCBnZXR0ZXItb25seSDlsZ7mgKfvvIwKICAvLyDkuKXmoLzmqKHlvI/kuIvnm7TmjqXotYvlgLzkvJrmipsgVHlwZUVycm9y77yM5b+F6aG76LWwIGRlZmluZVByb3BlcnR544CCCiAgaWYgKCFnLmNyeXB0bykgZy5jcnlwdG8gPSB7fTsKICB2YXIgc3VidGxlSW1wbCA9IHsgaW1wb3J0S2V5OiBpbXBvcnRLZXksIGRlcml2ZUtleTogZGVyaXZlS2V5LCBkZXJpdmVCaXRzOiBkZXJpdmVCaXRzLCBlbmNyeXB0OiBlbmNyeXB0LCBkZWNyeXB0OiBkZWNyeXB0IH07CiAgdHJ5IHsKICAgIE9iamVjdC5kZWZpbmVQcm9wZXJ0eShnLmNyeXB0bywgJ3N1YnRsZScsIHsKICAgICAgdmFsdWU6IHN1YnRsZUltcGwsIGNvbmZpZ3VyYWJsZTogdHJ1ZSwgd3JpdGFibGU6IHRydWUKICAgIH0pOwogIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAvLyDmnoHnq6/njq/looPlhZzlupXvvJpkZWZpbmVQcm9wZXJ0eSDlpLHotKXml7bmjILliLDlhajlsYDvvIxhcHAuanMg5L6n5oyJIHdpbmRvdy5fX2NyeXB0b2ZiX3N1YnRsZV9fIOWPlgogICAgZy5fX2NyeXB0b2ZiX3N1YnRsZV9fID0gc3VidGxlSW1wbDsKICB9Cn0pKCk7Cg==
+/* cryptofb.js — 非安全上下文（http://局域网IP 等）下的 WebCrypto 兼容层。
+ *
+ * 浏览器只在“安全上下文”（HTTPS / localhost）暴露 crypto.subtle；通过
+ * http://内网IP:端口 访问时 crypto.subtle 为 undefined，首次创建
+ * 口令会在 importKey 处抛 "Cannot read properties of undefined"。本文件
+ * 仅在 crypto.subtle 缺失时装载，用零依赖纯 JS 补齐 app.js 用到的最小
+ * 接口面：importKey('raw',…,'PBKDF2') → deriveKey(PBKDF2-HMAC-SHA256 →
+ * AES-256-GCM) → encrypt/decrypt（12B IV，输出 = 密文 || 16B tag）。
+ * 密文格式与原生 WebCrypto / Node crypto 完全一致，不改变存储结构；
+ * 原生可用（HTTPS、localhost）时本文件不做任何事。
+ *
+ * 说明：这是可用性兜底，纯 JS 实现无恒定时间保证；若想更稳妥仍建议配
+ * HTTPS 反代。口令派生的密钥永不出设备、服务端只见密文，性质不变。
+ */
+(function () {
+  'use strict';
+  // 不把 ES2020 的全局对象当成唯一依赖（老 WebView / 兼容层可能没有）：
+  // 浏览器走 window，Node 走 global，vm sandbox 走 globalThis，全部用 typeof 安全探测。
+  var g = (typeof window !== 'undefined') ? window
+        : (typeof global !== 'undefined') ? global
+        : (typeof self !== 'undefined') ? self
+        : (typeof globalThis !== 'undefined') ? globalThis : this;
+  var expose = g.__cryptofb_export_internals__ === true; // Node 桩测钩子
+  if (!expose && g.crypto && g.crypto.subtle &&
+      typeof g.crypto.subtle.importKey === 'function') {
+    return; // 原生可用，无需兜底
+  }
+
+  // ---------- SHA-256（FIPS 180-4，常量对照标准实现核验） ----------
+  var K = [
+    0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,
+    0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,
+    0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da,
+    0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,
+    0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85,
+    0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,
+    0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3,
+    0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2
+  ];
+
+  function rotr(x, n) { return ((x >>> n) | (x << (32 - n))) >>> 0; }
+
+  function sha256Bytes(msg) {
+    var H = [0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19];
+    var i, off, l = msg.length;
+    var padLen = (((l + 9 + 63) >> 6) << 6);
+    var buf = new Uint8Array(padLen);
+    buf.set(msg);
+    buf[l] = 0x80;
+    var dv = new DataView(buf.buffer);
+    dv.setUint32(padLen - 8, Math.floor(l * 8 / 4294967296));
+    dv.setUint32(padLen - 4, (l * 8) >>> 0);
+    var W = new Uint32Array(64);
+    for (off = 0; off < padLen; off += 64) {
+      for (i = 0; i < 16; i++) W[i] = dv.getUint32(off + i * 4);
+      for (i = 16; i < 64; i++) {
+        var x = W[i - 15], y = W[i - 2];
+        var s0 = (rotr(x, 7) ^ rotr(x, 18) ^ (x >>> 3)) >>> 0;
+        var s1 = (rotr(y, 17) ^ rotr(y, 19) ^ (y >>> 10)) >>> 0;
+        W[i] = (W[i - 16] + s0 + W[i - 7] + s1) >>> 0;
+      }
+      var a = H[0], b = H[1], c = H[2], d = H[3], e = H[4], f = H[5], h2 = H[6], h = H[7];
+      for (i = 0; i < 64; i++) {
+        var S1 = (rotr(e, 6) ^ rotr(e, 11) ^ rotr(e, 25)) >>> 0;
+        var ch = ((e & f) ^ ((~e) & h2)) >>> 0;
+        var T1 = (h + S1 + ch + K[i] + W[i]) >>> 0;
+        var S0 = (rotr(a, 2) ^ rotr(a, 13) ^ rotr(a, 22)) >>> 0;
+        var maj = ((a & b) ^ (a & c) ^ (b & c)) >>> 0;
+        var T2 = (S0 + maj) >>> 0;
+        h = h2; h2 = f; f = e; e = (d + T1) >>> 0;
+        d = c; c = b; b = a; a = (T1 + T2) >>> 0;
+      }
+      H[0] = (H[0] + a) >>> 0; H[1] = (H[1] + b) >>> 0; H[2] = (H[2] + c) >>> 0; H[3] = (H[3] + d) >>> 0;
+      H[4] = (H[4] + e) >>> 0; H[5] = (H[5] + f) >>> 0; H[6] = (H[6] + h2) >>> 0; H[7] = (H[7] + h) >>> 0;
+    }
+    var out = new Uint8Array(32);
+    var odv = new DataView(out.buffer);
+    for (i = 0; i < 8; i++) odv.setUint32(i * 4, H[i]);
+    return out;
+  }
+
+  function hmacSha256(keyBytes, msgBytes) {
+    var key = keyBytes, i;
+    if (key.length > 64) key = sha256Bytes(key);
+    var inner = new Uint8Array(64 + msgBytes.length);
+    var outer = new Uint8Array(96);
+    for (i = 0; i < 64; i++) {
+      var kb = i < key.length ? key[i] : 0;
+      inner[i] = kb ^ 0x36;
+      outer[i] = kb ^ 0x5c;
+    }
+    inner.set(msgBytes, 64);
+    outer.set(sha256Bytes(inner), 64);
+    return sha256Bytes(outer);
+  }
+
+  // ---------- PBKDF2-HMAC-SHA256（WebCrypto 默认 SHA-256） ----------
+  function pbkdf2(password, salt, iterations, dkLen) {
+    var pw = hmacPadKey(password);
+    var blocks = Math.ceil(dkLen / 32);
+    var out = new Uint8Array(blocks * 32);
+    var msgLen = salt.length + 4;
+    var msg = new Uint8Array(msgLen);
+    msg.set(salt);
+    var dv = new DataView(msg.buffer);
+    var o = 0;
+    for (var b = 1; b <= blocks; b++) {
+      dv.setUint32(salt.length, b);
+      var u = hmacWithPad(pw, msg);          // U1 = PRF(P, S || INT(b))
+      var t = u.slice();
+      for (var it = 1; it < iterations; it++) {
+        u = hmacWithPad(pw, u);              // Uc = PRF(P, Uc-1)
+        for (var i = 0; i < 32; i++) t[i] ^= u[i];
+      }
+      out.set(t.subarray(0, Math.min(32, dkLen - o)), o);
+      o += 32;
+    }
+    return out.subarray(0, dkLen);
+  }
+
+  // 分块异步 PBKDF2：310k 次迭代在手机上要好几秒，同步跑会冻结页面。
+  // 每 chunk 次迭代让出一个宏任务，UI 保持响应（按钮此时已禁用）。
+  function pbkdf2Async(password, salt, iterations, dkLen) {
+    var pw = hmacPadKey(password);
+    var blocks = Math.ceil(dkLen / 32);
+    var out = new Uint8Array(blocks * 32);
+    var msg = new Uint8Array(salt.length + 4);
+    msg.set(salt);
+    var dv = new DataView(msg.buffer);
+    var chunk = 25000;
+    return new Promise(function (resolve, reject) {
+      var b = 1, o = 0, t, u, remaining;
+      function startBlock() {
+        if (b > blocks) { resolve(out.subarray(0, dkLen)); return; }
+        dv.setUint32(salt.length, b);
+        u = hmacWithPad(pw, msg);
+        t = u.slice();
+        remaining = iterations - 1;
+        setTimeout(step, 0);
+      }
+      function step() {
+        try {
+          var stopAt = Math.max(0, remaining - chunk);
+          while (remaining > stopAt) {
+            u = hmacWithPad(pw, u);
+            for (var i = 0; i < 32; i++) t[i] ^= u[i];
+            remaining--;
+          }
+          if (remaining > 0) { setTimeout(step, 0); return; }
+          out.set(t.subarray(0, Math.min(32, dkLen - o)), o);
+          o += 32; b++;
+          startBlock();
+        } catch (error) { reject(error); }
+      }
+      startBlock();
+    });
+  }
+
+  // PBKDF2 热路径：密钥只填充一次，每轮仅压缩两个块。
+  function hmacPadKey(key) {
+    var k = key.length > 64 ? sha256Bytes(key) : key;
+    var ipad = new Uint8Array(64), opad = new Uint8Array(64);
+    for (var i = 0; i < 64; i++) {
+      var kb = i < k.length ? k[i] : 0;
+      ipad[i] = kb ^ 0x36;
+      opad[i] = kb ^ 0x5c;
+    }
+    return { ipad: ipad, opad: opad };
+  }
+
+  function hmacWithPad(padded, msg) {
+    var inner = new Uint8Array(64 + msg.length);
+    inner.set(padded.ipad);
+    inner.set(msg, 64);
+    var outer = new Uint8Array(96);
+    outer.set(padded.opad);
+    outer.set(sha256Bytes(inner), 64);
+    return sha256Bytes(outer);
+  }
+
+  // ---------- AES（仅加密方向；GCM 解密也只用正向分组） ----------
+  // S-box 由 GF(2^8) 求逆 + 仿射变换生成，免手写 256 项常量表出错。
+  var SBOX = (function () {
+    var exp = new Uint8Array(256), log = new Uint8Array(256);
+    var x = 1;
+    for (var i = 0; i < 255; i++) {
+      exp[i] = x;
+      log[x] = i;
+      // 3 是 GF(2^8) 的本原元（2 不是：它只生成 51 阶子群），x·3 = x·2 ⊕ x
+      x = (x ^ ((x << 1) ^ ((x & 0x80) ? 0x1b : 0))) & 0xff;
+    }
+    var sbox = new Uint8Array(256);
+    for (var b = 0; b < 256; b++) {
+      var inv = b === 0 ? 0 : exp[(255 - log[b]) % 255];
+      var v = inv;
+      inv = (inv << 1 | inv >>> 7) & 0xff;
+      v ^= inv;
+      inv = (inv << 1 | inv >>> 7) & 0xff;
+      v ^= inv;
+      inv = (inv << 1 | inv >>> 7) & 0xff;
+      v ^= inv;
+      inv = (inv << 1 | inv >>> 7) & 0xff;
+      v ^= inv;
+      sbox[b] = (v ^ 0x63) & 0xff;
+    }
+    return sbox;
+  })();
+
+  var RCON = [0x01, 0x02, 0x04, 0x08, 0x10, 0x20, 0x40, 0x80, 0x1b, 0x36];
+
+  function subWord(w) {
+    return ((SBOX[(w >>> 24) & 0xff] << 24) | (SBOX[(w >>> 16) & 0xff] << 16) |
+            (SBOX[(w >>> 8) & 0xff] << 8) | SBOX[w & 0xff]) >>> 0;
+  }
+
+  // AES-256 密钥扩展（Nk=8, Nr=14, 60 个字）
+  function expandKey(key) {
+    var w = new Uint32Array(60), i;
+    var kv = new DataView(key.buffer, key.byteOffset, key.byteLength);
+    for (i = 0; i < 8; i++) w[i] = kv.getUint32(i * 4);
+    for (i = 8; i < 60; i++) {
+      var t = w[i - 1];
+      if (i % 8 === 0) {
+        t = ((t << 8) | (t >>> 24)) >>> 0;           // RotWord
+        // RCON 异或到字的最高字节（a0），不是最低字节
+        t = (subWord(t) ^ (RCON[i / 8 - 1] << 24)) >>> 0;
+      } else if (i % 8 === 4) {
+        t = subWord(t);
+      }
+      w[i] = (w[i - 8] ^ t) >>> 0;
+    }
+    return w;
+  }
+
+  function xtime(b) { return ((b << 1) ^ ((b & 0x80) ? 0x1b : 0)) & 0xff; }
+
+  // 单块 AES 加密：state 为 16 字节（列主序，标准布局）
+  function encryptBlock(w, state) {
+    var r, c, i, t, s = state;
+    var wv = new DataView(s.buffer, s.byteOffset, 16);
+    for (c = 0; c < 4; c++) {
+      var k = w[c];
+      wv.setUint32(c * 4, wv.getUint32(c * 4) ^ k);
+    }
+    for (r = 1; r <= 14; r++) {
+      for (i = 0; i < 16; i++) s[i] = SBOX[s[i]];                    // SubBytes
+      t = s.slice();                                                  // ShiftRows
+      s[1] = t[5];  s[5] = t[9];  s[9] = t[13]; s[13] = t[1];
+      s[2] = t[10]; s[6] = t[14]; s[10] = t[2]; s[14] = t[6];
+      s[3] = t[15]; s[7] = t[3];  s[11] = t[7]; s[15] = t[11];
+      if (r !== 14) {                                                 // MixColumns
+        for (c = 0; c < 4; c++) {
+          var b = c * 4;
+          var a0 = s[b], a1 = s[b + 1], a2 = s[b + 2], a3 = s[b + 3];
+          s[b]     = xtime(a0) ^ (xtime(a1) ^ a1) ^ a2 ^ a3;
+          s[b + 1] = a0 ^ xtime(a1) ^ (xtime(a2) ^ a2) ^ a3;
+          s[b + 2] = a0 ^ a1 ^ xtime(a2) ^ (xtime(a3) ^ a3);
+          s[b + 3] = (xtime(a0) ^ a0) ^ a1 ^ a2 ^ xtime(a3);
+        }
+      }
+      var s2 = new DataView(s.buffer, s.byteOffset, 16);
+      for (c = 0; c < 4; c++) {
+        var kk = w[r * 4 + c];
+        s2.setUint32(c * 4, s2.getUint32(c * 4) ^ kk);
+      }
+    }
+    return s;
+  }
+
+  // ---------- GF(2^128) 乘法与 GHASH（SP 800-38D） ----------
+  // 位序约定：bit0 = 字节 0 的 MSB；乘 x = 整体右移 1 位，溢出时 XOR 0xe1 到首字节。
+  // 零分配实现：ghash 对每 MB 密文都要走一遍，热点上不做任何 slice。
+  function gmulInto(Z, V, X) {
+    // Z = X · V（调用后 V 内容会被破坏）
+    for (var j = 0; j < 16; j++) Z[j] = 0;
+    for (var i = 0; i < 128; i++) {
+      if ((X[i >> 3] & (0x80 >> (i & 7))) !== 0) {
+        for (j = 0; j < 16; j++) Z[j] ^= V[j];
+      }
+      var lsb = V[15] & 1;
+      for (j = 15; j > 0; j--) V[j] = ((V[j] >>> 1) | ((V[j - 1] & 1) << 7)) & 0xff;
+      V[0] >>>= 1;
+      if (lsb) V[0] ^= 0xe1;
+    }
+  }
+
+  function ghash(H, data) {
+    var Y = new Uint8Array(16), Z = new Uint8Array(16), V = new Uint8Array(16);
+    var j, off;
+    for (off = 0; off < data.length; off += 16) {
+      for (j = 0; j < 16; j++) Y[j] ^= data[off + j] || 0;
+      V.set(H);
+      gmulInto(Z, V, Y);
+      for (j = 0; j < 16; j++) { Y[j] = Z[j]; }
+    }
+    return Y;
+  }
+
+  // 4-bit 查表加速：每密钥建 16 张表（约 4KB），每块 32 次查表替代 128 轮迭代。
+  // T[j][v] = GFMUL(v 放到第 j 个半字节的块, H)。j 偶→高半字节，j 奇→低半字节。
+  function buildTables(H) {
+    var T = [], j, v;
+    for (j = 0; j < 32; j++) {
+      var tbl = [];
+      for (v = 0; v < 16; v++) {
+        var X = new Uint8Array(16);
+        X[j >> 1] = (j & 1) ? v : ((v << 4) & 0xff);
+        var Z = new Uint8Array(16), V = H.slice();
+        gmulInto(Z, V, X);
+        tbl.push(Z);
+      }
+      T.push(tbl);
+    }
+    return T;
+  }
+
+  function ghashTable(T, data) {
+    var Y = new Uint8Array(16), N = new Uint8Array(16);
+    var k, j, off;
+    for (off = 0; off < data.length; off += 16) {
+      for (k = 0; k < 16; k++) Y[k] ^= data[off + k] || 0;
+      for (k = 0; k < 16; k++) N[k] = 0;
+      for (j = 0; j < 32; j++) {
+        var yb = Y[j >> 1];
+        var nib = (j & 1) ? (yb & 15) : (yb >> 4);
+        var t = T[j][nib];
+        for (k = 0; k < 16; k++) N[k] ^= t[k];
+      }
+      for (k = 0; k < 16; k++) Y[k] = N[k];
+    }
+    return Y;
+  }
+
+  // ---------- AES-GCM（NIST SP 800-38D，IV=12B，tag=16B，无 AAD） ----------
+  // 12 字节 IV 的 GCM：J0 = IV||0x000001（tag 掩码），首个 Keystream 块用 IV||0x000002。
+  function gcmEncrypt(w, iv, plaintext, T) {
+    var counter = new Uint8Array(16);
+    var ks = new Uint8Array(16);
+    var out = new Uint8Array(plaintext.length);
+    var j0, i, off, n;
+    counter.set(iv);
+    counter[15] = 1;
+    var scratch = new Uint8Array(16);
+    scratch.set(iv); scratch[15] = 1;
+    j0 = encryptBlock(w, scratch.slice());         // tag mask = E(K, J0)
+    var H = encryptBlock(w, new Uint8Array(16));   // H = E(K, 0^128)（12B IV 特例）
+    if (!T) T = buildTables(H);
+    for (off = 0; off < plaintext.length; off += 16) {
+      // 计数器 +1（32 位大端，从 IV||1 起）
+      for (i = 15; i >= 12; i--) { counter[i] = (counter[i] + 1) & 0xff; if (counter[i]) break; }
+      ks.set(counter);
+      encryptBlock(w, ks);
+      n = Math.min(16, plaintext.length - off);
+      for (i = 0; i < n; i++) out[off + i] = plaintext[off + i] ^ ks[i];
+    }
+    // GHASH(C 零填充到 16B 块 || len(A)=0(64b) || len(C)*8(64b))——注意是对密文 C，不是明文
+    var total = (plaintext.length + 15 & ~15) + 16;
+    var ghashIn = new Uint8Array(total);
+    ghashIn.set(out);
+    var lv = new DataView(ghashIn.buffer);
+    lv.setUint32(total - 8, Math.floor(plaintext.length * 8 / 4294967296));
+    lv.setUint32(total - 4, (plaintext.length * 8) >>> 0);
+    var S = ghashTable(T, ghashIn);
+    // tag = GHASH(...) ⊕ E(K, J0)
+    var tag = new Uint8Array(16);
+    for (i = 0; i < 16; i++) tag[i] = S[i] ^ j0[i];
+    return { ciphertext: out, tag: tag };
+  }
+
+  function gcmDecrypt(w, iv, ciphertext, tag, T) {
+    // GCM 解密只需正向分组：先 GHASH 验 tag，再 CTR 还原明文。
+    var j0, scratch = new Uint8Array(16), i;
+    scratch.set(iv); scratch[15] = 1;
+    j0 = encryptBlock(w, scratch.slice());
+    var H = encryptBlock(w, new Uint8Array(16));   // H = E(K, 0^128)
+    if (!T) T = buildTables(H);
+    var total = (ciphertext.length + 15 & ~15) + 16;
+    var ghashIn = new Uint8Array(total);
+    ghashIn.set(ciphertext);
+    var lv = new DataView(ghashIn.buffer);
+    lv.setUint32(total - 8, Math.floor(ciphertext.length * 8 / 4294967296));
+    lv.setUint32(total - 4, (ciphertext.length * 8) >>> 0);
+    var S = ghashTable(T, ghashIn);
+    var expected = new Uint8Array(16);
+    for (i = 0; i < 16; i++) expected[i] = S[i] ^ j0[i];
+    // 定长比较（兜底层不追求严格恒定时间，但不做短路早退）
+    var diff = 0;
+    for (i = 0; i < 16; i++) diff |= expected[i] ^ tag[i];
+    if (diff !== 0) throw new Error('decrypt failed');
+    var out = new Uint8Array(ciphertext.length);
+    var counter = new Uint8Array(16);
+    counter.set(iv);
+    counter[15] = 1;   // CTR 起点与加密端一致：首个数据块用 IV‖2（IV‖1 归 J0）
+    var ks = new Uint8Array(16);
+    var off, n;
+    for (off = 0; off < ciphertext.length; off += 16) {
+      for (i = 15; i >= 12; i--) { counter[i] = (counter[i] + 1) & 0xff; if (counter[i]) break; }
+      ks.set(counter);
+      encryptBlock(w, ks);
+      n = Math.min(16, ciphertext.length - off);
+      for (i = 0; i < n; i++) out[off + i] = ciphertext[off + i] ^ ks[i];
+    }
+    return out;
+  }
+
+  // ---------- WebCrypto 风格接口（仅覆盖 app.js 的调用面） ----------
+  function toBytes(x) {
+    if (x instanceof ArrayBuffer) return new Uint8Array(x);
+    if (ArrayBuffer.isView(x)) return new Uint8Array(x.buffer, x.byteOffset, x.byteLength);
+    throw new TypeError('expected BufferSource');
+  }
+
+  function importKey(format, keyData, alg, extractable, keyUsages) {
+    if (format !== 'raw') {
+      return Promise.reject(new Error('unsupported importKey: ' + format + '/' + alg));
+    }
+    if (alg === 'PBKDF2') {
+      return Promise.resolve({ __fbk: 'PBKDF2-raw', bytes: toBytes(keyData) });
+    }
+    if (alg === 'AES-GCM' || (alg && alg.name === 'AES-GCM')) {
+      // wkey 导入：32 字节原始密钥直接扩展成 AES 轮密钥（GCM 查表在
+      // encrypt/decrypt 里经 lazyGcm 惰性挂上）。
+      var raw = toBytes(keyData);
+      if (raw.length !== 32) return Promise.reject(new Error('importKey: AES-GCM needs 256-bit key'));
+      return Promise.resolve({ __fbk: 'AES-GCM', w: expandKey(raw) });
+    }
+    return Promise.reject(new Error('unsupported importKey: ' + format + '/' + alg));
+  }
+
+  function deriveBits(alg, baseKey, length) {
+    if (!baseKey || baseKey.__fbk !== 'PBKDF2-raw') {
+      return Promise.reject(new Error('deriveBits: invalid base key'));
+    }
+    if (alg.name !== 'PBKDF2' || String(alg.hash).toUpperCase() !== 'SHA-256') {
+      return Promise.reject(new Error('deriveBits: unsupported params'));
+    }
+    if (!length || length % 8 !== 0) {
+      return Promise.reject(new Error('deriveBits: invalid length'));
+    }
+    return pbkdf2Async(baseKey.bytes, toBytes(alg.salt), alg.iterations, length / 8)
+      .then(function (raw) { return raw.buffer; });
+  }
+
+  function deriveKey(alg, baseKey, derivedKeyAlgorithm, extractable, keyUsages) {
+    if (!baseKey || baseKey.__fbk !== 'PBKDF2-raw') {
+      return Promise.reject(new Error('deriveKey: invalid base key'));
+    }
+    if (alg.name !== 'PBKDF2' || String(alg.hash).toUpperCase() !== 'SHA-256') {
+      return Promise.reject(new Error('deriveKey: unsupported params'));
+    }
+    if (!derivedKeyAlgorithm || derivedKeyAlgorithm.name !== 'AES-GCM' || derivedKeyAlgorithm.length !== 256) {
+      return Promise.reject(new Error('deriveKey: unsupported target'));
+    }
+    return Promise.resolve().then(function () {
+      return pbkdf2Async(baseKey.bytes, toBytes(alg.salt), alg.iterations, 32);
+    }).then(function (raw) {
+      var key = { __fbk: 'AES-GCM', w: expandKey(raw) };
+      // GCM 的 GHASH 子密钥（E(K,0^128)）与 32 张查表只算一次，挂到 key 上复用。
+      var H = encryptBlock(key.w, new Uint8Array(16));
+      key.__gcm = { H: H, T: buildTables(H) };
+      return key;
+    });
+  }
+
+  function encrypt(alg, key, data) {
+    if (!key || key.__fbk !== 'AES-GCM' || alg.name !== 'AES-GCM') {
+      return Promise.reject(new Error('encrypt: unsupported'));
+    }
+    try {
+      var iv = toBytes(alg.iv);
+      if (iv.length !== 12) throw new Error('IV must be 12 bytes');
+      var g2 = key.__gcm || (key.__gcm = lazyGcm(key));
+      var r = gcmEncrypt(key.w, iv, toBytes(data), g2.T);
+      var out = new Uint8Array(r.ciphertext.length + 16);
+      out.set(r.ciphertext);
+      out.set(r.tag, r.ciphertext.length);
+      return Promise.resolve(out.buffer);
+    } catch (error) {
+      return Promise.reject(error);
+    }
+  }
+
+  function lazyGcm(key) {
+    var H = encryptBlock(key.w, new Uint8Array(16));
+    return { H: H, T: buildTables(H) };
+  }
+
+  function decrypt(alg, key, data) {
+    if (!key || key.__fbk !== 'AES-GCM' || alg.name !== 'AES-GCM') {
+      return Promise.reject(new Error('decrypt: unsupported'));
+    }
+    try {
+      var buf = toBytes(data);
+      if (buf.length < 16) throw new Error('ciphertext too short');
+      var iv = toBytes(alg.iv);
+      if (iv.length !== 12) throw new Error('IV must be 12 bytes');
+      var g2 = key.__gcm || (key.__gcm = lazyGcm(key));
+      var plain = gcmDecrypt(key.w, iv, buf.subarray(0, buf.length - 16), buf.subarray(buf.length - 16), g2.T);
+      return Promise.resolve(plain.buffer);
+    } catch (error) {
+      return Promise.reject(error);
+    }
+  }
+
+  if (expose) {
+    g.__cryptofb_internals__ = {
+      sha256Bytes: sha256Bytes, hmacSha256: hmacSha256, pbkdf2: pbkdf2,
+      expandKey: expandKey, encryptBlock: encryptBlock,
+      gcmEncrypt: gcmEncrypt, gcmDecrypt: gcmDecrypt
+    };
+    return;
+  }
+
+  // 非安全上下文里 crypto.subtle 是 Crypto.prototype 上的 getter-only 属性，
+  // 严格模式下直接赋值会抛 TypeError，必须走 defineProperty。
+  if (!g.crypto) g.crypto = {};
+  var subtleImpl = { importKey: importKey, deriveKey: deriveKey, deriveBits: deriveBits, encrypt: encrypt, decrypt: decrypt };
+  try {
+    Object.defineProperty(g.crypto, 'subtle', {
+      value: subtleImpl, configurable: true, writable: true
+    });
+  } catch (error) {
+    // 极端环境兜底：defineProperty 失败时挂到全局，app.js 侧按 window.__cryptofb_subtle__ 取
+    g.__cryptofb_subtle__ = subtleImpl;
+  }
+})();

@@ -1,1 +1,93 @@
-IyDovbvnrb4gwrcgTmFzTm90ZXMgdjMuMi4xCgrovbvph4/nq6/liLDnq6/liqDlr4bkvr/nrb7vvJrljZXlrrnlmaggUHl0aG9uIOagh+WHhuW6k+WQjuerryArIOmbtuS+nei1liBQV0Eg5YmN56uv77yM5Y+m5bim5a6J5Y2TIEFQSyDlo7PkuI7puL/okpkgSEFQIOWjs+OAguacjeWKoeerr+S4juaJi+acuue8k+WtmOWPquS/neWtmCBBRVMtR0NNIOWvhuaWh+OAggoKPiAqKuacrOasoeWPkeW4g+aYr+WFqOaWsOWuieijheS9k+mqjO+8muS7k+W6k+S4juWPkeW4g+S6p+eJqemHjOayoeacieS7u+S9leeOsOaciei0puaIt+OAgeS+v+etvuOAgeWkh+S7veaIluWvhumSpeOAgioqIOmmluasoeWQr+WKqOaXtuacjeWKoeerr+S8muW7uuS4gOS4quepuuW6k++8jOW5tuiHquWKqOWIm+W7uum7mOiupOi0puaItyAqKmFkbWluIC8gYWRtaW4qKuOAggoKIyMg6buY6K6k6LSm5oi377yI5pyN5Yqh56uv77yJCgp8IOmhuSB8IOWAvCB8CnwgLS0tIHwgLS0tIHwKfCDotKbmiLflkI0gfCBgYWRtaW5gIHwKfCDlj6Pku6QgfCBgYWRtaW5gIHwKfCDnlJ/mlYjml7bmnLogfCDku4XpppbmrKHlu7rlupPvvIhgZGF0YS9ub3Rlcy5kYmAg5LiN5a2Y5Zyo5pe277yJIHwKfCDopobnm5bmlrnlvI8gfCBgLmVudmAg6YeM55qEIGBOT1RFU19VU0VSYCAvIGBOT1RFU19QQVNTYO+8iOWQjOagt+WPquWvuemmluasoeW7uuW6k+acieaViO+8iSB8CgrpppbmrKHlkK/liqjml6Xlv5fkvJrmiZPljbDvvJoKCmBgYApOT1RJQ0U6IOW3suWIm+W7uum7mOiupOi0puaItyBhZG1pbiAvIGFkbWluIOKAlOKAlCDor7fpppbmrKHnmbvlvZXlkI7lnKjjgIzorr7nva7jgI3kuK3kv67mlLnlj6Pku6TjgIIKYGBgCgoqKueZu+W9leWQjuivt+eri+WIu+WcqOOAjOiuvue9riDihpIg6LSm5oi344CN6YeM5pS56LSm5oi35ZCN5ZKM5Y+j5Luk44CCKiog5Y+j5Luk5ZCM5pe255So5LqO5YyF6KO55Yqg5a+G5bqT5a+G6ZKl77yId2tlee+8jFBCS0RGMiAzMTBrICsgQUVTLUdDTe+8ie+8m+aUueWvhuS8muWcqOWQjOS4gOS4quS6i+WKoemHjOmHjeWMheijue+8jOaXp+WPo+S7pOeri+WIu+WkseaViOOAguWmguaenOS4gOebtOeUqCBhZG1pbi9hZG1pbu+8jOS7u+S9leiDveiuv+mXruWIsOi/meS4querr+WPo+eahOS6uumDveiDveino+W8gOS9oOeahOW6k+OAggoKIyMg5bqU55So5YaF6Zeo56aB77ya5pys5py65Y+j5Luk77yIdjMuMiDotbfmr4/mrKHlkK/liqjpg73opoHovpPvvIkKCnwg5b2i5oCBIHwg6L+b5YWl5pa55byPIHwg5pys5py65Yqg5a+G5bqT55Sx6LCB5YyF6KO5IHwKfCAtLS0gfCAtLS0gfCAtLS0gfAp8IOWuieWNkyAvIOm4v+iSmeWjsyB2My4yIHwgKirmr4/mrKHlkK/liqjovpPmnKzmnLrlj6Pku6QqKu+8m+mmluS4quWPo+S7pOaYr+m7mOiupOeahCBgYWRtaW5g77yM6L+b5YWl5ZCO5by65Yi25L+u5pS5IHwg5Y+j5Luk77yIUEJLREYyIDMxMGsgKyBBRVMtR0NN77yJIHwKfCB2My4wIC8gdjMuMSDnmoTlo7MgfCDpppbmrKHlkK/liqjpnZnpu5jov4Hnp7vvvIznlKjmiLfml6DpnIDmk43kvZwgfCDorr7lpIflr4bpkqUg4oaSIOWPo+S7pO+8iOW3sui/nui/hyBOQVMg55qE5rK/55So5Y6f6LSm5oi35Y+j5Luk77yM5ZCm5YiZIGBhZG1pbmAg5bm25by65Yi25pS55a+G77yJIHwKfCDmtY/op4jlmaggUFdBIHwg5a+G56CB6ZSB5bGP77yI6aaW55So6Ieq6K6+5Y+j5Luk77yJIHwg5Y+j5Luk77yIUEJLREYyIDMxMGvvvIkgfAp8IHYyLjkg5Y+K5Lul5YmNIHwg5a+G56CB6ZSB5bGPIHwg5Y+j5LukIHwKCuWPo+S7pOinhOWIme+8muiHs+WwkSA4IOS9jeOAgSoq5LiN6IO957un57ut5pivIGBhZG1pbmAqKuOAgeS4pOasoei+k+WFpeS4gOiHtO+8m+aUueWvhuaXtuacrOacuuWxgu+8iOW3sui/nuacjeWKoeWZqOWImei/nuWQjOacjeWKoeWZqOWxgu+8ieWcqOWQjOS4gOS6i+WKoemHjOmHjeaWsOWMheijuSB3a2V577yM5pen5Y+j5Luk56uL5Y2z5aSx5pWI44CC5Y+j5Luk5LiN5YaZIEluZGV4ZWREQiAvIGxvY2FsU3RvcmFnZe+8jOS5n+S4jei/m+aXpeW/l+OAguiuvuWkh+WvhumSpeWcqCB2My4yIOWPquWJqeOAjOS4gOasoeaAp+i/geenu+OAjei/meS4gOS4queUqOmAlO+8jOi/geenu+WujOaIkOWQjiBgZGV2YCDmoIforrDnq4vliLvliKDpmaTjgIIKCioq5b+Y6K6w5pys5py65Y+j5LukID0g5pys5py65a+G5paH5omT5LiN5byAKirvvIjmsqHmnInlkI7pl6jjgIHmsqHmnInmib7lm57pgJTlvoTvvInjgILmraTml7blj6rog73muIXnqbrmnKzmnLrlupPph43lu7rvvIzlho3ov54gTkFTIOaKiuWvhuaWh+aLieWbnuadpeKAlOKAlOWJjeaPkOaYr+iusOW+lyBOQVMg6LSm5oi35Y+j5Luk44CCCgojIyDov57mjqXmnI3liqHlmagKCuWPquWcqOOAjOiuvue9riDihpIg6L+e5o6l5pyN5Yqh5Zmo44CN5aGr5Zub6aG577yaKirmnI3liqHlmajlnLDlnYDjgIHnlKjmiLflkI3jgIHlr4bnoIHjgIFDQSDor4HkuaYqKuOAggoKLSDlkIzkuIDkuKrlj6Pku6Tml6Llj6/op6PplIHmnKzmnLrlupPjgIHkuZ/kvZzkuLogTkFTIOi0puaIt+WPo+S7pO+8m+acqueZu+W9leaXtuaUueWvhuWPquaNouacrOacuuWxgu+8jOW3sueZu+W9leWImeS4pOWxguS4gOi1t+aNouOAggotIOWcsOWdgOS4jui0puaIt+WvhueggeWPquWtmOWOn+eUn+aymeeuse+8jOe9kemhteWtmOWCqOS4jeiQveWvhueggeOAggotIEhUVFBTIOS4pOadoei3r++8muWvvOWFpeiHquWutiBOQVMg55qEIENB77yI5Y+g5Yqg57O757uf5qC577yJ77yM5oiW6LWw57O757uf6buY6K6k5L+h5Lu777yITGV0J3MgRW5jcnlwdCDnrYnlhazlvIDor4Hkuabnm7Tov57vvInjgIIKLSDljIXlhoXkuI3lho3lhoXnva7ku7vkvZXor4HkuabjgIHkuZ/kuI0gcGluIOS7u+S9leS4u+acuu+8jOWboOatpOWIq+S6uuijhei/meS4quWMheiDvei/nuS7luS7rOiHquW3seeahCBOQVPjgIIKCiMjIOa4hemZpOaXouaciei0puaIt+S4juaVsOaNrgoK5oyJ6ZyA6KaB55qE5b275bqV56iL5bqm5LiJ6YCJ5LiA77yaCgoxLiAqKuWPqua4heepuuS+v+etvuS4juWvhumSpeWMheijue+8iOS/neeVmei0puaIt++8iSoq77ya572R6aG144CM6K6+572uIOKGkiDmlbDmja7kuI7lpIfku70g4oaSIOa4heepuuaVsOaNruOAje+8jOi+k+WFpeOAjOa4heepuuaVsOaNruOAjeehruiupO+8m+etieWQjCBgREVMRVRFIC9hcGkvdmF1bHRgIOW4piBgeyJjb25maXJtIjoiUkVTRVQifWDjgILkvJrliKDpmaQgYHZhdWx0YCDkuI7lhajpg6jkvr/nrb7vvIxgYWNjb3VudHNgIOihqOS/neeVme+8jGBlcG9jaCArIDFgIOiuqeWQhOWuouaIt+err+S4i+asoeWQjOatpeiHquWKqOWFqOmHj+Wvuem9kOOAggoyLiAqKui/nui0puaIt+S4gOi1t+mHjee9ru+8iOWbnuWIsOWHuuWOgu+8iSoq77ya5YGc5a655Zmo5ZCO5Yig6ZmkIGBkYXRhL25vdGVzLmRiYO+8iOWQqyBgLXdhbGAgLyBgLXNobWDvvInlho3lkK/liqjvvIzmnI3liqHnq6/kvJrph43lu7rnqbrlupPlubbph43mlrDliJvlu7rpu5jorqTotKbmiLcgYWRtaW4vYWRtaW7jgIIqKuS4jeWPr+aBouWkje+8jOWIoOWJjeWFiOWvvOWHuuWKoOWvhuWkh+S7veOAgioqCjMuICoq5o2i6K6+5aSHIC8g6YeN6KOF5aOzKirvvJrmiYvmnLrnq6/lnKjjgIzorr7nva4g4oaSIOaVsOaNruS4juWkh+S7veOAjemHjOa4heepuuacrOacuuW6k++8jOaIluWNuOi9vemHjeijhe+8iOacrOacuuW6k+eUseacrOacuuWPo+S7pOWMheijue+8jOWNuOi9veWNs+S4ou+8ie+8m05BUyDkuIrnmoTlr4bmlofkuI3lj5flvbHlk43vvIzph43oo4XlkI7ovpMgYGFkbWluYCDov5vljrvmlLnmiJDljp/lj6Pku6TjgIHlho3lnKjjgIzorr7nva4g4oaSIOi/nuaOpeacjeWKoeWZqOOAjeWhq+S4gOasoeWNs+WPr+aLieWbnuOAggoKPiDljYfnuqflt7LmnInlrp7kvovvvIjlt7LmnIkgYGRhdGEvbm90ZXMuZGJg77yJKirkuI3kvJoqKuiiq+mHjee9ruaIkCBhZG1pbi9hZG1pbuKAlOKAlOi0puaIt+S4juaVsOaNruWOn+agt+S/neeVmeOAggoKIyMg5pys54mI5YaF5a6577yIdjMuMi4x77yJCgotICoq5L+u5aSN44CM6K6+572u6Z2i5p2/5o6J5Yiw5q2j5paH5pyr5bC+44CB5YOP5piv5YWz5LiN5o6J44CNKirvvJrmoLnlm6DmmK8gTkFTIOS4iuS7jei3keedgCB2Mi44IOaXtuacn+eahOaXp+mVnOWDj++8iGBzdy5qc2Ag57yT5a2Y6L+Y5pivIGBuYXMtbm90ZXMtdjI4YO+8ie+8jOmCo+S4gOeJiOeUqOWOn+eUnyBgZGlhbG9nLnNob3coKWDigJTigJTkuI3ov5sgdG9wIGxheWVyIOS5n+S4jeWKoCBgLmRpYWxvZy1mYWxsYmFja2DvvIzpnaLmnb/pgIDlm54gVUEg55qEIGBhYnNvbHV0ZWAg5a6a5L2N5o6S5Yiw5q2j5paH5LmL5ZCO77yI5a6e5rWLIGB0b3BgIOato+WlveetieS6juinhuWPo+mrmOW6pu+8jOaJgOS7peW/hemhu+a7muWIsOW6leaJjeeci+inge+8jOmBrue9qeS5n+S4jeWHuueOsO+8ieOAgueOsOW3sumHjeaWsOmDqOe9su+8m+WQjOaXtuihpeS4pOadoemYsue6v++8mmBvcGVuRGlhbG9nKClgIOS4jeWGjeOAjOW3siBvcGVuIOWwseaPkOWJjei/lOWbnuOAje+8jGBzdHlsZS5jc3NgIOWinuWKoCBgZGlhbG9nW29wZW5dIHsgcG9zaXRpb246IGZpeGVkOyDigKYgfWAg5YWc5bqV77yM5Lu75L2V5ryP5Yqg57G755qE6Lev5b6E6YO95LiN5Lya5YaN5o6J5Yiw6aG16Z2i5bqV6YOo44CCCi0gKirmnKzmnLrlr4bnoIHpl6jnpoHlm57lvZIqKu+8mmBzaGVsbEJvb3QoKWAg5Y+W5LujIHYzLjAg55qEIGBzaGVsbEF1dG9VbmxvY2soKWDjgILml6DlupMg4oaSIOeUqOm7mOiupOWPo+S7pCBgYWRtaW5gIOW7uuW6k+i/m+WFpeW5tioq5by65Yi25pS55a+GKirvvIjlr7nor53moYbkuI3lj6/ot7Pov4fjgIFFc2Mg5YWz5LiN5o6J77yJ77yb5pyJ5bqTIOKGkiDlgZzlnKjplIHlsY/ovpPlj6Pku6TvvJvmiYvliqjplIHlrprkuI7kvJror53ov4fmnJ/kuIDlvovlm57plIHlsY/jgIIKLSAqKuiAgeW6k+mdmem7mOi/geenuyoq77yadjMuMC92My4xIOeahCBgZGV2OiB0cnVlYCDorr7lpIflr4bpkqXlupPlnKjlkK/liqjml7bop6Plh7ogd2tleSDihpIg56uL5Yi755So5Y+j5Luk6YeN5YyF6KO5IOKGkiDliKDpmaQgYGRldmAg5qCH6K6w77yM5pWw5o2u5LiN5Lii44CC5bey6L+e6L+HIE5BUyDnmoTmsr/nlKjljp/nlJ/mspnnrrHph4znmoTotKbmiLflj6Pku6TvvIjkuI3miZPmibDnlKjmiLfvvInvvIznuq/mnKzmnLrlupPpgIDliLAgYGFkbWluYCDlubbop6blj5HmlLnlr4bjgIIKLSAqKuOAjOiuvue9riDihpIg6LSm5oi344CN5LiN5YaN5L6d6LWWIGBzZXNzaW9uVG9rZW5gKirvvJrmnKrnmbvlvZXkuZ/og73mlLnmnKzmnLrlj6Pku6TvvIjlj6rph43ljIXoo7nmnKzmnLrlsYLvvInvvIzlt7LnmbvlvZXliJnmnKzmnLrlsYLkuI7mnI3liqHlmajlsYLkuIDotbfmjaLvvJvmlLnlr4bliY3lhYjmnKzlnLDpqozor4HlvZPliY3lj6Pku6TvvIzlubbmi5Lnu53miorlj6Pku6TmlLnlm54gYGFkbWluYOOAggotICoq44CM6K6+572uIOKGkiDov57mjqXmnI3liqHlmajjgI3pm4bkuK3lm5vpobkqKu+8mmB3aW5kb3cuTm5Db25uZWN0U2VydmVyKHtzZXJ2ZXIsdXNlcm5hbWUscGFzc3dvcmR9KWAg4oaSIOeZu+W9lSDihpIg5a+56b2Q5Yqg5a+G5bqT77yI6L+c56uv56m6IC8g5ZCMIHNhbHQgLyDlvIIgc2FsdCDkuInmnaHot6/lvoTvvInihpIg6aaW6L2u5ZCM5q2l44CCCi0gKirpmo/ljIXpm7blhoXnvZHlnLDlnYDkuI7pm7blhoXnva7or4HkuaYqKu+8muWIoOmZpCBgc3RhdGljL2NhLmNydGAg5LiO6bi/6JKZIGByYXdmaWxlL2NhLmNydGDvvIzpgIDlnLrlhoXnva4gcGluIC8gYE9XTl9IT1NUYCAvIGBidWlsZFBpbm5lZFRydXN0YCAvIOaXp+WcsOWdgOi/geenu++8m2B0b29scy90ZXN0X25vX3ByaXZhdGVfaXAuanNgIOWuiOS9j+i/meadoee6v+OAggotICoq5aKe6YeP5ZCM5q2lIC8g5YaF5a2Y5YWo5paH57Si5byVIC8g6bi/6JKZ5YW85a65KirvvIh2Mi42IOi1t+ayv+eUqO+8ie+8mmBHRVQgL2FwaS9ub3Rlcz9zaW5jZT08cmV2PmAg5Y+q5Zue5Y+Y5pu05bm25oyJIGByZXZgIOWIhumhte+8iDQwMCDmnaEgLyDnuqYgNCBNQu+8ie+8jOWIoOmZpOS7peWik+eikeS/neeVme+8m+e0ouW8leWPquWcqOWGheWtmOaehOW7uuOAgemUgeWumuWNs+mUgOavge+8jOS4jeiQveebmOS4jeS4iuihjOOAggotICoq5L+u5aW955qE5Lik5aSE5a6h5qC46Zeu6aKY5LuN54S25pyJ5pWIKirvvJrpuL/okpnpuqblhYvpo47otbAgYHJlcXVlc3RNaWMoKWDvvIjotYTmupDlkI3lv4XpobvmmK8gQXJrV2ViIOeahCBgVFlQRV9BVURJT19DQVBUVVJFYO+8jOS4lCBgZ2V0VXNlck1lZGlhYCDliY3kuI3mj5IgYGF3YWl0YO+8ie+8m+aJgOacieW8ueeql+WPqueUqCBgb3BlbmAg5bGe5oCnICsg5pmu6YCaIGZpeGVkIOWxgu+8jOS4jei/myB0b3AgbGF5ZXLjgIIKCiMjIOWNh+e6pwoKLSAqKk5BUyAvIERvY2tlcioq77yaYHNlcnZlci5weWAg5omT5Zyo6ZWc5YOP6YeM77yM5b+F6aG7IGBkb2NrZXIgY29tcG9zZSBidWlsZCAmJiBkb2NrZXIgY29tcG9zZSB1cCAtZGDvvIzlj6ogYHJlc3RhcnRgIOS4jeS8muaNouS7o+egge+8m+W7uuiuruWFiOWkh+S7vSBgZGF0YS9ub3Rlcy5kYmDjgIIKLSAqKua1j+iniOWZqCBQV0EqKu+8muS4i+asoeaJk+W8gOiHquWKqOaNouWIsCBTZXJ2aWNlIFdvcmtlciBgbmFzLW5vdGVzLXYzNGDvvJvnlYzpnaLmsqHlj5jlsLHlvLrliLfkuIDmrKHvvIjml6fniYggU1cg5Lya5LiA55u05L6b552A5pen57yT5a2Y77yM5Yi35paw5LiA5qyh5Y2z5Y+v5o2i5o6J77yJ44CCCi0gKirlronljZMgQVBLKirvvJroo4XmnKzpobXpmYTluKbnmoQgYG5hcy1ub3Rlcy1zaGVsbC12My4yLjEuYXBrYO+8iHZlcnNpb25Db2RlIDMyIC8gdmVyc2lvbk5hbWUgMy4yLjHvvInjgILml6fniYggQVBLIOi/nuaWsOacjeWKoeerr+S7jeiDveWQjOatpe+8iOiHquWKqOmAgOWbnuWFqOmHj++8ie+8jOWPquaYr+S4jeecgea1gemHj+OAggotICoq6bi/6JKZIEhBUCoq77ya5pys5Zyw55SoIERldkVjbyDmnoTlu7rvvIjoh6rliqjnrb7lkI3nu5Hlrprorr7lpIcgVURJRO+8jOS4jeS+v+WIhuWPke+8ie+8jGAzMDAwMDAzIC8gMy4yLjFg44CCCgojIyDpmYTku7YKCnwg5paH5Lu2IHwg6K+05piOIHwKfCAtLS0gfCAtLS0gfAp8IGBuYXMtbm90ZXMtc2hlbGwtdjMuMi4xLmFwa2AgfCDlronljZPlo7PvvIx2ZXJzaW9uQ29kZSAzMiAvIHZlcnNpb25OYW1lIDMuMi4x77yMMTM1LDkzMiBC77ybU0hBLTI1NiBgYzU4MjY5ZjZhMzQ5ZDliODYxZDI4ODE1M2Q5NjI4Y2RjYTJiMmEyZDZjNDdiNWI0OGJkMjczNzZmZDQxODliZWAgfAoKQVBLIOWPquWKoOi9veacrOacuiBhc3NldHMg5bm26LWw5Y6f55Sf6L2s5Y+R77yb5rWP6KeI5ZmoIFBXQSDku43pnIDopoEgSFRUUFPvvIhXZWJDcnlwdG8gLyBTZXJ2aWNlIFdvcmtlciAvIOm6puWFi+mjjueahOehrOadoeS7tu+8ieOAggoKIyMg6LSo6YePCgoxNyDlpZfpm7bkvp3otZbmoanmtYvlhajnu7/vvIzlhbEgMzI3IOmhueaWreiogO+8muWjs+WGheemu+e6v+a1geeoiyA1M+OAgeaJi+acuueJiOW8jyAzN++8iOWQq+WuoeaguOWbnuW9kiA2IOmhuSArIOW8ueeql+WumuS9jeWFnOW6lSAxIOmhue+8ieOAgeWuouaIt+err+WinumHj+WQjOatpSAyOOOAgVVJIDIx44CB5aKe6YeP5Y2P6K6uIDMx44CB6LSm5oi35LiO5pyN5Yqh56uvIDM344CB5a+M5paH5pysIDEx44CB5aOz6aG16Z2iIDbjgIHpuL/okpnlo7PpnZnmgIEgMTDjgIHpuL/okpnlhbzlrrkgMTfjgIHlo7PotYTmupAgMTPjgIHmkJzntKLntKLlvJUgMTPjgIHml6flupPov4Hnp7sgMTbjgIHnprvnur/lkIzmraUgMTDjgIFtZCDooajmoLwgMjLjgIFjcnlwdG9mYiA0OeOAgemaj+WMhemakOengSAz44CCQ0kg5ZyoIEdpdEh1YiBBY3Rpb25zIOS4iui3keS4jemcgOimgea1j+iniOWZqOeahOWHoOWll+OAggoKIyMg5bey55+l6ZmQ5Yi2CgotIOWNleadoeaYjuaWhyDiiaQgOCBNQuOAgeWvhuaWhyDiiaQgMTIgTULjgIHor7fmsYLkvZMg4omkIDE0IE1C77yM5Y2V5p2h5pyA5aSaIDIwIOauteW9lemfs+OAggotIOaNouiuvuWkh+mmluasoeWQjOatpeS7jemcgOWIhumhteaLieWFqOmHj+W5tumAkOadoeino+Wvhu+8m+aXpeW4uOWQjOatpeW3suWinumHj+OAggotIOWGsueqgeetlueVpeaYryBsYXN0LXdyaXRlLXdpbnPvvIjml7bpl7TmiLPnm7jlkIzmjInorr7lpIfmoIfor4blrZflhbjluo/vvInvvIxgcmV2YCDkuI3lj4LkuI7oo4HlhrPjgIIKLSDkuI3mmK/lpJrnlKjmiLfljY/kvZzlt6XlhbfvvJrljZXlrp7kvovljZXotKbmiLfkvZPns7vvvIzmsqHmnInlhbHkuqvjgIHor4TorrrjgIHniYjmnKzljoblj7LjgIIKLSAqKum7mOiupOWPo+S7pCBgYWRtaW5gIOaYr+WFrOW8gOWAvCoq77ya6aaW5qyh6L+b5YWl5b+F6aG75pS55o6J77yM5ZCm5YiZ562J5LqO5rKh5pyJ6Zeo56aB77yb5b+Y6K6w5pys5py65Y+j5Luk5peg5rOV5om+5Zue77yM5Y+q6IO95riF56m65pys5py65bqT5ZCO5LuOIE5BUyDph43mlrDmi4nlj5bjgIIKLSAqKmdpdCDljoblj7LkuI7lt7LmjqjpgIHnmoTov5znqIvku5PlupPku43lkKvkvZzogIXml6flhoXnvZHlnLDlnYAqKu+8iOa6kOeggeaWh+acrOWxgumdouW3sua4heW5suWHgO+8jOS9huWOhuWPsuaPkOS6pOmHjOi/mOWcqO+8ieOAguW9u+W6lea4hemZpOmcgOmHjeWGmeWOhuWPsuW5tuW8uuaOqO+8jOWxnuegtOWdj+aAp+aTjeS9nO+8jOW7uuiurumhuuW4puabtOaNoiBDQSDlubbph43nrb7mnI3liqHlmajor4HkuabjgIIK
+# 轻签 · NasNotes v3.2.1
+
+轻量端到端加密便签：单容器 Python 标准库后端 + 零依赖 PWA 前端，另带安卓 APK 壳与鸿蒙 HAP 壳。服务端与手机缓存只保存 AES-GCM 密文。
+
+> **本次发布是全新安装体验：仓库与发布产物里没有任何现有账户、便签、备份或密钥。** 首次启动时服务端会建一个空库，并自动创建默认账户 **admin / admin**。
+
+## 默认账户（服务端）
+
+| 项 | 值 |
+| --- | --- |
+| 账户名 | `admin` |
+| 口令 | `admin` |
+| 生效时机 | 仅首次建库（`data/notes.db` 不存在时） |
+| 覆盖方式 | `.env` 里的 `NOTES_USER` / `NOTES_PASS`（同样只对首次建库有效） |
+
+首次启动日志会打印：
+
+```
+NOTICE: 已创建默认账户 admin / admin —— 请首次登录后在「设置」中修改口令。
+```
+
+**登录后请立刻在「设置 → 账户」里改账户名和口令。** 口令同时用于包裹加密库密钥（wkey，PBKDF2 310k + AES-GCM）；改密会在同一个事务里重包裹，旧口令立刻失效。如果一直用 admin/admin，任何能访问到这个端口的人都能解开你的库。
+
+## 应用内门禁：本机口令（v3.2 起每次启动都要输）
+
+| 形态 | 进入方式 | 本机加密库由谁包裹 |
+| --- | --- | --- |
+| 安卓 / 鸿蒙壳 v3.2 | **每次启动输本机口令**；首个口令是默认的 `admin`，进入后强制修改 | 口令（PBKDF2 310k + AES-GCM） |
+| v3.0 / v3.1 的壳 | 首次启动静默迁移，用户无需操作 | 设备密钥 → 口令（已连过 NAS 的沿用原账户口令，否则 `admin` 并强制改密） |
+| 浏览器 PWA | 密码锁屏（首用自设口令） | 口令（PBKDF2 310k） |
+| v2.9 及以前 | 密码锁屏 | 口令 |
+
+口令规则：至少 8 位、**不能继续是 `admin`**、两次输入一致；改密时本机层（已连服务器则连同服务器层）在同一事务里重新包裹 wkey，旧口令立即失效。口令不写 IndexedDB / localStorage，也不进日志。设备密钥在 v3.2 只剩「一次性迁移」这一个用途，迁移完成后 `dev` 标记立刻删除。
+
+**忘记本机口令 = 本机密文打不开**（没有后门、没有找回途径）。此时只能清空本机库重建，再连 NAS 把密文拉回来——前提是记得 NAS 账户口令。
+
+## 连接服务器
+
+只在「设置 → 连接服务器」填四项：**服务器地址、用户名、密码、CA 证书**。
+
+- 同一个口令既可解锁本机库、也作为 NAS 账户口令；未登录时改密只换本机层，已登录则两层一起换。
+- 地址与账户密码只存原生沙箱，网页存储不落密码。
+- HTTPS 两条路：导入自家 NAS 的 CA（叠加系统根），或走系统默认信任（Let's Encrypt 等公开证书直连）。
+- 包内不再内置任何证书、也不 pin 任何主机，因此别人装这个包能连他们自己的 NAS。
+
+## 清除既有账户与数据
+
+按需要的彻底程度三选一：
+
+1. **只清空便签与密钥包裹（保留账户）**：网页「设置 → 数据与备份 → 清空数据」，输入「清空数据」确认；等同 `DELETE /api/vault` 带 `{"confirm":"RESET"}`。会删除 `vault` 与全部便签，`accounts` 表保留，`epoch + 1` 让各客户端下次同步自动全量对齐。
+2. **连账户一起重置（回到出厂）**：停容器后删除 `data/notes.db`（含 `-wal` / `-shm`）再启动，服务端会重建空库并重新创建默认账户 admin/admin。**不可恢复，删前先导出加密备份。**
+3. **换设备 / 重装壳**：手机端在「设置 → 数据与备份」里清空本机库，或卸载重装（本机库由本机口令包裹，卸载即丢）；NAS 上的密文不受影响，重装后输 `admin` 进去改成原口令、再在「设置 → 连接服务器」填一次即可拉回。
+
+> 升级已有实例（已有 `data/notes.db`）**不会**被重置成 admin/admin——账户与数据原样保留。
+
+## 本版内容（v3.2.1）
+
+- **修复「设置面板掉到正文末尾、像是关不掉」**：根因是 NAS 上仍跑着 v2.8 时期的旧镜像（`sw.js` 缓存还是 `nas-notes-v28`），那一版用原生 `dialog.show()`——不进 top layer 也不加 `.dialog-fallback`，面板退回 UA 的 `absolute` 定位排到正文之后（实测 `top` 正好等于视口高度，所以必须滚到底才看见，遮罩也不出现）。现已重新部署；同时补两条防线：`openDialog()` 不再「已 open 就提前返回」，`style.css` 增加 `dialog[open] { position: fixed; … }` 兜底，任何漏加类的路径都不会再掉到页面底部。
+- **本机密码门禁回归**：`shellBoot()` 取代 v3.0 的 `shellAutoUnlock()`。无库 → 用默认口令 `admin` 建库进入并**强制改密**（对话框不可跳过、Esc 关不掉）；有库 → 停在锁屏输口令；手动锁定与会话过期一律回锁屏。
+- **老库静默迁移**：v3.0/v3.1 的 `dev: true` 设备密钥库在启动时解出 wkey → 立刻用口令重包裹 → 删除 `dev` 标记，数据不丢。已连过 NAS 的沿用原生沙箱里的账户口令（不打扰用户），纯本机库退到 `admin` 并触发改密。
+- **「设置 → 账户」不再依赖 `sessionToken`**：未登录也能改本机口令（只重包裹本机层），已登录则本机层与服务器层一起换；改密前先本地验证当前口令，并拒绝把口令改回 `admin`。
+- **「设置 → 连接服务器」集中四项**：`window.NnConnectServer({server,username,password})` → 登录 → 对齐加密库（远端空 / 同 salt / 异 salt 三条路径）→ 首轮同步。
+- **随包零内网地址与零内置证书**：删除 `static/ca.crt` 与鸿蒙 `rawfile/ca.crt`，退场内置 pin / `OWN_HOST` / `buildPinnedTrust` / 旧地址迁移；`tools/test_no_private_ip.js` 守住这条线。
+- **增量同步 / 内存全文索引 / 鸿蒙兼容**（v2.6 起沿用）：`GET /api/notes?since=<rev>` 只回变更并按 `rev` 分页（400 条 / 约 4 MB），删除以墓碑保留；索引只在内存构建、锁定即销毁，不落盘不上行。
+- **修好的两处审核问题仍然有效**：鸿蒙麦克风走 `requestMic()`（资源名必须是 ArkWeb 的 `TYPE_AUDIO_CAPTURE`，且 `getUserMedia` 前不插 `await`）；所有弹窗只用 `open` 属性 + 普通 fixed 层，不进 top layer。
+
+## 升级
+
+- **NAS / Docker**：`server.py` 打在镜像里，必须 `docker compose build && docker compose up -d`，只 `restart` 不会换代码；建议先备份 `data/notes.db`。
+- **浏览器 PWA**：下次打开自动换到 Service Worker `nas-notes-v34`；界面没变就强刷一次（旧版 SW 会一直供着旧缓存，刷新一次即可换掉）。
+- **安卓 APK**：装本页附带的 `nas-notes-shell-v3.2.1.apk`（versionCode 32 / versionName 3.2.1）。旧版 APK 连新服务端仍能同步（自动退回全量），只是不省流量。
+- **鸿蒙 HAP**：本地用 DevEco 构建（自动签名绑定设备 UDID，不便分发），`3000003 / 3.2.1`。
+
+## 附件
+
+| 文件 | 说明 |
+| --- | --- |
+| `nas-notes-shell-v3.2.1.apk` | 安卓壳，versionCode 32 / versionName 3.2.1，135,932 B；SHA-256 `c58269f6a349d9b861d288153d9628cdca2b2a2d6c47b5b48bd27376fd4189be` |
+
+APK 只加载本机 assets 并走原生转发；浏览器 PWA 仍需要 HTTPS（WebCrypto / Service Worker / 麦克风的硬条件）。
+
+## 质量
+
+17 套零依赖桩测全绿，共 327 项断言：壳内离线流程 53、手机版式 37（含审核回归 6 项 + 弹窗定位兜底 1 项）、客户端增量同步 28、UI 21、增量协议 31、账户与服务端 37、富文本 11、壳页面 6、鸿蒙壳静态 10、鸿蒙兼容 17、壳资源 13、搜索索引 13、旧库迁移 16、离线同步 10、md 表格 22、cryptofb 49、随包隐私 3。CI 在 GitHub Actions 上跑不需要浏览器的几套。
+
+## 已知限制
+
+- 单条明文 ≤ 8 MB、密文 ≤ 12 MB、请求体 ≤ 14 MB，单条最多 20 段录音。
+- 换设备首次同步仍需分页拉全量并逐条解密；日常同步已增量。
+- 冲突策略是 last-write-wins（时间戳相同按设备标识字典序），`rev` 不参与裁决。
+- 不是多用户协作工具：单实例单账户体系，没有共享、评论、版本历史。
+- **默认口令 `admin` 是公开值**：首次进入必须改掉，否则等于没有门禁；忘记本机口令无法找回，只能清空本机库后从 NAS 重新拉取。
+- **git 历史与已推送的远程仓库仍含作者旧内网地址**（源码文本层面已清干净，但历史提交里还在）。彻底清除需重写历史并强推，属破坏性操作，建议顺带更换 CA 并重签服务器证书。

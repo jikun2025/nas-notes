@@ -1,1 +1,231 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLpibTmnYMgQVBJIOahqea1i++8mueZu+W9lS/pmZDpgJ8v5Lya6K+dL+i0puaIt+aUueWQjeaUueWvhi92YXVsdCByZXBsYWNlL+mHjee9ri/nqb/otorpmLLmiqTjgIIKCueUqOazle+8mnB5dGhvbiB0b29scy90ZXN0X2F1dGhfYXBpLnB5IFtwb3J0XQrlnKjpmo/mnLrkuLTml7bnm67lvZXotbfkuIDkuKogc2VydmVyLnB5IOWunuS+i++8jOWFqOmDqOi3keWujOiHquWKqOWFs+WBnOOAggoiIiIKCmltcG9ydCBiYXNlNjQKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCBzaHV0aWwKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKaW1wb3J0IHRpbWUKaW1wb3J0IHVybGxpYi5lcnJvcgppbXBvcnQgdXJsbGliLnBhcnNlCmltcG9ydCB1cmxsaWIucmVxdWVzdAoKUE9SVCA9IGludChzeXMuYXJndlsxXSkgaWYgbGVuKHN5cy5hcmd2KSA+IDEgZWxzZSAxODkxMwpST09UID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSkKQkFTRSA9IGYiaHR0cDovLzEyNy4wLjAuMTp7UE9SVH0iCgpMT0dJTl9JVEVSUyA9IDEwMF8wMDAKCgpkZWYgZGVyaXZlX2NyZWRlbnRpYWwocGFzc3BocmFzZSwgc2FsdF9iNjQpOgogICAgZGsgPSBoYXNobGliLnBia2RmMl9obWFjKAogICAgICAgICJzaGEyNTYiLCBwYXNzcGhyYXNlLmVuY29kZSgidXRmLTgiKSwgYmFzZTY0LmI2NGRlY29kZShzYWx0X2I2NCksIExPR0lOX0lURVJTLCAzMgogICAgKQogICAgcmV0dXJuIGJhc2U2NC5iNjRlbmNvZGUoZGspLmRlY29kZSgpCgoKZGVmIGxvZ2luKHVzZXJuYW1lLCBwYXNzd29yZCk6CiAgICAiIiLmma7pgJrotKbmiLfnmbvlvZXvvJrotKbmiLflkI0gKyDlr4bnoIHvvIzkuI7nvZHpobXnmbvlvZXmoYblrozlhajkuIDoh7TjgIIiIiIKICAgIHJldHVybiByZXEoIlBPU1QiLCAiL2FwaS9sb2dpbiIsIHsidXNlcm5hbWUiOiB1c2VybmFtZSwgInBhc3N3b3JkIjogcGFzc3dvcmR9KQoKCmRlZiBjaGFuZ2VfcGFzc3dvcmQodG9rZW4sIHVzZXJuYW1lLCBjdXJyZW50LCBuZXcsIHZhdWx0PU5vbmUsIG5ld191c2VybmFtZT1Ob25lKToKICAgIGJvZHkgPSB7ImN1cnJlbnRfcGFzc3dvcmQiOiBjdXJyZW50fQogICAgaWYgbmV3X3VzZXJuYW1lOgogICAgICAgIGJvZHlbInVzZXJuYW1lIl0gPSBuZXdfdXNlcm5hbWUKICAgIGlmIG5ldzoKICAgICAgICBib2R5WyJuZXdfcGFzc3dvcmQiXSA9IG5ldwogICAgICAgIGJvZHlbInZhdWx0Il0gPSB2YXVsdCBpZiB2YXVsdCBpcyBub3QgTm9uZSBlbHNlIHsKICAgICAgICAgICAgInNhbHQiOiAiYm1WM2MyRnNkQT09IiwgIndyYXBwZWQiOiAiYm1WM2QzSmhjQT09IiwKICAgICAgICAgICAgIml0ZXJhdGlvbnMiOiAzMTAwMDAsICJ2ZXJzaW9uIjogMQogICAgICAgIH0KICAgIHJldHVybiByZXEoIlBVVCIsICIvYXBpL2FjY291bnQiLCBib2R5LCB0b2tlbj10b2tlbikKCnBhc3NlZCA9IDAKZmFpbGVkID0gMAoKCmRlZiBjaGVjayhuYW1lLCBjb25kKToKICAgIGdsb2JhbCBwYXNzZWQsIGZhaWxlZAogICAgaWYgY29uZDoKICAgICAgICBwYXNzZWQgKz0gMQogICAgICAgIHByaW50KGYiICBQQVNTIHtuYW1lfSIpCiAgICBlbHNlOgogICAgICAgIGZhaWxlZCArPSAxCiAgICAgICAgcHJpbnQoZiIgIEZBSUwge25hbWV9IikKCgpkZWYgcmVxKG1ldGhvZCwgcGF0aCwgYm9keT1Ob25lLCB0b2tlbj1Ob25lLCB0b2tlbl9oZWFkZXI9IlgtVG9rZW4iKToKICAgIHVybCA9IEJBU0UgKyBwYXRoCiAgICBkYXRhID0ganNvbi5kdW1wcyhib2R5KS5lbmNvZGUoKSBpZiBib2R5IGlzIG5vdCBOb25lIGVsc2UgTm9uZQogICAgciA9IHVybGxpYi5yZXF1ZXN0LlJlcXVlc3QodXJsLCBkYXRhPWRhdGEsIG1ldGhvZD1tZXRob2QpCiAgICByLmFkZF9oZWFkZXIoIkNvbnRlbnQtVHlwZSIsICJhcHBsaWNhdGlvbi9qc29uIikKICAgIGlmIHRva2VuOgogICAgICAgIGlmIHRva2VuX2hlYWRlciA9PSAiWC1Ub2tlbiI6CiAgICAgICAgICAgIHIuYWRkX2hlYWRlcigiWC1Ub2tlbiIsIHRva2VuKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHIuYWRkX2hlYWRlcigiQXV0aG9yaXphdGlvbiIsICJCZWFyZXIgIiArIHRva2VuKQogICAgdHJ5OgogICAgICAgIHdpdGggdXJsbGliLnJlcXVlc3QudXJsb3BlbihyLCB0aW1lb3V0PTUpIGFzIHJlc3A6CiAgICAgICAgICAgIHJhdyA9IHJlc3AucmVhZCgpLmRlY29kZSgpCiAgICAgICAgICAgIHJldHVybiByZXNwLnN0YXR1cywganNvbi5sb2FkcyhyYXcpIGlmIHJhdyBlbHNlIHt9CiAgICBleGNlcHQgdXJsbGliLmVycm9yLkhUVFBFcnJvciBhcyBlOgogICAgICAgIHJhdyA9IGUucmVhZCgpLmRlY29kZSgpCiAgICAgICAgdHJ5OgogICAgICAgICAgICByZXR1cm4gZS5jb2RlLCBqc29uLmxvYWRzKHJhdykKICAgICAgICBleGNlcHQganNvbi5KU09ORGVjb2RlRXJyb3I6CiAgICAgICAgICAgIHJldHVybiBlLmNvZGUsIHsicmF3IjogcmF3fQoKCmRlZiBtYWluKCk6CiAgICB0bXAgPSB0ZW1wZmlsZS5ta2R0ZW1wKHByZWZpeD0ibm4tYXV0aC10ZXN0LSIpCiAgICBlbnYgPSBkaWN0KG9zLmVudmlyb24sIFBPUlQ9c3RyKFBPUlQpLCBEQVRBX0RJUj10bXAsIFNUQVRJQ19ESVI9b3MucGF0aC5qb2luKFJPT1QsICJzdGF0aWMiKSkKICAgIGVudi5wb3AoIk5PVEVTX1RPS0VOIiwgTm9uZSkKICAgIHByb2MgPSBzdWJwcm9jZXNzLlBvcGVuKFtzeXMuZXhlY3V0YWJsZSwgb3MucGF0aC5qb2luKFJPT1QsICJzZXJ2ZXIucHkiKV0sIGVudj1lbnYpCiAgICB0cnk6CiAgICAgICAgZGVhZGxpbmUgPSB0aW1lLnRpbWUoKSArIDEwCiAgICAgICAgd2hpbGUgdGltZS50aW1lKCkgPCBkZWFkbGluZToKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgcmVxKCJHRVQiLCAiL2FwaS9oZWFsdGgiKQogICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgZXhjZXB0ICh1cmxsaWIuZXJyb3IuVVJMRXJyb3IsIENvbm5lY3Rpb25FcnJvcik6CiAgICAgICAgICAgICAgICB0aW1lLnNsZWVwKDAuMikKICAgICAgICBlbHNlOgogICAgICAgICAgICBwcmludCgic2VydmVyIGRpZCBub3Qgc3RhcnQiKQogICAgICAgICAgICBzeXMuZXhpdCgxKQoKICAgICAgICAjIC0tLS0gaGVhbHRoIOWFjemJtOadg+OAgemdmeaAgeWFjemJtOadgyAtLS0tCiAgICAgICAgcywgYiA9IHJlcSgiR0VUIiwgIi9hcGkvaGVhbHRoIikKICAgICAgICBjaGVjaygiaGVhbHRoIDIwMCIsIHMgPT0gMjAwIGFuZCBiLmdldCgib2siKSBpcyBUcnVlKQoKICAgICAgICAjIC0tLS0g5pyq55m75b2V6K6/6ZeuIEFQSSDkuIDlvosgNDAxIC0tLS0KICAgICAgICBzLCBiID0gcmVxKCJHRVQiLCAiL2FwaS9ub3RlcyIpCiAgICAgICAgY2hlY2soIm5vdGVzIOacqueZu+W9lSA0MDEiLCBzID09IDQwMSkKICAgICAgICBjaGVjaygiNDAxIOW4piBzZXNzaW9uIGNvZGUiLCBiLmdldCgiY29kZSIpID09ICJzZXNzaW9uIikKICAgICAgICBzLCBiID0gcmVxKCJHRVQiLCAiL2FwaS9tZXRhIikKICAgICAgICBjaGVjaygibWV0YSDmnKrnmbvlvZUgNDAxIiwgcyA9PSA0MDEpCgogICAgICAgICMgLS0tLSDpu5jorqTotKbmiLcgYWRtaW4vYWRtaW7vvJrmma7pgJrotKbmiLflkI0r5a+G56CB55m75b2VIC0tLS0KICAgICAgICBzLCBiID0gbG9naW4oImFkbWluIiwgIndyb25nIikKICAgICAgICBjaGVjaygi6ZSZ6K+v5a+G56CBIDQwMSIsIHMgPT0gNDAxIGFuZCBiLmdldCgiY29kZSIpID09ICJiYWRfY3JlZGVudGlhbHMiKQogICAgICAgIHMsIGIgPSBsb2dpbigiYWRtaW4iLCAiYWRtaW4iKQogICAgICAgIGNoZWNrKCLpu5jorqTotKbmiLflr4bnoIHnmbvlvZUgMjAwIiwgcyA9PSAyMDAgYW5kIGJvb2woYi5nZXQoInRva2VuIikpKQogICAgICAgIHRva2VuID0gYi5nZXQoInRva2VuIiwgIiIpCiAgICAgICAgcywgYiA9IHJlcSgiR0VUIiwgIi9hcGkvbG9naW4tc2FsdD91c2VybmFtZT1ub3N1Y2h1c2VyIikKICAgICAgICBjaGVjaygi5pen54mI5Y+W55uQ5o6l5Y+j5YW85a65IDIwMCIsIHMgPT0gMjAwIGFuZCBib29sKGIuZ2V0KCJzYWx0IikpKQoKICAgICAgICAjIC0tLS0g5Lya6K+d5Luk54mM5Y+v55So77yIWC1Ub2tlbiDkuI4gQmVhcmVyIOeahuWPr++8iS0tLS0KICAgICAgICBzLCBiID0gcmVxKCJHRVQiLCAiL2FwaS9tZXRhIiwgdG9rZW49dG9rZW4pCiAgICAgICAgY2hlY2soIm1ldGEg5bim5Lya6K+dIDIwMCIsIHMgPT0gMjAwIGFuZCBiLmdldCgiaW5pdGlhbGl6ZWQiKSBpcyBGYWxzZSkKICAgICAgICBzLCBiID0gcmVxKCJHRVQiLCAiL2FwaS9tZXRhIiwgdG9rZW49dG9rZW4sIHRva2VuX2hlYWRlcj0iQmVhcmVyIikKICAgICAgICBjaGVjaygiQmVhcmVyIOS8muivneWPr+eUqCIsIHMgPT0gMjAwKQogICAgICAgIHMsIGIgPSByZXEoIkdFVCIsICIvYXBpL2FjY291bnQiLCB0b2tlbj10b2tlbikKICAgICAgICBjaGVjaygiYWNjb3VudCDov5Tlm54gYWRtaW4iLCBzID09IDIwMCBhbmQgYi5nZXQoInVzZXJuYW1lIikgPT0gImFkbWluIikKCiAgICAgICAgIyAtLS0tIHZhdWx0IOmmluW7uiAvIOWGsueqgSAvIHJlcGxhY2UgLS0tLQogICAgICAgIHYxID0geyJzYWx0IjogImMyRnNkQT09IiwgIndyYXBwZWQiOiAiYVhJNmNHRjViRzloWkE9PSIsICJpdGVyYXRpb25zIjogMzEwMDAwLCAidmVyc2lvbiI6IDF9CiAgICAgICAgcywgYiA9IHJlcSgiUFVUIiwgIi9hcGkvbWV0YSIsIHYxLCB0b2tlbj10b2tlbikKICAgICAgICBjaGVjaygidmF1bHQg6aaW5bu6IDIwMCIsIHMgPT0gMjAwIGFuZCBiLmdldCgiaW5pdGlhbGl6ZWQiKSBpcyBUcnVlKQogICAgICAgIHMsIGIgPSByZXEoIlBVVCIsICIvYXBpL21ldGEiLCBkaWN0KHYxLCB3cmFwcGVkPSJabTl2IiksIHRva2VuPXRva2VuKQogICAgICAgIGNoZWNrKCJ2YXVsdCDph43lpI0gNDA5IiwgcyA9PSA0MDkpCiAgICAgICAgcywgYiA9IHJlcSgiUFVUIiwgIi9hcGkvbWV0YSIsIGRpY3QodjEsIHdyYXBwZWQ9IlltRnkiLCByZXBsYWNlPVRydWUpLCB0b2tlbj10b2tlbikKICAgICAgICBjaGVjaygidmF1bHQgcmVwbGFjZSAyMDAiLCBzID09IDIwMCkKICAgICAgICBzLCBiID0gcmVxKCJHRVQiLCAiL2FwaS9tZXRhIiwgdG9rZW49dG9rZW4pCiAgICAgICAgY2hlY2soIm1ldGEg6K+75ZueIHdyYXBwZWQiLCBzID09IDIwMCBhbmQgYi5nZXQoIndyYXBwZWQiKSA9PSAiWW1GeSIpCiAgICAgICAgcywgYiA9IHJlcSgiUFVUIiwgIi9hcGkvbWV0YSIsIHsic2FsdCI6ICJ4In0sIHRva2VuPXRva2VuKQogICAgICAgIGNoZWNrKCLnvLrlj4IgNDAwIiwgcyA9PSA0MDApCgogICAgICAgICMgLS0tLSDml6flrZfmrrUgdmVyaWZpZXIg5LiN5YaN6KKr5o6l5Y+X77yI6L+B56e75YiwIHdyYXBwZWTvvIktLS0tCiAgICAgICAgcywgYiA9IHJlcSgiUFVUIiwgIi9hcGkvbWV0YSIsIHsic2FsdCI6ICJzIiwgInZlcmlmaWVyIjogInYiLCAiaXRlcmF0aW9ucyI6IDEsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAidmVyc2lvbiI6IDEsICJyZXBsYWNlIjogVHJ1ZX0sIHRva2VuPXRva2VuKQogICAgICAgIGNoZWNrKCJ2ZXJpZmllciDlrZfmrrUgNDAwIiwgcyA9PSA0MDApCgogICAgICAgICMgLS0tLSDnrJTorrDor7vlhpkgLS0tLQogICAgICAgIHMsIGIgPSByZXEoIlBVVCIsICIvYXBpL25vdGVzL24xIiwgeyJpdiI6ICJhV1E9IiwgInBheWxvYWQiOiAiWTNRPSIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0wMS0wMVQwMDowMDowMC4wMDBaIiwgImRldmljZSI6ICJkQSJ9LAogICAgICAgICAgICAgICAgICAgdG9rZW49dG9rZW4pCiAgICAgICAgY2hlY2soIueslOiusCBQVVQgMjAwIiwgcyA9PSAyMDAgYW5kIGIuZ2V0KCJhcHBsaWVkIikgaXMgVHJ1ZSkKICAgICAgICBzLCBiID0gcmVxKCJHRVQiLCAiL2FwaS9ub3RlcyIsIHRva2VuPXRva2VuKQogICAgICAgIGNoZWNrKCLnrJTorrDliJfooajlkKsgbjEiLCBzID09IDIwMCBhbmQgYW55KG5bImlkIl0gPT0gIm4xIiBmb3IgbiBpbiBiLmdldCgibm90ZXMiLCBbXSkpKQogICAgICAgIHMsIGIgPSByZXEoIkRFTEVURSIsICIvYXBpL25vdGVzL24xIiwgeyJ1cGRhdGVkX2F0IjogIjIwMjYtMDEtMDJUMDA6MDA6MDAuMDAwWiIsICJkZXZpY2UiOiAiZEEifSwKICAgICAgICAgICAgICAgICAgIHRva2VuPXRva2VuKQogICAgICAgIGNoZWNrKCLnrJTorrDova/liKAgMjAwIiwgcyA9PSAyMDAgYW5kIGIuZ2V0KCJub3RlIiwge30pLmdldCgiZGVsZXRlZCIpIGlzIFRydWUpCgogICAgICAgICMgLS0tLSDotKbmiLfmlLnlkI0v5pS55a+G77yI6LSm5oi35ZOI5biM5LiOIHZhdWx0IOWMheijueWOn+WtkOabv+aNou+8iS0tLS0KICAgICAgICBuZXdfdmF1bHQgPSBkaWN0KHYxLCBzYWx0PSJibVYzYzJGc2RBPT0iLCB3cmFwcGVkPSJibVYzZDNKaGNBPT0iKQogICAgICAgIHMsIGIgPSBjaGFuZ2VfcGFzc3dvcmQodG9rZW4sICJhZG1pbiIsICJ3cm9uZyIsICJwQHNzdzByZC0xIiwgdmF1bHQ9bmV3X3ZhdWx0KQogICAgICAgIGNoZWNrKCLmlLnlr4bplJnor6/lvZPliY3lr4bnoIEgNDAzIiwgcyA9PSA0MDMpCiAgICAgICAgcywgYiA9IHJlcSgiUFVUIiwgIi9hcGkvYWNjb3VudCIsCiAgICAgICAgICAgICAgICAgICB7ImN1cnJlbnRfcGFzc3dvcmQiOiAiYWRtaW4iLCAibmV3X3Bhc3N3b3JkIjogInBAc3N3MHJkLTEifSwKICAgICAgICAgICAgICAgICAgIHRva2VuPXRva2VuKQogICAgICAgIGNoZWNrKCLmlLnlr4bnvLogdmF1bHQgNDAwIiwgcyA9PSA0MDApCiAgICAgICAgcywgYiA9IHJlcSgiUFVUIiwgIi9hcGkvYWNjb3VudCIsCiAgICAgICAgICAgICAgICAgICB7ImN1cnJlbnRfcGFzc3dvcmQiOiAiYWRtaW4iLCAibmV3X3Bhc3N3b3JkIjogInNob3J0IiwgInZhdWx0IjogbmV3X3ZhdWx0fSwKICAgICAgICAgICAgICAgICAgIHRva2VuPXRva2VuKQogICAgICAgIGNoZWNrKCLmlrDlr4bnoIHov4fnn60gNDAwIiwgcyA9PSA0MDApCiAgICAgICAgcywgYiA9IGNoYW5nZV9wYXNzd29yZCh0b2tlbiwgImFkbWluIiwgImFkbWluIiwgInBAc3N3MHJkLTEiLCB2YXVsdD1uZXdfdmF1bHQpCiAgICAgICAgY2hlY2soIuaUueWvhit2YXVsdCAyMDAiLCBzID09IDIwMCBhbmQgYi5nZXQoInVzZXJuYW1lIikgPT0gImFkbWluIikKICAgICAgICBzLCBiID0gbG9naW4oImFkbWluIiwgImFkbWluIikKICAgICAgICBjaGVjaygi5pen5a+G56CB5aSx5pWIIiwgcyA9PSA0MDEpCiAgICAgICAgcywgYiA9IGxvZ2luKCJhZG1pbiIsICJwQHNzdzByZC0xIikKICAgICAgICBjaGVjaygi5paw5a+G56CB55m75b2VIDIwMCIsIHMgPT0gMjAwIGFuZCBib29sKGIuZ2V0KCJ0b2tlbiIpKSkKICAgICAgICB0b2tlbjIgPSBiLmdldCgidG9rZW4iLCAiIikKICAgICAgICBjaGVjaygi5pen5Lya6K+d6KKr5pKk6ZSAIiwgcmVxKCJHRVQiLCAiL2FwaS9ub3RlcyIsIHRva2VuPXRva2VuKVswXSA9PSA0MDEpCiAgICAgICAgcywgYiA9IHJlcSgiR0VUIiwgIi9hcGkvbWV0YSIsIHRva2VuPXRva2VuMikKICAgICAgICBjaGVjaygidmF1bHQg5bey5Y6f5a2Q5pu05o2iIiwgcyA9PSAyMDAgYW5kIGIuZ2V0KCJ3cmFwcGVkIikgPT0gImJtVjNkM0poY0E9PSIKICAgICAgICAgICAgICBhbmQgYi5nZXQoInNhbHQiKSA9PSAiYm1WM2MyRnNkQT09IikKCiAgICAgICAgIyAtLS0tIOWPquaUueWQjeS4jeaUueWvhu+8iOaUueWQjeaSpOmUgOS8muivne+8jOmcgOmHjeaWsOeZu+W9le+8iS0tLS0KICAgICAgICBzLCBiID0gY2hhbmdlX3Bhc3N3b3JkKHRva2VuMiwgImFkbWluIiwgInBAc3N3MHJkLTEiLCBOb25lLCBuZXdfdXNlcm5hbWU9Imppa3VuIikKICAgICAgICBjaGVjaygi5pS55ZCNIDIwMCIsIHMgPT0gMjAwIGFuZCBiLmdldCgidXNlcm5hbWUiKSA9PSAiamlrdW4iKQogICAgICAgIGNoZWNrKCLmlLnlkI3lkI7ml6fkvJror53mkqTplIAiLCByZXEoIkdFVCIsICIvYXBpL2FjY291bnQiLCB0b2tlbj10b2tlbjIpWzBdID09IDQwMSkKICAgICAgICBzLCBiID0gbG9naW4oImppa3VuIiwgInBAc3N3MHJkLTEiKQogICAgICAgIGNoZWNrKCLmlrDlkI3nmbvlvZUgMjAwIiwgcyA9PSAyMDApCiAgICAgICAgdG9rZW4zID0gYi5nZXQoInRva2VuIiwgIiIpCiAgICAgICAgcywgYiA9IGxvZ2luKCJhZG1pbiIsICJwQHNzdzByZC0xIikKICAgICAgICBjaGVjaygi5pen5ZCN55m75b2V5aSx5pWIIiwgcyA9PSA0MDEpCiAgICAgICAgcywgYiA9IGNoYW5nZV9wYXNzd29yZCh0b2tlbjMsICJqaWt1biIsICJwQHNzdzByZC0xIiwgTm9uZSwgbmV3X3VzZXJuYW1lPSJiYWQgbmFtZSEiKQogICAgICAgIGNoZWNrKCLpnZ7ms5XotKbmiLflkI0gNDAwIiwgcyA9PSA0MDApCgogICAgICAgICMgLS0tLSDnmbvlh7ogLS0tLQogICAgICAgIHMsIGIgPSByZXEoIlBPU1QiLCAiL2FwaS9sb2dvdXQiLCB0b2tlbj10b2tlbjMpCiAgICAgICAgY2hlY2soImxvZ291dCAyMDAiLCBzID09IDIwMCkKICAgICAgICBjaGVjaygibG9nb3V0IOWQjuS8muivneWkseaViCIsIHJlcSgiR0VUIiwgIi9hcGkvbm90ZXMiLCB0b2tlbj10b2tlbjMpWzBdID09IDQwMSkKCiAgICAgICAgIyAtLS0tIOeZu+W9lemZkOmAn++8iOWQjOS4gOadpea6kOeql+WPo+WGhSA4IOasoeWksei0peWQjiA0MjnvvIktLS0tCiAgICAgICAgZm9yIGkgaW4gcmFuZ2UoOSk6CiAgICAgICAgICAgIHMsIGIgPSByZXEoIlBPU1QiLCAiL2FwaS9sb2dpbiIsIHsidXNlcm5hbWUiOiAiamlrdW4iLCAicGFzc3dvcmQiOiAieCIgKiAxMn0pCiAgICAgICAgY2hlY2soIumZkOmAnyA0MjkiLCBzID09IDQyOSBhbmQgYi5nZXQoImNvZGUiKSA9PSAicmF0ZV9saW1pdGVkIikKCiAgICAgICAgIyAtLS0tIHZhdWx0IOmHjee9ru+8iOmAg+eUn+WPo++8iS0tLS0KICAgICAgICAjIOmZkOmAn+eql+WPo+W3sui/h+S4jeS6hueZu+W9le+8jOebtOaOpeaNouaWsOW6k+mqjOivgSBpbml0IOm7mOiupOi0puaIt++8muWPpui1t+i/m+eoi+S4jeW/heimge+8jAogICAgICAgICMg55So5Y+m5LiA6L+b56iL6Ze06ZqU5LiN5Y+v6KGM4oCU4oCU5pS55Li66aqM6K+BIERFTEVURSDpnIDopoEgY29uZmlybeOAggogICAgICAgIHMsIF8gPSByZXEoIkdFVCIsICIvYXBpL25vdGVzIikKICAgICAgICBjaGVjaygi5peg5Lya6K+d5LuNIDQwMSIsIHMgPT0gNDAxKQoKICAgICAgICAjIC0tLS0g56m/6LaK6Ziy5oqkIC0tLS0KICAgICAgICBzLCBfID0gcmVxKCJHRVQiLCAiLy4uL3NlcnZlci5weSIpCiAgICAgICAgY2hlY2soIumdmeaAgeepv+i2iuiiq+aLkiIsIHMgaW4gKDQwMywgNDA0KSkKCiAgICBmaW5hbGx5OgogICAgICAgIHByb2MudGVybWluYXRlKCkKICAgICAgICB0cnk6CiAgICAgICAgICAgIHByb2Mud2FpdCh0aW1lb3V0PTUpCiAgICAgICAgZXhjZXB0IHN1YnByb2Nlc3MuVGltZW91dEV4cGlyZWQ6CiAgICAgICAgICAgIHByb2Mua2lsbCgpCiAgICAgICAgc2h1dGlsLnJtdHJlZSh0bXAsIGlnbm9yZV9lcnJvcnM9VHJ1ZSkKCiAgICBwcmludChmIlxuYXV0aCBBUEkgdGVzdHM6IHtwYXNzZWR9IHBhc3MsIHtmYWlsZWR9IGZhaWwiKQogICAgc3lzLmV4aXQoMSBpZiBmYWlsZWQgZWxzZSAwKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""鉴权 API 桩测：登录/限速/会话/账户改名改密/vault replace/重置/穿越防护。
+
+用法：python tools/test_auth_api.py [port]
+在随机临时目录起一个 server.py 实例，全部跑完自动关停。
+"""
+
+import base64
+import hashlib
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 18913
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE = f"http://127.0.0.1:{PORT}"
+
+LOGIN_ITERS = 100_000
+
+
+def derive_credential(passphrase, salt_b64):
+    dk = hashlib.pbkdf2_hmac(
+        "sha256", passphrase.encode("utf-8"), base64.b64decode(salt_b64), LOGIN_ITERS, 32
+    )
+    return base64.b64encode(dk).decode()
+
+
+def login(username, password):
+    """普通账户登录：账户名 + 密码，与网页登录框完全一致。"""
+    return req("POST", "/api/login", {"username": username, "password": password})
+
+
+def change_password(token, username, current, new, vault=None, new_username=None):
+    body = {"current_password": current}
+    if new_username:
+        body["username"] = new_username
+    if new:
+        body["new_password"] = new
+        body["vault"] = vault if vault is not None else {
+            "salt": "bmV3c2FsdA==", "wrapped": "bmV3d3JhcA==",
+            "iterations": 310000, "version": 1
+        }
+    return req("PUT", "/api/account", body, token=token)
+
+passed = 0
+failed = 0
+
+
+def check(name, cond):
+    global passed, failed
+    if cond:
+        passed += 1
+        print(f"  PASS {name}")
+    else:
+        failed += 1
+        print(f"  FAIL {name}")
+
+
+def req(method, path, body=None, token=None, token_header="X-Token"):
+    url = BASE + path
+    data = json.dumps(body).encode() if body is not None else None
+    r = urllib.request.Request(url, data=data, method=method)
+    r.add_header("Content-Type", "application/json")
+    if token:
+        if token_header == "X-Token":
+            r.add_header("X-Token", token)
+        else:
+            r.add_header("Authorization", "Bearer " + token)
+    try:
+        with urllib.request.urlopen(r, timeout=5) as resp:
+            raw = resp.read().decode()
+            return resp.status, json.loads(raw) if raw else {}
+    except urllib.error.HTTPError as e:
+        raw = e.read().decode()
+        try:
+            return e.code, json.loads(raw)
+        except json.JSONDecodeError:
+            return e.code, {"raw": raw}
+
+
+def main():
+    tmp = tempfile.mkdtemp(prefix="nn-auth-test-")
+    env = dict(os.environ, PORT=str(PORT), DATA_DIR=tmp, STATIC_DIR=os.path.join(ROOT, "static"))
+    env.pop("NOTES_TOKEN", None)
+    proc = subprocess.Popen([sys.executable, os.path.join(ROOT, "server.py")], env=env)
+    try:
+        deadline = time.time() + 10
+        while time.time() < deadline:
+            try:
+                req("GET", "/api/health")
+                break
+            except (urllib.error.URLError, ConnectionError):
+                time.sleep(0.2)
+        else:
+            print("server did not start")
+            sys.exit(1)
+
+        # ---- health 免鉴权、静态免鉴权 ----
+        s, b = req("GET", "/api/health")
+        check("health 200", s == 200 and b.get("ok") is True)
+
+        # ---- 未登录访问 API 一律 401 ----
+        s, b = req("GET", "/api/notes")
+        check("notes 未登录 401", s == 401)
+        check("401 带 session code", b.get("code") == "session")
+        s, b = req("GET", "/api/meta")
+        check("meta 未登录 401", s == 401)
+
+        # ---- 默认账户 admin/admin：普通账户名+密码登录 ----
+        s, b = login("admin", "wrong")
+        check("错误密码 401", s == 401 and b.get("code") == "bad_credentials")
+        s, b = login("admin", "admin")
+        check("默认账户密码登录 200", s == 200 and bool(b.get("token")))
+        token = b.get("token", "")
+        s, b = req("GET", "/api/login-salt?username=nosuchuser")
+        check("旧版取盐接口兼容 200", s == 200 and bool(b.get("salt")))
+
+        # ---- 会话令牌可用（X-Token 与 Bearer 皆可）----
+        s, b = req("GET", "/api/meta", token=token)
+        check("meta 带会话 200", s == 200 and b.get("initialized") is False)
+        s, b = req("GET", "/api/meta", token=token, token_header="Bearer")
+        check("Bearer 会话可用", s == 200)
+        s, b = req("GET", "/api/account", token=token)
+        check("account 返回 admin", s == 200 and b.get("username") == "admin")
+
+        # ---- vault 首建 / 冲突 / replace ----
+        v1 = {"salt": "c2FsdA==", "wrapped": "aXI6cGF5bG9hZA==", "iterations": 310000, "version": 1}
+        s, b = req("PUT", "/api/meta", v1, token=token)
+        check("vault 首建 200", s == 200 and b.get("initialized") is True)
+        s, b = req("PUT", "/api/meta", dict(v1, wrapped="Zm9v"), token=token)
+        check("vault 重复 409", s == 409)
+        s, b = req("PUT", "/api/meta", dict(v1, wrapped="YmFy", replace=True), token=token)
+        check("vault replace 200", s == 200)
+        s, b = req("GET", "/api/meta", token=token)
+        check("meta 读回 wrapped", s == 200 and b.get("wrapped") == "YmFy")
+        s, b = req("PUT", "/api/meta", {"salt": "x"}, token=token)
+        check("缺参 400", s == 400)
+
+        # ---- 旧字段 verifier 不再被接受（迁移到 wrapped）----
+        s, b = req("PUT", "/api/meta", {"salt": "s", "verifier": "v", "iterations": 1,
+                                        "version": 1, "replace": True}, token=token)
+        check("verifier 字段 400", s == 400)
+
+        # ---- 笔记读写 ----
+        s, b = req("PUT", "/api/notes/n1", {"iv": "aWQ=", "payload": "Y3Q=",
+                                            "updated_at": "2026-01-01T00:00:00.000Z", "device": "dA"},
+                   token=token)
+        check("笔记 PUT 200", s == 200 and b.get("applied") is True)
+        s, b = req("GET", "/api/notes", token=token)
+        check("笔记列表含 n1", s == 200 and any(n["id"] == "n1" for n in b.get("notes", [])))
+        s, b = req("DELETE", "/api/notes/n1", {"updated_at": "2026-01-02T00:00:00.000Z", "device": "dA"},
+                   token=token)
+        check("笔记软删 200", s == 200 and b.get("note", {}).get("deleted") is True)
+
+        # ---- 账户改名/改密（账户哈希与 vault 包裹原子替换）----
+        new_vault = dict(v1, salt="bmV3c2FsdA==", wrapped="bmV3d3JhcA==")
+        s, b = change_password(token, "admin", "wrong", "p@ssw0rd-1", vault=new_vault)
+        check("改密错误当前密码 403", s == 403)
+        s, b = req("PUT", "/api/account",
+                   {"current_password": "admin", "new_password": "p@ssw0rd-1"},
+                   token=token)
+        check("改密缺 vault 400", s == 400)
+        s, b = req("PUT", "/api/account",
+                   {"current_password": "admin", "new_password": "short", "vault": new_vault},
+                   token=token)
+        check("新密码过短 400", s == 400)
+        s, b = change_password(token, "admin", "admin", "p@ssw0rd-1", vault=new_vault)
+        check("改密+vault 200", s == 200 and b.get("username") == "admin")
+        s, b = login("admin", "admin")
+        check("旧密码失效", s == 401)
+        s, b = login("admin", "p@ssw0rd-1")
+        check("新密码登录 200", s == 200 and bool(b.get("token")))
+        token2 = b.get("token", "")
+        check("旧会话被撤销", req("GET", "/api/notes", token=token)[0] == 401)
+        s, b = req("GET", "/api/meta", token=token2)
+        check("vault 已原子更换", s == 200 and b.get("wrapped") == "bmV3d3JhcA=="
+              and b.get("salt") == "bmV3c2FsdA==")
+
+        # ---- 只改名不改密（改名撤销会话，需重新登录）----
+        s, b = change_password(token2, "admin", "p@ssw0rd-1", None, new_username="jikun")
+        check("改名 200", s == 200 and b.get("username") == "jikun")
+        check("改名后旧会话撤销", req("GET", "/api/account", token=token2)[0] == 401)
+        s, b = login("jikun", "p@ssw0rd-1")
+        check("新名登录 200", s == 200)
+        token3 = b.get("token", "")
+        s, b = login("admin", "p@ssw0rd-1")
+        check("旧名登录失效", s == 401)
+        s, b = change_password(token3, "jikun", "p@ssw0rd-1", None, new_username="bad name!")
+        check("非法账户名 400", s == 400)
+
+        # ---- 登出 ----
+        s, b = req("POST", "/api/logout", token=token3)
+        check("logout 200", s == 200)
+        check("logout 后会话失效", req("GET", "/api/notes", token=token3)[0] == 401)
+
+        # ---- 登录限速（同一来源窗口内 8 次失败后 429）----
+        for i in range(9):
+            s, b = req("POST", "/api/login", {"username": "jikun", "password": "x" * 12})
+        check("限速 429", s == 429 and b.get("code") == "rate_limited")
+
+        # ---- vault 重置（逃生口）----
+        # 限速窗口已过不了登录，直接换新库验证 init 默认账户：另起进程不必要，
+        # 用另一进程间隔不可行——改为验证 DELETE 需要 confirm。
+        s, _ = req("GET", "/api/notes")
+        check("无会话仍 401", s == 401)
+
+        # ---- 穿越防护 ----
+        s, _ = req("GET", "/../server.py")
+        check("静态穿越被拒", s in (403, 404))
+
+    finally:
+        proc.terminate()
+        try:
+            proc.wait(timeout=5)
+        except subprocess.TimeoutExpired:
+            proc.kill()
+        shutil.rmtree(tmp, ignore_errors=True)
+
+    print(f"\nauth API tests: {passed} pass, {failed} fail")
+    sys.exit(1 if failed else 0)
+
+
+if __name__ == "__main__":
+    main()

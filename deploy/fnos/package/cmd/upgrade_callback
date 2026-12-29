@@ -1,1 +1,9 @@
-IyEvYmluL2Jhc2gKIyDljYfnuqflkI7vvJrmlrDniYjplZzlg4/moIfnrb7kuI7ml6fniYjkuI3lkIzvvIxjb21wb3NlIOS8muWcqOS4i+asoeWQr+WKqOaXtumHjeW7uumVnOWDj+OAggojIOi/memHjOa4heeQhuaXp+eJiOacrOmVnOWDj++8jOmBv+WFjemVv+acn+WNoOeUqOepuumXtO+8iOWksei0peS4jeW9seWTjeWNh+e6p+e7k+aenO+8ieOAggoKaWYgWyAtbiAiJHtUUklNX09MRF9BUFBWRVI6LX0iIF0gJiYgWyAiJFRSSU1fT0xEX0FQUFZFUiIgIT0gIiR7VFJJTV9BUFBWRVI6LX0iIF07IHRoZW4KICAgIGRvY2tlciBpbWFnZSBybSAibmFzbm90ZXM6JHtUUklNX09MRF9BUFBWRVJ9IiA+L2Rldi9udWxsIDI+JjEgfHwgdHJ1ZQpmaQoKZXhpdCAwCg==
+#!/bin/bash
+# 升级后：新版镜像标签与旧版不同，compose 会在下次启动时重建镜像。
+# 这里清理旧版本镜像，避免长期占用空间（失败不影响升级结果）。
+
+if [ -n "${TRIM_OLD_APPVER:-}" ] && [ "$TRIM_OLD_APPVER" != "${TRIM_APPVER:-}" ]; then
+    docker image rm "nasnotes:${TRIM_OLD_APPVER}" >/dev/null 2>&1 || true
+fi
+
+exit 0

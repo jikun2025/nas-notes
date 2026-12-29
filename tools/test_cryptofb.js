@@ -1,1 +1,194 @@
-J3VzZSBzdHJpY3QnOwovLyBjcnlwdG9mYi5qcyDmoanmtYvvvJrkuI4gTm9kZSBjcnlwdG8g5YGa5a2X6IqC57qn5LqS5pON5L2c5a+554WnCmNvbnN0IGZzID0gcmVxdWlyZSgnZnMnKTsKY29uc3QgcGF0aCA9IHJlcXVpcmUoJ3BhdGgnKTsKY29uc3Qgdm0gPSByZXF1aXJlKCd2bScpOwpjb25zdCBub2RlQ3J5cHRvID0gcmVxdWlyZSgnY3J5cHRvJyk7Cgpjb25zdCBTUkMgPSBmcy5yZWFkRmlsZVN5bmMocGF0aC5qb2luKF9fZGlybmFtZSwgJy4uJywgJ3N0YXRpYycsICdjcnlwdG9mYi5qcycpLCAndXRmOCcpOwpsZXQgcGFzcyA9IDAsIGZhaWwgPSAwOwpmdW5jdGlvbiBvayhuYW1lLCBjb25kKSB7CiAgaWYgKGNvbmQpIHsgcGFzcysrOyBjb25zb2xlLmxvZygnICBQQVNTICcgKyBuYW1lKTsgfQogIGVsc2UgeyBmYWlsKys7IGNvbnNvbGUubG9nKCcgIEZBSUwgJyArIG5hbWUpOyB9Cn0KZnVuY3Rpb24gaGV4RXEoYSwgYnVmKSB7IHJldHVybiBhID09PSBCdWZmZXIuZnJvbShidWYpLnRvU3RyaW5nKCdoZXgnKTsgfQoKLy8gLS0tLSAxKSDlhoXpg6jnrpfms5Xlr7nnhafvvIhleHBvc2Ug6ZKp5a2Q77yM5LiN6KOF6L29IHN1YnRsZe+8iSAtLS0tCmdsb2JhbFRoaXMuX19jcnlwdG9mYl9leHBvcnRfaW50ZXJuYWxzX18gPSB0cnVlOwpldmFsKFNSQyk7CmNvbnN0IEkgPSBnbG9iYWxUaGlzLl9fY3J5cHRvZmJfaW50ZXJuYWxzX187Cm9rKCdpbnRlcm5hbHMgZXhwb3J0ZWQnLCAhIUkgJiYgdHlwZW9mIEkuZ2NtRW5jcnlwdCA9PT0gJ2Z1bmN0aW9uJyk7CgovLyBTSEEtMjU2CmZvciAoY29uc3QgbXNnIG9mIFtbXSwgWzk3XSwgQnVmZmVyLmZyb20oJ2FiYycpLCBub2RlQ3J5cHRvLnJhbmRvbUJ5dGVzKDEwMDApXSkgewogIGNvbnN0IG0gPSBVaW50OEFycmF5LmZyb20obXNnKTsKICBvaygnc2hhMjU2IGxlbicgKyBtc2cubGVuZ3RoLCBoZXhFcShub2RlQ3J5cHRvLmNyZWF0ZUhhc2goJ3NoYTI1NicpLnVwZGF0ZShCdWZmZXIuZnJvbShtc2cpKS5kaWdlc3QoJ2hleCcpLCBJLnNoYTI1NkJ5dGVzKG0pKSk7Cn0KCi8vIEhNQUMtU0hBMjU2CnsKICBjb25zdCBrID0gbm9kZUNyeXB0by5yYW5kb21CeXRlcygzMiksIG0gPSBub2RlQ3J5cHRvLnJhbmRvbUJ5dGVzKDIwMCk7CiAgb2soJ2htYWMzMicsIGhleEVxKG5vZGVDcnlwdG8uY3JlYXRlSG1hYygnc2hhMjU2JywgaykudXBkYXRlKG0pLmRpZ2VzdCgnaGV4JyksIEkuaG1hY1NoYTI1NihVaW50OEFycmF5LmZyb20oayksIFVpbnQ4QXJyYXkuZnJvbShtKSkpKTsKICBjb25zdCBrMiA9IEJ1ZmZlci5mcm9tKCdrZXknKTsKICBvaygnaG1hYy1zaG9ydGtleScsIGhleEVxKG5vZGVDcnlwdG8uY3JlYXRlSG1hYygnc2hhMjU2JywgazIpLnVwZGF0ZSgnVGhlIHF1aWNrIGJyb3duIGZveCBqdW1wcyBvdmVyIHRoZSBsYXp5IGRvZycpLmRpZ2VzdCgnaGV4JyksIEkuaG1hY1NoYTI1NihVaW50OEFycmF5LmZyb20oazIpLCBVaW50OEFycmF5LmZyb20oQnVmZmVyLmZyb20oJ1RoZSBxdWljayBicm93biBmb3gganVtcHMgb3ZlciB0aGUgbGF6eSBkb2cnKSkpKSk7Cn0KCi8vIFBCS0RGMi1TSEEyNTYKZm9yIChjb25zdCBpdGVycyBvZiBbMSwgMTAwMCwgMTAwMDBdKSB7CiAgY29uc3Qgc2FsdCA9IG5vZGVDcnlwdG8ucmFuZG9tQnl0ZXMoMTYpOwogIGNvbnN0IHJlZiA9IG5vZGVDcnlwdG8ucGJrZGYyU3luYygncEBzc+a1i+ivlScsIHNhbHQsIGl0ZXJzLCAzMiwgJ3NoYTI1NicpOwogIG9rKCdwYmtkZjIgaXRlcnM9JyArIGl0ZXJzLCBoZXhFcShyZWYudG9TdHJpbmcoJ2hleCcpLCBJLnBia2RmMihuZXcgVGV4dEVuY29kZXIoKS5lbmNvZGUoJ3BAc3PmtYvor5UnKSwgVWludDhBcnJheS5mcm9tKHNhbHQpLCBpdGVycywgMzIpKSk7Cn0KeyAvLyDnnJ/lrp7ov63ku6PmrKHmlbAgMzEwa++8jOWvueeFpyBOb2RlCiAgY29uc3Qgc2FsdCA9IG5vZGVDcnlwdG8ucmFuZG9tQnl0ZXMoMTYpOwogIGNvbnN0IHQwID0gRGF0ZS5ub3coKTsKICBjb25zdCBtaW5lID0gSS5wYmtkZjIobmV3IFRleHRFbmNvZGVyKCkuZW5jb2RlKCdwYXNzcGhyYXNlJyksIFVpbnQ4QXJyYXkuZnJvbShzYWx0KSwgMzEwMDAwLCAzMik7CiAgY29uc3QgcmVmID0gbm9kZUNyeXB0by5wYmtkZjJTeW5jKCdwYXNzcGhyYXNlJywgc2FsdCwgMzEwMDAwLCAzMiwgJ3NoYTI1NicpOwogIG9rKCdwYmtkZjIgMzEwMDAwICgnICsgKERhdGUubm93KCkgLSB0MCkgKyAnbXMpJywgaGV4RXEocmVmLnRvU3RyaW5nKCdoZXgnKSwgbWluZSkpOwp9CgovLyBBRVMtMjU2IOWvhumSpeaJqeWxlSArIOWNleWdl+WKoOWvhu+8iEZJUFMtMTk3IOW3suefpeWQkemHj++8iQp7CiAgY29uc3Qga2V5ID0gVWludDhBcnJheS5mcm9tKEJ1ZmZlci5mcm9tKCcwMDAxMDIwMzA0MDUwNjA3MDgwOTBhMGIwYzBkMGUwZjEwMTExMjEzMTQxNTE2MTcxODE5MWExYjFjMWQxZTFmJywgJ2hleCcpKTsKICBjb25zdCBwdCA9IFVpbnQ4QXJyYXkuZnJvbShCdWZmZXIuZnJvbSgnMDAxMTIyMzM0NDU1NjY3Nzg4OTlhYWJiY2NkZGVlZmYnLCAnaGV4JykpOwogIGNvbnN0IHcgPSBJLmV4cGFuZEtleShrZXkpOwogIG9rKCdGSVBTLTE5NyBBRVMtMjU2IEVDQicsIGhleEVxKCc4ZWEyYjdjYTUxNjc0NWJmZWFmYzQ5OTA0YjQ5NjA4OScsIEkuZW5jcnlwdEJsb2NrKHcsIHB0LnNsaWNlKCkpKSk7CiAgLy8g5a+G6ZKl5omp5bGV5peg6ZyA5Y2V54us5pat6KiA77ya5LiK5LiA5p2hIEMuMyDlt7Lnn6XnrZTmoYjopobnm5blhajpg6ggMTUg57uE6L2u5a+G6ZKl77yM6ZSZ5LiA5Liq6K+N5a+G5paH5b+F6ZSZ44CCCn0KCi8vIEFFUy0yNTYtR0NNIOS6kuaTjeS9nO+8muWvhuaWhyt0YWcg5a2X6IqC57qn5LiA6Ie0CmZ1bmN0aW9uIGdjbUludGVyb3AobGVuLCBsYWJlbCkgewogIGNvbnN0IGtleSA9IG5vZGVDcnlwdG8ucmFuZG9tQnl0ZXMoMzIpLCBpdiA9IG5vZGVDcnlwdG8ucmFuZG9tQnl0ZXMoMTIpLCBwdCA9IG5vZGVDcnlwdG8ucmFuZG9tQnl0ZXMobGVuKTsKICBjb25zdCBjID0gbm9kZUNyeXB0by5jcmVhdGVDaXBoZXJpdignYWVzLTI1Ni1nY20nLCBrZXksIGl2KTsKICBjb25zdCByZWZDVCA9IEJ1ZmZlci5jb25jYXQoW2MudXBkYXRlKHB0KSwgYy5maW5hbCgpXSk7CiAgY29uc3QgcmVmVGFnID0gYy5nZXRBdXRoVGFnKCk7CiAgY29uc3QgdzEgPSBJLmV4cGFuZEtleShVaW50OEFycmF5LmZyb20oa2V5KSk7CiAgY29uc3QgcjEgPSBJLmdjbUVuY3J5cHQodzEsIFVpbnQ4QXJyYXkuZnJvbShpdiksIFVpbnQ4QXJyYXkuZnJvbShwdCksIG51bGwpOwogIGNvbnN0IGN0ID0gQnVmZmVyLmNvbmNhdChbQnVmZmVyLmZyb20ocjEuY2lwaGVydGV4dCksIEJ1ZmZlci5mcm9tKHIxLnRhZyldKTsKICBvaygnZ2NtIGVuYyBsZW49JyArIGxlbiArICcgJyArIGxhYmVsLCBjdC5zdWJhcnJheSgwLCBNYXRoLm1heChsZW4sIDApKS5lcXVhbHMocmVmQ1Quc3ViYXJyYXkoMCwgTWF0aC5tYXgobGVuLCAwKSkpICYmIEJ1ZmZlci5mcm9tKHIxLnRhZykuZXF1YWxzKHJlZlRhZykgJiYgQnVmZmVyLmZyb20ocjEuY2lwaGVydGV4dCkuZXF1YWxzKHJlZkNUKSk7CiAgLy8g6Kej5a+G5b6A6L+UCiAgY29uc3QgYmFjayA9IEkuZ2NtRGVjcnlwdChJLmV4cGFuZEtleShVaW50OEFycmF5LmZyb20oa2V5KSksIFVpbnQ4QXJyYXkuZnJvbShpdiksIGN0LnN1YmFycmF5KDAsIGxlbiksIGN0LnN1YmFycmF5KGxlbiksIG51bGwpOwogIG9rKCdnY20gZGVjIGxlbj0nICsgbGVuLCBCdWZmZXIuZnJvbShiYWNrKS5lcXVhbHMocHQpKTsKICAvLyDnr6HmlLkgdGFnIOW/hemhu+aKm+mUmQogIGNvbnN0IGJhZCA9IEJ1ZmZlci5mcm9tKGN0KTsgYmFkW2JhZC5sZW5ndGggLSAxXSBePSAxOwogIGxldCB0aHJldyA9IGZhbHNlOwogIHRyeSB7IEkuZ2NtRGVjcnlwdChJLmV4cGFuZEtleShVaW50OEFycmF5LmZyb20oa2V5KSksIFVpbnQ4QXJyYXkuZnJvbShpdiksIGJhZC5zdWJhcnJheSgwLCBsZW4pLCBiYWQuc3ViYXJyYXkobGVuKSwgbnVsbCk7IH0gY2F0Y2ggKGUpIHsgdGhyZXcgPSAvZGVjcnlwdCBmYWlsZWQvLnRlc3QoZS5tZXNzYWdlKTsgfQogIG9rKCdnY20gYmFkIHRhZyB0aHJvd3MnLCB0aHJldyk7CiAgLy8gTm9kZSDop6PmiJHku6znmoTlr4bmlofvvIjkupLmk43kvZzlj43lkJHpqozor4HvvIkKICBjb25zdCBkID0gbm9kZUNyeXB0by5jcmVhdGVEZWNpcGhlcml2KCdhZXMtMjU2LWdjbScsIGtleSwgaXYpOwogIGQuc2V0QXV0aFRhZyhyZWZUYWcpOwogIG9rKCdnY20gbm9kZS1kZWNyeXB0cy1vdXJzJywgQnVmZmVyLmNvbmNhdChbZC51cGRhdGUoY3Quc3ViYXJyYXkoMCwgbGVuKSksIGQuZmluYWwoKV0pLmVxdWFscyhwdCkpOwp9CmdjbUludGVyb3AoMCwgJ2VtcHR5Jyk7IGdjbUludGVyb3AoMSwgJzFCJyk7IGdjbUludGVyb3AoMTUsICcxNUInKTsgZ2NtSW50ZXJvcCgxNiwgJzE2QicpOwpnY21JbnRlcm9wKDE3LCAnMTdCJyk7IGdjbUludGVyb3AoMTAwMCwgJzEwMDBCJyk7IGdjbUludGVyb3AoMTAwMDAwLCAnMTAwS0InKTsKLy8g5Zu65a6a5ZCR6YeP77yITklTVCBHQ00g5rWL6K+V5ZCR6YePIEtBVCDpo47moLzvvIznlKggTm9kZSDlgZrlj4Lnhaflt7Lopobnm5bvvJvmraTlpITlho3pqozmn6Xooajot6/lvoQgYnVpbGRUYWJsZXMg55Sf5pWI77yJCnsKICBjb25zdCBrZXkgPSBub2RlQ3J5cHRvLnJhbmRvbUJ5dGVzKDMyKSwgaXYgPSBub2RlQ3J5cHRvLnJhbmRvbUJ5dGVzKDEyKSwgcHQgPSBub2RlQ3J5cHRvLnJhbmRvbUJ5dGVzKDUwMDApOwogIGNvbnN0IGMgPSBub2RlQ3J5cHRvLmNyZWF0ZUNpcGhlcml2KCdhZXMtMjU2LWdjbScsIGtleSwgaXYpOwogIGNvbnN0IHJlZiA9IEJ1ZmZlci5jb25jYXQoW2MudXBkYXRlKHB0KSwgYy5maW5hbCgpLCBjLmdldEF1dGhUYWcoKV0pOwogIGNvbnN0IHcgPSBJLmV4cGFuZEtleShVaW50OEFycmF5LmZyb20oa2V5KSk7CiAgLy8g56ys5LiA5qyh6LCD55So5bu66KGo77yIVCDkvKAgbnVsbCDotbDlhoXpg6jmh5Llu7rvvInvvIznrKzkuozmrKHmmL7lvI/nlKjooajigJTigJTnu5Pmnpzlv4XpobvkuIDoh7TkuJTkuI4gTm9kZSDkuIDoh7QKICBjb25zdCByMSA9IEkuZ2NtRW5jcnlwdCh3LCBVaW50OEFycmF5LmZyb20oaXYpLCBVaW50OEFycmF5LmZyb20ocHQpLCBudWxsKTsKICBjb25zdCBvMSA9IEJ1ZmZlci5jb25jYXQoW0J1ZmZlci5mcm9tKHIxLmNpcGhlcnRleHQpLCBCdWZmZXIuZnJvbShyMS50YWcpXSk7CiAgY29uc3QgcjIgPSBJLmdjbUVuY3J5cHQodywgVWludDhBcnJheS5mcm9tKGl2KSwgVWludDhBcnJheS5mcm9tKHB0KSwgbnVsbCk7CiAgY29uc3QgbzIgPSBCdWZmZXIuY29uY2F0KFtCdWZmZXIuZnJvbShyMi5jaXBoZXJ0ZXh0KSwgQnVmZmVyLmZyb20ocjIudGFnKV0pOwogIG9rKCdnY20gdGFibGVzIGNvbnNpc3RlbnQnLCBvMS5lcXVhbHMocmVmKSAmJiBvMi5lcXVhbHMocmVmKSk7Cn0KCi8vIC0tLS0gMikg6KOF6L296Lev5b6E77ya5pegIHN1YnRsZSDnmoTmspnnrrHph4zoo4Xovb3vvIzotbAgaW1wb3J0S2V5L2Rlcml2ZUtleS9lbmNyeXB0L2RlY3J5cHQg5YWo5rWB56iLIC0tLS0KKGFzeW5jICgpID0+IHsKICBjb25zdCBzYW5kYm94ID0geyBUZXh0RW5jb2RlciwgVGV4dERlY29kZXIsIHNldFRpbWVvdXQsIGNvbnNvbGUsIE1hdGgsIFVpbnQ4QXJyYXksIFVpbnQzMkFycmF5LCBBcnJheUJ1ZmZlciwgRGF0YVZpZXcsIFByb21pc2UsIEVycm9yLCBUeXBlRXJyb3IsIEpTT04sIE9iamVjdCwgQXJyYXksIEJ1ZmZlciB9OwogIHNhbmRib3guZ2xvYmFsVGhpcyA9IHNhbmRib3g7CiAgc2FuZGJveC5jcnlwdG8gPSB7IGdldFJhbmRvbVZhbHVlczogKGEpID0+IHsgY29uc3QgYiA9IG5vZGVDcnlwdG8ucmFuZG9tQnl0ZXMoYS5sZW5ndGgpOyBhLnNldChiKTsgcmV0dXJuIGE7IH0gfTsgLy8g5pegIHN1YnRsZQogIHZtLmNyZWF0ZUNvbnRleHQoc2FuZGJveCk7CiAgdm0ucnVuSW5Db250ZXh0KFNSQywgc2FuZGJveCk7CiAgY29uc3Qgc3ViID0gc2FuZGJveC5jcnlwdG8uc3VidGxlOwogIG9rKCdzdWJ0bGUgaW5zdGFsbGVkIGluIHNhbmRib3gnLCAhIXN1YiAmJiB0eXBlb2Ygc3ViLmltcG9ydEtleSA9PT0gJ2Z1bmN0aW9uJyAmJiB0eXBlb2Ygc3ViLmRlcml2ZUtleSA9PT0gJ2Z1bmN0aW9uJwogICAgICAmJiB0eXBlb2Ygc3ViLmRlcml2ZUJpdHMgPT09ICdmdW5jdGlvbicpOwogIGNvbnN0IHJ1biA9IHZtLnJ1bkluQ29udGV4dChgKGFzeW5jICgpID0+IHsKICAgIGNvbnN0IGVuYyA9IG5ldyBUZXh0RW5jb2RlcigpOwogICAgY29uc3Qgc2FsdCA9IGNyeXB0by5nZXRSYW5kb21WYWx1ZXMobmV3IFVpbnQ4QXJyYXkoMTYpKTsKICAgIGNvbnN0IG0gPSBhd2FpdCBjcnlwdG8uc3VidGxlLmltcG9ydEtleSgncmF3JywgZW5jLmVuY29kZSgn5Y+j5LukcHcnKSwgJ1BCS0RGMicsIGZhbHNlLCBbJ2Rlcml2ZUtleScsJ2Rlcml2ZUJpdHMnXSk7CiAgICBjb25zdCBrZXkgPSBhd2FpdCBjcnlwdG8uc3VidGxlLmRlcml2ZUtleSh7IG5hbWU6ICdQQktERjInLCBzYWx0LCBpdGVyYXRpb25zOiAzMTAwMDAsIGhhc2g6ICdTSEEtMjU2JyB9LCBtLCB7IG5hbWU6ICdBRVMtR0NNJywgbGVuZ3RoOiAyNTYgfSwgZmFsc2UsIFsnZW5jcnlwdCcsICdkZWNyeXB0J10pOwogICAgY29uc3QgaXYgPSBjcnlwdG8uZ2V0UmFuZG9tVmFsdWVzKG5ldyBVaW50OEFycmF5KDEyKSk7CiAgICBjb25zdCBjdCA9IGF3YWl0IGNyeXB0by5zdWJ0bGUuZW5jcnlwdCh7IG5hbWU6ICdBRVMtR0NNJywgaXYgfSwga2V5LCBlbmMuZW5jb2RlKCdoZWxsbyDovbvnrb4gcGF5bG9hZCcpKTsKICAgIGNvbnN0IHB0ID0gYXdhaXQgY3J5cHRvLnN1YnRsZS5kZWNyeXB0KHsgbmFtZTogJ0FFUy1HQ00nLCBpdiB9LCBrZXksIGN0KTsKICAgIHJldHVybiB7IHNhbHQsIGl2LCBjdCwgcHQ6IG5ldyBUZXh0RGVjb2RlcigpLmRlY29kZShwdCkgfTsKICB9KSgpYCwgc2FuZGJveCk7CiAgY29uc3QgciA9IGF3YWl0IHJ1bjsKICBvaygnZmxvdyBkZWNyeXB0ID09IHBsYWluJywgci5wdCA9PT0gJ2hlbGxvIOi9u+etviBwYXlsb2FkJyk7CiAgLy8g5rS+55Sf5a+G6ZKl5LiOIE5vZGUgcGJrZGYyIOWvueeFp++8iOaLv+WIsCBfX2djbS5IIOS5i+WJjeWFiOmqjOWvhumSpeWtl+iKgu+8mueUqCBnY20g5a+G5paH5a+554Wn5Luj5pu/4oCU4oCU55u05o6l5aSW6YOo6Kej5a+G77yJCiAgLy8g55SoIE5vZGUg5rS+55Sf5ZCM5LiAIGtleSDop6PmiJHku6znmoTlr4bmlocKICBjb25zdCBrcmVmID0gbm9kZUNyeXB0by5wYmtkZjJTeW5jKCflj6Pku6RwdycsIEJ1ZmZlci5mcm9tKHIuc2FsdCksIDMxMDAwMCwgMzIsICdzaGEyNTYnKTsKICBjb25zdCBkID0gbm9kZUNyeXB0by5jcmVhdGVEZWNpcGhlcml2KCdhZXMtMjU2LWdjbScsIGtyZWYsIEJ1ZmZlci5mcm9tKHIuaXYpKTsKICBjb25zdCBjYnVmID0gQnVmZmVyLmZyb20oci5jdCk7CiAgZC5zZXRBdXRoVGFnKGNidWYuc3ViYXJyYXkoY2J1Zi5sZW5ndGggLSAxNikpOwogIGNvbnN0IHBsYWluID0gQnVmZmVyLmNvbmNhdChbZC51cGRhdGUoY2J1Zi5zdWJhcnJheSgwLCBjYnVmLmxlbmd0aCAtIDE2KSksIGQuZmluYWwoKV0pLnRvU3RyaW5nKCd1dGY4Jyk7CiAgb2soJ2ludGVyb3Agbm9kZSBkZWNyeXB0cyBzYW5kYm94IGN0JywgcGxhaW4gPT09ICdoZWxsbyDovbvnrb4gcGF5bG9hZCcpOwoKICAvLyAtLS0tIOeZu+W9leWHreivgSBkZXJpdmVCaXRz77yIZGVyaXZlQ3JlZGVudGlhbCDkvp3otZbvvIktLS0tCiAgY29uc3QgY3JlZFJ1biA9IGF3YWl0IHZtLnJ1bkluQ29udGV4dChgKGFzeW5jICgpID0+IHsKICAgIGNvbnN0IGVuYyA9IG5ldyBUZXh0RW5jb2RlcigpOwogICAgY29uc3QgbHNhbHQgPSBjcnlwdG8uZ2V0UmFuZG9tVmFsdWVzKG5ldyBVaW50OEFycmF5KDE2KSk7CiAgICBjb25zdCBtID0gYXdhaXQgY3J5cHRvLnN1YnRsZS5pbXBvcnRLZXkoJ3JhdycsIGVuYy5lbmNvZGUoJ2FkbWluJyksICdQQktERjInLCBmYWxzZSwgWydkZXJpdmVLZXknLCdkZXJpdmVCaXRzJ10pOwogICAgY29uc3QgYml0cyA9IGF3YWl0IGNyeXB0by5zdWJ0bGUuZGVyaXZlQml0cyh7IG5hbWU6ICdQQktERjInLCBzYWx0OiBsc2FsdCwgaXRlcmF0aW9uczogMTAwMDAwLCBoYXNoOiAnU0hBLTI1NicgfSwgbSwgMjU2KTsKICAgIHJldHVybiB7IGxzYWx0LCBjcmVkOiBuZXcgVWludDhBcnJheShiaXRzKSB9OwogIH0pKClgLCBzYW5kYm94KTsKICBjb25zdCBjcmVmID0gbm9kZUNyeXB0by5wYmtkZjJTeW5jKCdhZG1pbicsIEJ1ZmZlci5mcm9tKGNyZWRSdW4ubHNhbHQpLCAxMDAwMDAsIDMyLCAnc2hhMjU2Jyk7CiAgb2soJ2Rlcml2ZUJpdHMgY3JlZGVudGlhbCA9PSBub2RlIHBia2RmMicsIEJ1ZmZlci5mcm9tKGNyZWRSdW4uY3JlZCkuZXF1YWxzKGNyZWYpKTsKCiAgLy8gLS0tLSBpbXBvcnRLZXkoJ3JhdycsIEFFUy1HQ00pICsgd3JhcC91bndyYXAg5YWo6ZO+6Lev77yId2tleSDljIXoo7nvvIktLS0tCiAgY29uc3Qgd3JhcFJ1biA9IGF3YWl0IHZtLnJ1bkluQ29udGV4dChgKGFzeW5jICgpID0+IHsKICAgIGNvbnN0IGVuYyA9IG5ldyBUZXh0RW5jb2RlcigpLCBkZWMgPSBuZXcgVGV4dERlY29kZXIoKTsKICAgIGNvbnN0IGI2NCA9IChiKSA9PiBCdWZmZXIuZnJvbShiKS50b1N0cmluZygnYmFzZTY0Jyk7CiAgICBjb25zdCB1bmI2NCA9IChzKSA9PiBuZXcgVWludDhBcnJheShCdWZmZXIuZnJvbShzLCAnYmFzZTY0JykpOwogICAgLy8g5rS+55SfIHdyYXBLZXnvvIjlj6Pku6TkvqfvvIkKICAgIGNvbnN0IHNhbHQgPSBjcnlwdG8uZ2V0UmFuZG9tVmFsdWVzKG5ldyBVaW50OEFycmF5KDE2KSk7CiAgICBjb25zdCBtID0gYXdhaXQgY3J5cHRvLnN1YnRsZS5pbXBvcnRLZXkoJ3JhdycsIGVuYy5lbmNvZGUoJ25ld3Bhc3MnKSwgJ1BCS0RGMicsIGZhbHNlLCBbJ2Rlcml2ZUtleSddKTsKICAgIGNvbnN0IHdyYXBLZXkgPSBhd2FpdCBjcnlwdG8uc3VidGxlLmRlcml2ZUtleSh7IG5hbWU6J1BCS0RGMicsIHNhbHQsIGl0ZXJhdGlvbnM6IDMxMDAwMCwgaGFzaDonU0hBLTI1NicgfSwgbSwgeyBuYW1lOidBRVMtR0NNJywgbGVuZ3RoOjI1NiB9LCBmYWxzZSwgWydlbmNyeXB0JywnZGVjcnlwdCddKTsKICAgIC8vIOmaj+acuiB3a2V577yM55SoIGltcG9ydEtleSgncmF3JywgQUVTLUdDTSkg5a+85YWl5oiQ5Y+v5Yqg5a+G5a+G6ZKlCiAgICBjb25zdCB3a2V5Qnl0ZXMgPSBjcnlwdG8uZ2V0UmFuZG9tVmFsdWVzKG5ldyBVaW50OEFycmF5KDMyKSk7CiAgICBjb25zdCB3a2V5ID0gYXdhaXQgY3J5cHRvLnN1YnRsZS5pbXBvcnRLZXkoJ3JhdycsIHdrZXlCeXRlcywgJ0FFUy1HQ00nLCBmYWxzZSwgWydlbmNyeXB0JywnZGVjcnlwdCddKTsKICAgIC8vIOeUqCB3a2V5IOWKoOWvhuS4gOadoeS+v+etvgogICAgY29uc3QgaXYxID0gY3J5cHRvLmdldFJhbmRvbVZhbHVlcyhuZXcgVWludDhBcnJheSgxMikpOwogICAgY29uc3Qgbm90ZUN0ID0gYXdhaXQgY3J5cHRvLnN1YnRsZS5lbmNyeXB0KHsgbmFtZTonQUVTLUdDTScsIGl2OiBpdjEgfSwgd2tleSwgZW5jLmVuY29kZShKU09OLnN0cmluZ2lmeSh7dGl0bGU6J3QnLGJvZHk6J2InfSkpKTsKICAgIC8vIOeUqCB3cmFwS2V5IOWMheijuSB3a2V5CiAgICBjb25zdCBpdjIgPSBjcnlwdG8uZ2V0UmFuZG9tVmFsdWVzKG5ldyBVaW50OEFycmF5KDEyKSk7CiAgICBjb25zdCB3cmFwcGVkID0gYXdhaXQgY3J5cHRvLnN1YnRsZS5lbmNyeXB0KHsgbmFtZTonQUVTLUdDTScsIGl2OiBpdjIgfSwgd3JhcEtleSwgZW5jLmVuY29kZShKU09OLnN0cmluZ2lmeSh7IHc6IGI2NCh3a2V5Qnl0ZXMpIH0pKSk7CiAgICAvLyDop6PljIXoo7kg4oaSIOmHjeaWsCBpbXBvcnRLZXkg4oaSIOino+WvhuS+v+etvgogICAgY29uc3QgdW53cmFwcGVkQnVmID0gYXdhaXQgY3J5cHRvLnN1YnRsZS5kZWNyeXB0KHsgbmFtZTonQUVTLUdDTScsIGl2OiBpdjIgfSwgd3JhcEtleSwgd3JhcHBlZCk7CiAgICBjb25zdCBvYmogPSBKU09OLnBhcnNlKGRlYy5kZWNvZGUodW53cmFwcGVkQnVmKSk7CiAgICBjb25zdCB3a2V5Qnl0ZXMyID0gdW5iNjQob2JqLncpOwogICAgY29uc3Qgd2tleTIgPSBhd2FpdCBjcnlwdG8uc3VidGxlLmltcG9ydEtleSgncmF3Jywgd2tleUJ5dGVzMiwgJ0FFUy1HQ00nLCBmYWxzZSwgWydlbmNyeXB0JywnZGVjcnlwdCddKTsKICAgIGNvbnN0IG5vdGVQdCA9IGF3YWl0IGNyeXB0by5zdWJ0bGUuZGVjcnlwdCh7IG5hbWU6J0FFUy1HQ00nLCBpdjogaXYxIH0sIHdrZXkyLCBub3RlQ3QpOwogICAgcmV0dXJuIHsgc2FsdCwgbm90ZVB0OiBkZWMuZGVjb2RlKG5vdGVQdCksIHdrZXlCeXRlcywgd3JhcHBlZCwgaXYyIH07CiAgfSkoKWAsIHNhbmRib3gpOwogIG9rKCd3a2V5IHdyYXAvdW53cmFwIHJvdW5kdHJpcCcsIHdyYXBSdW4ubm90ZVB0ID09PSBKU09OLnN0cmluZ2lmeSh7dGl0bGU6J3QnLGJvZHk6J2InfSkpOwogIC8vIE5vZGUg5L6n77ya55So5Y+j5Luk5rS+55SfIHdyYXBLZXkg6KejIHdyYXBwZWTvvIzmi7/liLAgd2tlee+8jOWGjeinoyBub3RlQ3TigJTigJTkuI7mspnnrrHlrozlhajkupLmk43kvZwKICB7CiAgICBjb25zdCB3cmFwS2V5UmVmID0gbm9kZUNyeXB0by5wYmtkZjJTeW5jKCduZXdwYXNzJywgQnVmZmVyLmZyb20od3JhcFJ1bi5zYWx0KSwgMzEwMDAwLCAzMiwgJ3NoYTI1NicpOwogICAgY29uc3Qgd2J1ZiA9IEJ1ZmZlci5mcm9tKHdyYXBSdW4ud3JhcHBlZCk7CiAgICBjb25zdCBkZCA9IG5vZGVDcnlwdG8uY3JlYXRlRGVjaXBoZXJpdignYWVzLTI1Ni1nY20nLCB3cmFwS2V5UmVmLCBCdWZmZXIuZnJvbSh3cmFwUnVuLml2MikpOwogICAgZGQuc2V0QXV0aFRhZyh3YnVmLnN1YmFycmF5KHdidWYubGVuZ3RoIC0gMTYpKTsKICAgIGNvbnN0IHVud3JhcHBlZEpzb24gPSBCdWZmZXIuY29uY2F0KFtkZC51cGRhdGUod2J1Zi5zdWJhcnJheSgwLCB3YnVmLmxlbmd0aCAtIDE2KSksIGRkLmZpbmFsKCldKS50b1N0cmluZygndXRmOCcpOwogICAgY29uc3Qgd2tleUZyb21Ob2RlID0gQnVmZmVyLmZyb20oSlNPTi5wYXJzZSh1bndyYXBwZWRKc29uKS53LCAnYmFzZTY0Jyk7CiAgICBvaygnd2tleSBieXRlcyBtYXRjaCBub2RlIHVud3JhcCcsIHdrZXlGcm9tTm9kZS5lcXVhbHMoQnVmZmVyLmZyb20od3JhcFJ1bi53a2V5Qnl0ZXMpKSk7CiAgfQogIC8vIGltcG9ydEtleSDplJnor6/plb/luqblv4Xpobvmi5Lnu50KICBsZXQgaW1wb3J0VGhyZXcgPSBmYWxzZTsKICB0cnkgeyBhd2FpdCB2bS5ydW5JbkNvbnRleHQoYGNyeXB0by5zdWJ0bGUuaW1wb3J0S2V5KCdyYXcnLCBuZXcgVWludDhBcnJheSgxNiksICdBRVMtR0NNJywgZmFsc2UsIFsnZW5jcnlwdCddKWAsIHNhbmRib3gpOyB9CiAgY2F0Y2ggKGUpIHsgaW1wb3J0VGhyZXcgPSB0cnVlOyB9CiAgb2soJ2ltcG9ydEtleSBBRVMtR0NNIHJlamVjdHMgc2hvcnQga2V5JywgaW1wb3J0VGhyZXcpOwoKICAvLyDljp/nlJ/njq/looPkuI3oo4Xovb3lrojljasKICBjb25zdCBzYW5kYm94MiA9IHsgY3J5cHRvOiB7IHN1YnRsZTogeyBpbXBvcnRLZXkoKSB7fSB9IH0sIGNvbnNvbGUgfTsKICBzYW5kYm94Mi5nbG9iYWxUaGlzID0gc2FuZGJveDI7CiAgdm0uY3JlYXRlQ29udGV4dChzYW5kYm94Mik7CiAgY29uc3QgbWFya2VyID0geyBpbXBvcnRLZXkoKSB7fSB9OwogIHNhbmRib3gyLmNyeXB0by5zdWJ0bGUgPSBtYXJrZXI7CiAgdm0ucnVuSW5Db250ZXh0KFNSQywgc2FuZGJveDIpOwogIG9rKCdndWFyZDogbmF0aXZlIHN1YnRsZSB1bnRvdWNoZWQnLCBzYW5kYm94Mi5jcnlwdG8uc3VidGxlID09PSBtYXJrZXIpOwoKICBjb25zb2xlLmxvZyhgXG5jcnlwdG9mYiB0ZXN0czogJHtwYXNzfSBwYXNzLCAke2ZhaWx9IGZhaWxgKTsKICBwcm9jZXNzLmV4aXQoZmFpbCA/IDEgOiAwKTsKfSkoKTsK
+'use strict';
+// cryptofb.js 桩测：与 Node crypto 做字节级互操作对照
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+const nodeCrypto = require('crypto');
+
+const SRC = fs.readFileSync(path.join(__dirname, '..', 'static', 'cryptofb.js'), 'utf8');
+let pass = 0, fail = 0;
+function ok(name, cond) {
+  if (cond) { pass++; console.log('  PASS ' + name); }
+  else { fail++; console.log('  FAIL ' + name); }
+}
+function hexEq(a, buf) { return a === Buffer.from(buf).toString('hex'); }
+
+// ---- 1) 内部算法对照（expose 钩子，不装载 subtle） ----
+globalThis.__cryptofb_export_internals__ = true;
+eval(SRC);
+const I = globalThis.__cryptofb_internals__;
+ok('internals exported', !!I && typeof I.gcmEncrypt === 'function');
+
+// SHA-256
+for (const msg of [[], [97], Buffer.from('abc'), nodeCrypto.randomBytes(1000)]) {
+  const m = Uint8Array.from(msg);
+  ok('sha256 len' + msg.length, hexEq(nodeCrypto.createHash('sha256').update(Buffer.from(msg)).digest('hex'), I.sha256Bytes(m)));
+}
+
+// HMAC-SHA256
+{
+  const k = nodeCrypto.randomBytes(32), m = nodeCrypto.randomBytes(200);
+  ok('hmac32', hexEq(nodeCrypto.createHmac('sha256', k).update(m).digest('hex'), I.hmacSha256(Uint8Array.from(k), Uint8Array.from(m))));
+  const k2 = Buffer.from('key');
+  ok('hmac-shortkey', hexEq(nodeCrypto.createHmac('sha256', k2).update('The quick brown fox jumps over the lazy dog').digest('hex'), I.hmacSha256(Uint8Array.from(k2), Uint8Array.from(Buffer.from('The quick brown fox jumps over the lazy dog')))));
+}
+
+// PBKDF2-SHA256
+for (const iters of [1, 1000, 10000]) {
+  const salt = nodeCrypto.randomBytes(16);
+  const ref = nodeCrypto.pbkdf2Sync('p@ss测试', salt, iters, 32, 'sha256');
+  ok('pbkdf2 iters=' + iters, hexEq(ref.toString('hex'), I.pbkdf2(new TextEncoder().encode('p@ss测试'), Uint8Array.from(salt), iters, 32)));
+}
+{ // 真实迭代次数 310k，对照 Node
+  const salt = nodeCrypto.randomBytes(16);
+  const t0 = Date.now();
+  const mine = I.pbkdf2(new TextEncoder().encode('passphrase'), Uint8Array.from(salt), 310000, 32);
+  const ref = nodeCrypto.pbkdf2Sync('passphrase', salt, 310000, 32, 'sha256');
+  ok('pbkdf2 310000 (' + (Date.now() - t0) + 'ms)', hexEq(ref.toString('hex'), mine));
+}
+
+// AES-256 密钥扩展 + 单块加密（FIPS-197 已知向量）
+{
+  const key = Uint8Array.from(Buffer.from('000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f', 'hex'));
+  const pt = Uint8Array.from(Buffer.from('00112233445566778899aabbccddeeff', 'hex'));
+  const w = I.expandKey(key);
+  ok('FIPS-197 AES-256 ECB', hexEq('8ea2b7ca516745bfeafc49904b496089', I.encryptBlock(w, pt.slice())));
+  // 密钥扩展无需单独断言：上一条 C.3 已知答案覆盖全部 15 组轮密钥，错一个词密文必错。
+}
+
+// AES-256-GCM 互操作：密文+tag 字节级一致
+function gcmInterop(len, label) {
+  const key = nodeCrypto.randomBytes(32), iv = nodeCrypto.randomBytes(12), pt = nodeCrypto.randomBytes(len);
+  const c = nodeCrypto.createCipheriv('aes-256-gcm', key, iv);
+  const refCT = Buffer.concat([c.update(pt), c.final()]);
+  const refTag = c.getAuthTag();
+  const w1 = I.expandKey(Uint8Array.from(key));
+  const r1 = I.gcmEncrypt(w1, Uint8Array.from(iv), Uint8Array.from(pt), null);
+  const ct = Buffer.concat([Buffer.from(r1.ciphertext), Buffer.from(r1.tag)]);
+  ok('gcm enc len=' + len + ' ' + label, ct.subarray(0, Math.max(len, 0)).equals(refCT.subarray(0, Math.max(len, 0))) && Buffer.from(r1.tag).equals(refTag) && Buffer.from(r1.ciphertext).equals(refCT));
+  // 解密往返
+  const back = I.gcmDecrypt(I.expandKey(Uint8Array.from(key)), Uint8Array.from(iv), ct.subarray(0, len), ct.subarray(len), null);
+  ok('gcm dec len=' + len, Buffer.from(back).equals(pt));
+  // 篡改 tag 必须抛错
+  const bad = Buffer.from(ct); bad[bad.length - 1] ^= 1;
+  let threw = false;
+  try { I.gcmDecrypt(I.expandKey(Uint8Array.from(key)), Uint8Array.from(iv), bad.subarray(0, len), bad.subarray(len), null); } catch (e) { threw = /decrypt failed/.test(e.message); }
+  ok('gcm bad tag throws', threw);
+  // Node 解我们的密文（互操作反向验证）
+  const d = nodeCrypto.createDecipheriv('aes-256-gcm', key, iv);
+  d.setAuthTag(refTag);
+  ok('gcm node-decrypts-ours', Buffer.concat([d.update(ct.subarray(0, len)), d.final()]).equals(pt));
+}
+gcmInterop(0, 'empty'); gcmInterop(1, '1B'); gcmInterop(15, '15B'); gcmInterop(16, '16B');
+gcmInterop(17, '17B'); gcmInterop(1000, '1000B'); gcmInterop(100000, '100KB');
+// 固定向量（NIST GCM 测试向量 KAT 风格，用 Node 做参照已覆盖；此处再验查表路径 buildTables 生效）
+{
+  const key = nodeCrypto.randomBytes(32), iv = nodeCrypto.randomBytes(12), pt = nodeCrypto.randomBytes(5000);
+  const c = nodeCrypto.createCipheriv('aes-256-gcm', key, iv);
+  const ref = Buffer.concat([c.update(pt), c.final(), c.getAuthTag()]);
+  const w = I.expandKey(Uint8Array.from(key));
+  // 第一次调用建表（T 传 null 走内部懒建），第二次显式用表——结果必须一致且与 Node 一致
+  const r1 = I.gcmEncrypt(w, Uint8Array.from(iv), Uint8Array.from(pt), null);
+  const o1 = Buffer.concat([Buffer.from(r1.ciphertext), Buffer.from(r1.tag)]);
+  const r2 = I.gcmEncrypt(w, Uint8Array.from(iv), Uint8Array.from(pt), null);
+  const o2 = Buffer.concat([Buffer.from(r2.ciphertext), Buffer.from(r2.tag)]);
+  ok('gcm tables consistent', o1.equals(ref) && o2.equals(ref));
+}
+
+// ---- 2) 装载路径：无 subtle 的沙箱里装载，走 importKey/deriveKey/encrypt/decrypt 全流程 ----
+(async () => {
+  const sandbox = { TextEncoder, TextDecoder, setTimeout, console, Math, Uint8Array, Uint32Array, ArrayBuffer, DataView, Promise, Error, TypeError, JSON, Object, Array, Buffer };
+  sandbox.globalThis = sandbox;
+  sandbox.crypto = { getRandomValues: (a) => { const b = nodeCrypto.randomBytes(a.length); a.set(b); return a; } }; // 无 subtle
+  vm.createContext(sandbox);
+  vm.runInContext(SRC, sandbox);
+  const sub = sandbox.crypto.subtle;
+  ok('subtle installed in sandbox', !!sub && typeof sub.importKey === 'function' && typeof sub.deriveKey === 'function'
+      && typeof sub.deriveBits === 'function');
+  const run = vm.runInContext(`(async () => {
+    const enc = new TextEncoder();
+    const salt = crypto.getRandomValues(new Uint8Array(16));
+    const m = await crypto.subtle.importKey('raw', enc.encode('口令pw'), 'PBKDF2', false, ['deriveKey','deriveBits']);
+    const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: 310000, hash: 'SHA-256' }, m, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, enc.encode('hello 轻签 payload'));
+    const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, key, ct);
+    return { salt, iv, ct, pt: new TextDecoder().decode(pt) };
+  })()`, sandbox);
+  const r = await run;
+  ok('flow decrypt == plain', r.pt === 'hello 轻签 payload');
+  // 派生密钥与 Node pbkdf2 对照（拿到 __gcm.H 之前先验密钥字节：用 gcm 密文对照代替——直接外部解密）
+  // 用 Node 派生同一 key 解我们的密文
+  const kref = nodeCrypto.pbkdf2Sync('口令pw', Buffer.from(r.salt), 310000, 32, 'sha256');
+  const d = nodeCrypto.createDecipheriv('aes-256-gcm', kref, Buffer.from(r.iv));
+  const cbuf = Buffer.from(r.ct);
+  d.setAuthTag(cbuf.subarray(cbuf.length - 16));
+  const plain = Buffer.concat([d.update(cbuf.subarray(0, cbuf.length - 16)), d.final()]).toString('utf8');
+  ok('interop node decrypts sandbox ct', plain === 'hello 轻签 payload');
+
+  // ---- 登录凭证 deriveBits（deriveCredential 依赖）----
+  const credRun = await vm.runInContext(`(async () => {
+    const enc = new TextEncoder();
+    const lsalt = crypto.getRandomValues(new Uint8Array(16));
+    const m = await crypto.subtle.importKey('raw', enc.encode('admin'), 'PBKDF2', false, ['deriveKey','deriveBits']);
+    const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: lsalt, iterations: 100000, hash: 'SHA-256' }, m, 256);
+    return { lsalt, cred: new Uint8Array(bits) };
+  })()`, sandbox);
+  const cref = nodeCrypto.pbkdf2Sync('admin', Buffer.from(credRun.lsalt), 100000, 32, 'sha256');
+  ok('deriveBits credential == node pbkdf2', Buffer.from(credRun.cred).equals(cref));
+
+  // ---- importKey('raw', AES-GCM) + wrap/unwrap 全链路（wkey 包裹）----
+  const wrapRun = await vm.runInContext(`(async () => {
+    const enc = new TextEncoder(), dec = new TextDecoder();
+    const b64 = (b) => Buffer.from(b).toString('base64');
+    const unb64 = (s) => new Uint8Array(Buffer.from(s, 'base64'));
+    // 派生 wrapKey（口令侧）
+    const salt = crypto.getRandomValues(new Uint8Array(16));
+    const m = await crypto.subtle.importKey('raw', enc.encode('newpass'), 'PBKDF2', false, ['deriveKey']);
+    const wrapKey = await crypto.subtle.deriveKey({ name:'PBKDF2', salt, iterations: 310000, hash:'SHA-256' }, m, { name:'AES-GCM', length:256 }, false, ['encrypt','decrypt']);
+    // 随机 wkey，用 importKey('raw', AES-GCM) 导入成可加密密钥
+    const wkeyBytes = crypto.getRandomValues(new Uint8Array(32));
+    const wkey = await crypto.subtle.importKey('raw', wkeyBytes, 'AES-GCM', false, ['encrypt','decrypt']);
+    // 用 wkey 加密一条便签
+    const iv1 = crypto.getRandomValues(new Uint8Array(12));
+    const noteCt = await crypto.subtle.encrypt({ name:'AES-GCM', iv: iv1 }, wkey, enc.encode(JSON.stringify({title:'t',body:'b'})));
+    // 用 wrapKey 包裹 wkey
+    const iv2 = crypto.getRandomValues(new Uint8Array(12));
+    const wrapped = await crypto.subtle.encrypt({ name:'AES-GCM', iv: iv2 }, wrapKey, enc.encode(JSON.stringify({ w: b64(wkeyBytes) })));
+    // 解包裹 → 重新 importKey → 解密便签
+    const unwrappedBuf = await crypto.subtle.decrypt({ name:'AES-GCM', iv: iv2 }, wrapKey, wrapped);
+    const obj = JSON.parse(dec.decode(unwrappedBuf));
+    const wkeyBytes2 = unb64(obj.w);
+    const wkey2 = await crypto.subtle.importKey('raw', wkeyBytes2, 'AES-GCM', false, ['encrypt','decrypt']);
+    const notePt = await crypto.subtle.decrypt({ name:'AES-GCM', iv: iv1 }, wkey2, noteCt);
+    return { salt, notePt: dec.decode(notePt), wkeyBytes, wrapped, iv2 };
+  })()`, sandbox);
+  ok('wkey wrap/unwrap roundtrip', wrapRun.notePt === JSON.stringify({title:'t',body:'b'}));
+  // Node 侧：用口令派生 wrapKey 解 wrapped，拿到 wkey，再解 noteCt——与沙箱完全互操作
+  {
+    const wrapKeyRef = nodeCrypto.pbkdf2Sync('newpass', Buffer.from(wrapRun.salt), 310000, 32, 'sha256');
+    const wbuf = Buffer.from(wrapRun.wrapped);
+    const dd = nodeCrypto.createDecipheriv('aes-256-gcm', wrapKeyRef, Buffer.from(wrapRun.iv2));
+    dd.setAuthTag(wbuf.subarray(wbuf.length - 16));
+    const unwrappedJson = Buffer.concat([dd.update(wbuf.subarray(0, wbuf.length - 16)), dd.final()]).toString('utf8');
+    const wkeyFromNode = Buffer.from(JSON.parse(unwrappedJson).w, 'base64');
+    ok('wkey bytes match node unwrap', wkeyFromNode.equals(Buffer.from(wrapRun.wkeyBytes)));
+  }
+  // importKey 错误长度必须拒绝
+  let importThrew = false;
+  try { await vm.runInContext(`crypto.subtle.importKey('raw', new Uint8Array(16), 'AES-GCM', false, ['encrypt'])`, sandbox); }
+  catch (e) { importThrew = true; }
+  ok('importKey AES-GCM rejects short key', importThrew);
+
+  // 原生环境不装载守卫
+  const sandbox2 = { crypto: { subtle: { importKey() {} } }, console };
+  sandbox2.globalThis = sandbox2;
+  vm.createContext(sandbox2);
+  const marker = { importKey() {} };
+  sandbox2.crypto.subtle = marker;
+  vm.runInContext(SRC, sandbox2);
+  ok('guard: native subtle untouched', sandbox2.crypto.subtle === marker);
+
+  console.log(`\ncryptofb tests: ${pass} pass, ${fail} fail`);
+  process.exit(fail ? 1 : 0);
+})();

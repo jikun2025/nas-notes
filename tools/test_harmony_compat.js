@@ -1,1 +1,168 @@
-J3VzZSBzdHJpY3QnOwovLyDpuL/okpkgNy4wIC8g5Y2T5piT6YCaIFdlYlZpZXcg5YW85a656Z2Z5oCB5Zue5b2S77yabm9kZSB0b29scy90ZXN0X2hhcm1vbnlfY29tcGF0LmpzCi8vIOimhueblu+8muivreazlee6p+WIq+OAgeiDveWKm+Weq+eJh+OAgeiEmuacrOijhei9vemhuuW6j+OAgeS4pOadoei1hOa6kOaLpuaIqui3r+W+hOOAgeWuieWFqOWMuuWFnOW6leOAgQovLyDmoaXmjqXpmY3nuqfjgIFDU1Mg6ZmN57qn44CB5piO5paH5Lyg6L6T6YWN572u44CB5peg56ys5LiJ5pa55aSW6ZO+44CCCgpjb25zdCBmcyA9IHJlcXVpcmUoJ2ZzJyk7CmNvbnN0IHBhdGggPSByZXF1aXJlKCdwYXRoJyk7CmNvbnN0IGFzc2VydCA9IHJlcXVpcmUoJ25vZGU6YXNzZXJ0Jyk7Cgpjb25zdCBST09UID0gcGF0aC5qb2luKF9fZGlybmFtZSwgJy4uJyk7CmNvbnN0IHJlYWQgPSAocCkgPT4gZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihST09ULCBwKSwgJ3V0ZjgnKTsKY29uc3QgY29tcGF0ID0gcmVhZCgnc3RhdGljL2NvbXBhdC5qcycpOwpjb25zdCBhcHAgPSByZWFkKCdzdGF0aWMvYXBwLmpzJyk7CmNvbnN0IGNyeXB0b2ZiID0gcmVhZCgnc3RhdGljL2NyeXB0b2ZiLmpzJyk7CmNvbnN0IGh0bWwgPSByZWFkKCdzdGF0aWMvaW5kZXguaHRtbCcpOwpjb25zdCBjc3MgPSByZWFkKCdzdGF0aWMvc3R5bGUuY3NzJyk7CmNvbnN0IHN3ID0gcmVhZCgnc3RhdGljL3N3LmpzJyk7CmNvbnN0IGphdmEgPSByZWFkKCdhbmRyb2lkL2FwcC9zcmMvbWFpbi9qYXZhL2NvbS9uYXNub3Rlcy9hcHAvTWFpbkFjdGl2aXR5LmphdmEnKTsKY29uc3QgYnJpZGdlID0gcmVhZCgnYW5kcm9pZC9hcHAvc3JjL21haW4vYXNzZXRzL19icmlkZ2UuanMnKTsKY29uc3QgbWFuaWZlc3QgPSByZWFkKCdhbmRyb2lkL2FwcC9zcmMvbWFpbi9BbmRyb2lkTWFuaWZlc3QueG1sJyk7CmNvbnN0IGdyYWRsZSA9IHJlYWQoJ2FuZHJvaWQvYXBwL2J1aWxkLmdyYWRsZS5rdHMnKTsKCmxldCBwYXNzID0gMDsKZnVuY3Rpb24gb2sobmFtZSwgZm4pIHsKICB0cnkgeyBmbigpOyBwYXNzICs9IDE7IGNvbnNvbGUubG9nKCcgIFBBU1MgJyArIG5hbWUpOyB9CiAgY2F0Y2ggKGUpIHsgY29uc29sZS5lcnJvcignICBGQUlMICcgKyBuYW1lICsgJzogJyArIGUubWVzc2FnZSk7IHByb2Nlc3MuZXhpdENvZGUgPSAxOyB9Cn0KCm9rKCdjb21wYXQuanMg5pys6Lqr5L+d5oyBIEVTNSDor63ms5XvvIjogIHlvJXmk47kuZ/og73op6PmnpDvvIknLCAoKSA9PiB7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChjb21wYXQsIC8oXnxbXlx3Ll0pKGxldHxjb25zdClccytbQS1aYS16XyRdLyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChjb21wYXQsIC89Pi8pOwogIGFzc2VydC5kb2VzTm90TWF0Y2goY29tcGF0LCAvYC8pOwogIGFzc2VydC5kb2VzTm90TWF0Y2goY29tcGF0LCAvXD9cLi8pOwogIGFzc2VydC5kb2VzTm90TWF0Y2goY29tcGF0LCAvXD9cPy8pOwogIGFzc2VydC5tYXRjaChjb21wYXQsIC9eXChmdW5jdGlvbiBcKGdcKSBcey9tKTsKfSk7CgpvaygnY29tcGF0LmpzIOihpem9kCBhcHAuanMg5a6e6ZmF5L6d6LWW55qE6auY6aOO6ZmpIEFQSScsICgpID0+IHsKICBmb3IgKGNvbnN0IHRva2VuIG9mIFsnVGV4dEVuY29kZXInLCAnVGV4dERlY29kZXInLCAnT2JqZWN0LmFzc2lnbicsICdBcnJheS5mcm9tJywKICAgICdTdHJpbmcucHJvdG90eXBlLmluY2x1ZGVzJywgJ0FycmF5LnByb3RvdHlwZS5pbmNsdWRlcycsICdBcnJheS5wcm90b3R5cGUuZmluZCcsCiAgICAnRWxlbWVudC5wcm90b3R5cGUuY2xvc2VzdCcsICdFbGVtZW50LnByb3RvdHlwZS5yZW1vdmUnLAogICAgJ0N0b3IucHJvdG90eXBlLmZvckVhY2gnLCAnQmxvYi5wcm90b3R5cGUudGV4dCcsICdTdHJpbmcucHJvdG90eXBlLnBhZFN0YXJ0J10pIHsKICAgIGFzc2VydC5vayhjb21wYXQuaW5kZXhPZih0b2tlbikgPj0gMCwgJ+e8uuWwkeWeq+eJh++8micgKyB0b2tlbik7CiAgfQogIGFzc2VydC5vayhjb21wYXQuaW5kZXhPZignTm9kZUxpc3QnKSA+PSAwICYmIGNvbXBhdC5pbmRleE9mKCdIVE1MQ29sbGVjdGlvbicpID49IDAsCiAgICAn6ZuG5ZCI6L+t5Luj5Zmo5Z6r54mH6ZyA5ZCM5pe26KaG55uWIE5vZGVMaXN0IOS4jiBIVE1MQ29sbGVjdGlvbicpOwogIGFzc2VydC5tYXRjaChjb21wYXQsIC9fX05OX0NBUFNfXy8pOwogIGFzc2VydC5tYXRjaChjb21wYXQsIC9cW2NvbXBhdFxdLyk7Cn0pOwoKb2soJ+WKoOWvhumaj+acuuaAp+e7neS4jemZjee6p++8mue8uiBnZXRSYW5kb21WYWx1ZXMg5Y+q5oql6ZSZ77yM5LiN55SoIE1hdGgucmFuZG9tIOWFnOW6lScsICgpID0+IHsKICBhc3NlcnQubWF0Y2goY29tcGF0LCAv57ud5LiN5o+Q5L6bIE1hdGhcLnJhbmRvbSDlhZzlupUvKTsKICBhc3NlcnQubWF0Y2goY29tcGF0LCAvY3J5cHRvXC5nZXRSYW5kb21WYWx1ZXMg5LiN5Y+v55SoLyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChjb21wYXQsIC9jcnlwdG9cLmdldFJhbmRvbVZhbHVlc1xzKj1ccypmdW5jdGlvbltcc1xTXSpNYXRoXC5yYW5kb20vKTsKfSk7CgpvaygnYXBwLmpzIC8gY3J5cHRvZmIuanMg5LiN5oqKIEVTMjAyMCDnmoQgZ2xvYmFsVGhpcyDlvZPllK/kuIDlhajlsYDlr7nosaEnLCAoKSA9PiB7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChhcHAsIC9nbG9iYWxUaGlzLyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChjcnlwdG9mYiwgL3ZhciBnID0gZ2xvYmFsVGhpcy8pOwogIGFzc2VydC5tYXRjaChjcnlwdG9mYiwgL3ZhciBnID0gXCh0eXBlb2Ygd2luZG93ICE9PSAndW5kZWZpbmVkJ1wpIFw/IHdpbmRvdy8pOwogIGFzc2VydC5tYXRjaChjcnlwdG9mYiwgL3R5cGVvZiBnbG9iYWxUaGlzICE9PSAndW5kZWZpbmVkJ1wpIFw/IGdsb2JhbFRoaXMgOiB0aGlzLyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChhcHAsIC9cP1wuLyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChhcHAsIC9cP1w/Lyk7Cn0pOwoKb2soJ+mhtemdouiEmuacrOmhuuW6j++8mmNvbXBhdCDmnIDlhYjjgIHntKLlvJXlnKggYXBwLmpzIOS5i+WJjScsICgpID0+IHsKICBjb25zdCBpQ29tcGF0ID0gaHRtbC5pbmRleE9mKCc8c2NyaXB0IHNyYz0iL2NvbXBhdC5qcyI+PC9zY3JpcHQ+Jyk7CiAgY29uc3QgaUluZGV4ID0gaHRtbC5pbmRleE9mKCc8c2NyaXB0IHNyYz0iL25uLWluZGV4LmpzIj48L3NjcmlwdD4nKTsKICBjb25zdCBpQXBwID0gaHRtbC5pbmRleE9mKCc8c2NyaXB0IHNyYz0iL2FwcC5qcyI+PC9zY3JpcHQ+Jyk7CiAgYXNzZXJ0Lm9rKGlDb21wYXQgPj0gMCAmJiBpSW5kZXggPj0gMCAmJiBpQXBwID49IDApOwogIGFzc2VydC5vayhpQ29tcGF0IDwgaUFwcCwgJ2NvbXBhdC5qcyDlv4Xpobvml6nkuo4gYXBwLmpzJyk7CiAgYXNzZXJ0Lm9rKGlJbmRleCA8IGlBcHAsICdubi1pbmRleC5qcyDlv4Xpobvml6nkuo4gYXBwLmpzJyk7CiAgLy8g5YW85a655Z6r54mH5ZyoIGhlYWQg6YeM77yM5aOz5rOo5YWl55qE5qGl77yIPC9oZWFkPiDliY3vvInku43lnKjlroPkuYvlkI4KICBhc3NlcnQub2soaUNvbXBhdCA8IGh0bWwuaW5kZXhPZignPC9oZWFkPicpKTsKfSk7CgpvaygnU1cg57yT5a2Y5riF5Y2V5YyF5ZCr5paw5aKe6ISa5pys5LiU54mI5pys5bey5Y2H57qnJywgKCkgPT4gewogIGNvbnN0IG0gPSAvY29uc3QgQ0FDSEUgPSAnbmFzLW5vdGVzLXYoXGQrKScvLmV4ZWMoc3cpOwogIGFzc2VydC5vayhtICYmIE51bWJlcihtWzFdKSA+PSAyOCwgJ1NXIENBQ0hFIOW6lOmAkuWinu+8jOW9k+WJjSAnICsgKG0gJiYgbVsxXSkpOwogIGFzc2VydC5tYXRjaChzdywgLydcL2NvbXBhdFwuanMnLyk7CiAgYXNzZXJ0Lm1hdGNoKHN3LCAvJ1wvbm4taW5kZXhcLmpzJy8pOwp9KTsKCm9rKCdBUEsg5YaF6IGU6aG15oqK5Lik5Liq5paw6ISa5pys6YO95aGe6L+bIEhUTUzvvIxjb21wYXQg5o6S56ys5LiAJywgKCkgPT4gewogIGFzc2VydC5tYXRjaChqYXZhLCAvbmV3IFN0cmluZ1xbXF1ceyJjb21wYXRcLmpzIiwgImNyeXB0b2ZiXC5qcyIsICJtZFwuanMiLC8pOwogIGFzc2VydC5tYXRjaChqYXZhLCAvImh0bWwybWRcLmpzIiwgIm5uLWluZGV4XC5qcyIsICJhcHBcLmpzIlx9Lyk7CiAgZm9yIChjb25zdCBqcyBvZiBbJ2NvbXBhdC5qcycsICdubi1pbmRleC5qcyddKSB7CiAgICBhc3NlcnQub2soaHRtbC5pbmRleE9mKCc8c2NyaXB0IHNyYz0iLycgKyBqcyArICciPjwvc2NyaXB0PicpID49IDAsCiAgICAgICdpbmRleC5odG1sIOe8uuWwkSAnICsganMpOwogIH0KfSk7Cgpvaygn5Lik5p2h6LWE5rqQ5Yqg6L296Lev5b6E5YWx55SoIGluamVjdFNoZWxsU2NyaXB0c++8iOWjs+agh+iusCArIOahpeS4jeS4ou+8iScsICgpID0+IHsKICBhc3NlcnQubWF0Y2goamF2YSwgL3ByaXZhdGUgU3RyaW5nIGluamVjdFNoZWxsU2NyaXB0c1woU3RyaW5nIGh0bWxcKS8pOwogIGNvbnN0IGlubGluZSA9IGphdmEuc2xpY2UoamF2YS5pbmRleE9mKCdwcml2YXRlIFN0cmluZyBidWlsZElubGluZVBhZ2UnKSwKICAgIGphdmEuaW5kZXhPZigncHJpdmF0ZSBTdHJpbmcgaW5qZWN0U2hlbGxTY3JpcHRzJykpOwogIGFzc2VydC5tYXRjaChpbmxpbmUsIC9yZXR1cm4gaW5qZWN0U2hlbGxTY3JpcHRzXChodG1sXCkvKTsKICBjb25zdCBhc3NldCA9IGphdmEuc2xpY2UoamF2YS5pbmRleE9mKCdwcml2YXRlIFdlYlJlc291cmNlUmVzcG9uc2UgYXNzZXRSZXNwb25zZScpLAogICAgamF2YS5pbmRleE9mKCdwcml2YXRlIGJ5dGVbXSByZWFkQXNzZXRCeXRlcycpKTsKICBhc3NlcnQubWF0Y2goYXNzZXQsIC9pbmplY3RTaGVsbFNjcmlwdHNcKGJhc2VcKS8pOwogIGFzc2VydC5tYXRjaChqYXZhLCAvd2luZG93XC5fX05OX1NIRUxMX189dHJ1ZTsvKTsKfSk7CgpvaygnV2ViVmlldyDlkIzml7bopobnm5bmlrDml6fkuKTniYggc2hvdWxkSW50ZXJjZXB0UmVxdWVzdCcsICgpID0+IHsKICBhc3NlcnQubWF0Y2goamF2YSwgL3Nob3VsZEludGVyY2VwdFJlcXVlc3RcKFdlYlZpZXcgdmlldywgV2ViUmVzb3VyY2VSZXF1ZXN0IHJlcXVlc3RcKS8pOwogIGFzc2VydC5tYXRjaChqYXZhLCAvc2hvdWxkSW50ZXJjZXB0UmVxdWVzdFwoV2ViVmlldyB2aWV3LCBTdHJpbmcgdXJsXCkvKTsKICBhc3NlcnQubWF0Y2goamF2YSwgL3ByaXZhdGUgV2ViUmVzb3VyY2VSZXNwb25zZSBpbnRlcmNlcHRVcmlcKFVyaSB1cmlcKS8pOwogIGFzc2VydC5tYXRjaChqYXZhLCAvcmV0dXJuIHJlcXVlc3QgPT0gbnVsbCBcPyBudWxsIDogaW50ZXJjZXB0VXJpXChyZXF1ZXN0XC5nZXRVcmxcKFwpXCkvKTsKICBhc3NlcnQubWF0Y2goamF2YSwgL3JldHVybiBpbnRlcmNlcHRVcmlcKFVyaVwucGFyc2VcKHVybFwpXCkvKTsKICBhc3NlcnQub2soamF2YS5pbmRleE9mKCdzaG91bGRJbnRlcmNlcHRSZXF1ZXN0KFdlYlZpZXcgdmlldywgU3RyaW5nIHVybCknKSA+IDApOwp9KTsKCm9rKCfogIHniYggb25SZWNlaXZlZEVycm9yIOS5n+mZjee6p+WIsOWGheiBlOmhte+8jOS4jeWGjeepuuWunueOsCcsICgpID0+IHsKICBhc3NlcnQubWF0Y2goamF2YSwgL29uUmVjZWl2ZWRFcnJvclwoV2ViVmlldyB2aWV3LCBpbnQgZXJyb3JDb2RlLCBTdHJpbmcgZGVzY3JpcHRpb24sIFN0cmluZyBmYWlsaW5nVXJsXCkvKTsKICBhc3NlcnQubWF0Y2goamF2YSwgL+S4u+aWh+aho+WKoOi9veWksei0pVwo5pen54mI5Zue6LCDXCkvKTsKfSk7Cgpvaygn54q25oCB5qCP5a6J5YWo5Yy677yaaW5zZXRzIOWbnuiwg+e8uuWkseaXtueUqOezu+e7nyBkaW1lbiDlhZzlupUnLCAoKSA9PiB7CiAgYXNzZXJ0Lm1hdGNoKGphdmEsIC9wcml2YXRlIGludCBzeXN0ZW1EaW1lblwoU3RyaW5nIG5hbWVcKS8pOwogIGFzc2VydC5tYXRjaChqYXZhLCAvc3RhdHVzX2Jhcl9oZWlnaHQvKTsKICBhc3NlcnQubWF0Y2goamF2YSwgL25hdmlnYXRpb25fYmFyX2hlaWdodC8pOwogIGFzc2VydC5tYXRjaChqYXZhLCAvYXBwbHlGYWxsYmFja0luc2V0c1woXCkvKTsKICBhc3NlcnQubWF0Y2goamF2YSwgL3VpXC5wb3N0RGVsYXllZFwobmV3IFJ1bm5hYmxlXChcKS8pOwogIGFzc2VydC5tYXRjaChqYXZhLCAvaW5qZWN0U2FmZUluc2V0c1woXCk7LywgJ29uUGFnZUZpbmlzaGVkIOS7jeihpeWGmScpOwp9KTsKCm9rKCflhbzlrrnlnqvniYfnmoTor4rmlq3kv6Hmga/og73ooqsgZmF0YWwg6Z2i5p2/5pS26ZuGJywgKCkgPT4gewogIGFzc2VydC5tYXRjaChqYXZhLCAvbVwubWVzc2FnZVwoXClcLmluZGV4T2ZcKCJcW2NvbXBhdFxdIlwpID49IDAvKTsKICBhc3NlcnQubWF0Y2goamF2YSwgL1dlYlZpZXdcLmdldEN1cnJlbnRXZWJWaWV3UGFja2FnZVwoXCkvKTsKfSk7CgpvaygnQ1NTIOWvuSBkdmggLyBlbnYoKSDlgZrlj4zpmY3nuqfvvIzkuJTkuI3nlKggOmhhcygpJywgKCkgPT4gewogIGFzc2VydC5tYXRjaChjc3MsIC9oZWlnaHQ6IDEwMHZoOyBoZWlnaHQ6IDEwMGR2aC8pOwogIGFzc2VydC5tYXRjaChjc3MsIC8tLXNhZmUtdG9wOiB2YXJcKC0tbm4tc2FmZS10b3AsIDBweFwpLyk7CiAgYXNzZXJ0Lm1hdGNoKGNzcywgLy0tc2FmZS10b3A6IHZhclwoLS1ubi1zYWZlLXRvcCwgZW52XChzYWZlLWFyZWEtaW5zZXQtdG9wLCAwcHhcKVwpLyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChjc3MsIC86aGFzXCgvKTsKfSk7Cgpvaygn5Y6f55Sf5qGl5a+557y6IGZldGNoIC8g6ICBIFJlc3BvbnNlIC8g57y6IEJsb2IudGV4dCDpg73mnInpmY3nuqcnLCAoKSA9PiB7CiAgYXNzZXJ0Lm1hdGNoKGJyaWRnZSwgL3R5cGVvZiB3aW5kb3dcLmZldGNoID09PSAnZnVuY3Rpb24nLyk7CiAgYXNzZXJ0Lm1hdGNoKGJyaWRnZSwgL25ldyBYTUxIdHRwUmVxdWVzdFwoXCkvKTsKICBhc3NlcnQubWF0Y2goYnJpZGdlLCAvZnVuY3Rpb24gbWFrZVJlc3BvbnNlXCh0ZXh0LCBzdGF0dXMsIGhkcnNcKS8pOwogIGFzc2VydC5tYXRjaChicmlkZ2UsIC9uZXcgUmVzcG9uc2VcKHRleHQsIFx7IHN0YXR1czogc3RhdHVzLCBoZWFkZXJzOiBoZHJzIFx9XCkvKTsKICBhc3NlcnQubWF0Y2goYnJpZGdlLCAvaWYgXCh0eXBlb2YgYlwudGV4dCA9PT0gJ2Z1bmN0aW9uJ1wpIHJldHVybiBiXC50ZXh0XChcKS8pOwogIGFzc2VydC5tYXRjaChicmlkZ2UsIC9uZXcgRmlsZVJlYWRlclwoXCkvKTsKICBhc3NlcnQubWF0Y2goYnJpZGdlLCAvSlNPTlwucGFyc2VcKHJlc3BIZWFkZXJzXCkvKTsKICBhc3NlcnQubWF0Y2goYnJpZGdlLCAvaWYgXCghc3RhdHVzXCkgXHsvKTsKICBhc3NlcnQubWF0Y2goYnJpZGdlLCAvcmVzb2x2ZVwobWFrZVJlc3BvbnNlXCh0ZXh0LCBzdGF0dXMsIGhkcnNcKVwpLyk7Cn0pOwoKb2soJ+WxgOWfn+e9keaYjuaWhyBIVFRQIOW3suWcqOa4heWNlemHjOaYvuW8j+WFgeiuuO+8iOWFvOWuueWxgum7mOiupOemgSBjbGVhcnRleHTvvIknLCAoKSA9PiB7CiAgYXNzZXJ0Lm1hdGNoKG1hbmlmZXN0LCAvYW5kcm9pZDp1c2VzQ2xlYXJ0ZXh0VHJhZmZpYz0idHJ1ZSIvKTsKICBhc3NlcnQubWF0Y2goZ3JhZGxlLCAvbWluU2RrID0gMjYvKTsKfSk7Cgpvaygn5peg56ys5LiJ5pa5IENETiAvIOWklumTvuS+nei1lu+8iOemu+e6v+WPr+eUqOOAgem4v+iSmeWFvOWuueWxguS4jeeMnOe9kee7nO+8iScsICgpID0+IHsKICBhc3NlcnQuZG9lc05vdE1hdGNoKGh0bWwsIC88c2NyaXB0W14+XStzcmM9Imh0dHBzPzpcL1wvLyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChodG1sLCAvPGxpbmtbXj5dK2hyZWY9Imh0dHBzPzpcL1wvLyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChhcHAsIC9odHRwcz86XC9cLyhjZG58dW5wa2d8anNkZWxpdnJ8Zm9udHMpL2kpOwp9KTsKCm9rKCfpnZ7lronlhajkuIrkuIvmlofnlLEgY3J5cHRvZmIuanMg5o6l566h77yMSFRUUFMg5YmN5o+Q5LiN5Y+YJywgKCkgPT4gewogIGFzc2VydC5tYXRjaChjcnlwdG9mYiwgL2dcLmNyeXB0byAmJiBnXC5jcnlwdG9cLnN1YnRsZS8pOwogIGFzc2VydC5tYXRjaChjcnlwdG9mYiwgL+WOn+eUn+WPr+eUqO+8jOaXoOmcgOWFnOW6lS8pOwogIGFzc2VydC5tYXRjaChyZWFkKCdSRUFETUUubWQnKSwgL0hUVFBTLyk7Cn0pOwoKY29uc29sZS5sb2coJ1xu6bi/6JKZ5YW85a656Z2Z5oCB5Zue5b2S77yaJyArIHBhc3MgKyAnIHBhc3MnKTsK
+'use strict';
+// 鸿蒙 7.0 / 卓易通 WebView 兼容静态回归：node tools/test_harmony_compat.js
+// 覆盖：语法级别、能力垫片、脚本装载顺序、两条资源拦截路径、安全区兜底、
+// 桥接降级、CSS 降级、明文传输配置、无第三方外链。
+
+const fs = require('fs');
+const path = require('path');
+const assert = require('node:assert');
+
+const ROOT = path.join(__dirname, '..');
+const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
+const compat = read('static/compat.js');
+const app = read('static/app.js');
+const cryptofb = read('static/cryptofb.js');
+const html = read('static/index.html');
+const css = read('static/style.css');
+const sw = read('static/sw.js');
+const java = read('android/app/src/main/java/com/nasnotes/app/MainActivity.java');
+const bridge = read('android/app/src/main/assets/_bridge.js');
+const manifest = read('android/app/src/main/AndroidManifest.xml');
+const gradle = read('android/app/build.gradle.kts');
+
+let pass = 0;
+function ok(name, fn) {
+  try { fn(); pass += 1; console.log('  PASS ' + name); }
+  catch (e) { console.error('  FAIL ' + name + ': ' + e.message); process.exitCode = 1; }
+}
+
+ok('compat.js 本身保持 ES5 语法（老引擎也能解析）', () => {
+  assert.doesNotMatch(compat, /(^|[^\w.])(let|const)\s+[A-Za-z_$]/);
+  assert.doesNotMatch(compat, /=>/);
+  assert.doesNotMatch(compat, /`/);
+  assert.doesNotMatch(compat, /\?\./);
+  assert.doesNotMatch(compat, /\?\?/);
+  assert.match(compat, /^\(function \(g\) \{/m);
+});
+
+ok('compat.js 补齐 app.js 实际依赖的高风险 API', () => {
+  for (const token of ['TextEncoder', 'TextDecoder', 'Object.assign', 'Array.from',
+    'String.prototype.includes', 'Array.prototype.includes', 'Array.prototype.find',
+    'Element.prototype.closest', 'Element.prototype.remove',
+    'Ctor.prototype.forEach', 'Blob.prototype.text', 'String.prototype.padStart']) {
+    assert.ok(compat.indexOf(token) >= 0, '缺少垫片：' + token);
+  }
+  assert.ok(compat.indexOf('NodeList') >= 0 && compat.indexOf('HTMLCollection') >= 0,
+    '集合迭代器垫片需同时覆盖 NodeList 与 HTMLCollection');
+  assert.match(compat, /__NN_CAPS__/);
+  assert.match(compat, /\[compat\]/);
+});
+
+ok('加密随机性绝不降级：缺 getRandomValues 只报错，不用 Math.random 兜底', () => {
+  assert.match(compat, /绝不提供 Math\.random 兜底/);
+  assert.match(compat, /crypto\.getRandomValues 不可用/);
+  assert.doesNotMatch(compat, /crypto\.getRandomValues\s*=\s*function[\s\S]*Math\.random/);
+});
+
+ok('app.js / cryptofb.js 不把 ES2020 的 globalThis 当唯一全局对象', () => {
+  assert.doesNotMatch(app, /globalThis/);
+  assert.doesNotMatch(cryptofb, /var g = globalThis/);
+  assert.match(cryptofb, /var g = \(typeof window !== 'undefined'\) \? window/);
+  assert.match(cryptofb, /typeof globalThis !== 'undefined'\) \? globalThis : this/);
+  assert.doesNotMatch(app, /\?\./);
+  assert.doesNotMatch(app, /\?\?/);
+});
+
+ok('页面脚本顺序：compat 最先、索引在 app.js 之前', () => {
+  const iCompat = html.indexOf('<script src="/compat.js"></script>');
+  const iIndex = html.indexOf('<script src="/nn-index.js"></script>');
+  const iApp = html.indexOf('<script src="/app.js"></script>');
+  assert.ok(iCompat >= 0 && iIndex >= 0 && iApp >= 0);
+  assert.ok(iCompat < iApp, 'compat.js 必须早于 app.js');
+  assert.ok(iIndex < iApp, 'nn-index.js 必须早于 app.js');
+  // 兼容垫片在 head 里，壳注入的桥（</head> 前）仍在它之后
+  assert.ok(iCompat < html.indexOf('</head>'));
+});
+
+ok('SW 缓存清单包含新增脚本且版本已升级', () => {
+  const m = /const CACHE = 'nas-notes-v(\d+)'/.exec(sw);
+  assert.ok(m && Number(m[1]) >= 28, 'SW CACHE 应递增，当前 ' + (m && m[1]));
+  assert.match(sw, /'\/compat\.js'/);
+  assert.match(sw, /'\/nn-index\.js'/);
+});
+
+ok('APK 内联页把两个新脚本都塞进 HTML，compat 排第一', () => {
+  assert.match(java, /new String\[\]\{"compat\.js", "cryptofb\.js", "md\.js",/);
+  assert.match(java, /"html2md\.js", "nn-index\.js", "app\.js"\}/);
+  for (const js of ['compat.js', 'nn-index.js']) {
+    assert.ok(html.indexOf('<script src="/' + js + '"></script>') >= 0,
+      'index.html 缺少 ' + js);
+  }
+});
+
+ok('两条资源加载路径共用 injectShellScripts（壳标记 + 桥不丢）', () => {
+  assert.match(java, /private String injectShellScripts\(String html\)/);
+  const inline = java.slice(java.indexOf('private String buildInlinePage'),
+    java.indexOf('private String injectShellScripts'));
+  assert.match(inline, /return injectShellScripts\(html\)/);
+  const asset = java.slice(java.indexOf('private WebResourceResponse assetResponse'),
+    java.indexOf('private byte[] readAssetBytes'));
+  assert.match(asset, /injectShellScripts\(base\)/);
+  assert.match(java, /window\.__NN_SHELL__=true;/);
+});
+
+ok('WebView 同时覆盖新旧两版 shouldInterceptRequest', () => {
+  assert.match(java, /shouldInterceptRequest\(WebView view, WebResourceRequest request\)/);
+  assert.match(java, /shouldInterceptRequest\(WebView view, String url\)/);
+  assert.match(java, /private WebResourceResponse interceptUri\(Uri uri\)/);
+  assert.match(java, /return request == null \? null : interceptUri\(request\.getUrl\(\)\)/);
+  assert.match(java, /return interceptUri\(Uri\.parse\(url\)\)/);
+  assert.ok(java.indexOf('shouldInterceptRequest(WebView view, String url)') > 0);
+});
+
+ok('老版 onReceivedError 也降级到内联页，不再空实现', () => {
+  assert.match(java, /onReceivedError\(WebView view, int errorCode, String description, String failingUrl\)/);
+  assert.match(java, /主文档加载失败\(旧版回调\)/);
+});
+
+ok('状态栏安全区：insets 回调缺失时用系统 dimen 兜底', () => {
+  assert.match(java, /private int systemDimen\(String name\)/);
+  assert.match(java, /status_bar_height/);
+  assert.match(java, /navigation_bar_height/);
+  assert.match(java, /applyFallbackInsets\(\)/);
+  assert.match(java, /ui\.postDelayed\(new Runnable\(\)/);
+  assert.match(java, /injectSafeInsets\(\);/, 'onPageFinished 仍补写');
+});
+
+ok('兼容垫片的诊断信息能被 fatal 面板收集', () => {
+  assert.match(java, /m\.message\(\)\.indexOf\("\[compat\]"\) >= 0/);
+  assert.match(java, /WebView\.getCurrentWebViewPackage\(\)/);
+});
+
+ok('CSS 对 dvh / env() 做双降级，且不用 :has()', () => {
+  assert.match(css, /height: 100vh; height: 100dvh/);
+  assert.match(css, /--safe-top: var\(--nn-safe-top, 0px\)/);
+  assert.match(css, /--safe-top: var\(--nn-safe-top, env\(safe-area-inset-top, 0px\)\)/);
+  assert.doesNotMatch(css, /:has\(/);
+});
+
+ok('原生桥对缺 fetch / 老 Response / 缺 Blob.text 都有降级', () => {
+  assert.match(bridge, /typeof window\.fetch === 'function'/);
+  assert.match(bridge, /new XMLHttpRequest\(\)/);
+  assert.match(bridge, /function makeResponse\(text, status, hdrs\)/);
+  assert.match(bridge, /new Response\(text, \{ status: status, headers: hdrs \}\)/);
+  assert.match(bridge, /if \(typeof b\.text === 'function'\) return b\.text\(\)/);
+  assert.match(bridge, /new FileReader\(\)/);
+  assert.match(bridge, /JSON\.parse\(respHeaders\)/);
+  assert.match(bridge, /if \(!status\) \{/);
+  assert.match(bridge, /resolve\(makeResponse\(text, status, hdrs\)\)/);
+});
+
+ok('局域网明文 HTTP 已在清单里显式允许（兼容层默认禁 cleartext）', () => {
+  assert.match(manifest, /android:usesCleartextTraffic="true"/);
+  assert.match(gradle, /minSdk = 26/);
+});
+
+ok('无第三方 CDN / 外链依赖（离线可用、鸿蒙兼容层不猜网络）', () => {
+  assert.doesNotMatch(html, /<script[^>]+src="https?:\/\//);
+  assert.doesNotMatch(html, /<link[^>]+href="https?:\/\//);
+  assert.doesNotMatch(app, /https?:\/\/(cdn|unpkg|jsdelivr|fonts)/i);
+});
+
+ok('非安全上下文由 cryptofb.js 接管，HTTPS 前提不变', () => {
+  assert.match(cryptofb, /g\.crypto && g\.crypto\.subtle/);
+  assert.match(cryptofb, /原生可用，无需兜底/);
+  assert.match(read('README.md'), /HTTPS/);
+});
+
+console.log('\n鸿蒙兼容静态回归：' + pass + ' pass');

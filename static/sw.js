@@ -1,1 +1,47 @@
-Y29uc3QgQ0FDSEUgPSAnbmFzLW5vdGVzLXY0MCc7CmNvbnN0IFNIRUxMID0gWwogICcvJywKICAnL2luZGV4Lmh0bWwnLAogICcvc3R5bGUuY3NzJywKICAnL2NvbXBhdC5qcycsCiAgJy9jcnlwdG9mYi5qcycsCiAgJy9tZC5qcycsCiAgJy9odG1sMm1kLmpzJywKICAnL25uLWluZGV4LmpzJywKICAnL2FwcC5qcycsCiAgJy9tYW5pZmVzdC53ZWJtYW5pZmVzdCcsCiAgJy9pY29uLnN2ZycsCiAgJy9pY29uLTE5Mi5wbmcnLAogICcvaWNvbi01MTIucG5nJwpdOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCdpbnN0YWxsJywgKGV2ZW50KSA9PiB7CiAgZXZlbnQud2FpdFVudGlsKAogICAgY2FjaGVzLm9wZW4oQ0FDSEUpCiAgICAgIC50aGVuKChjYWNoZSkgPT4gY2FjaGUuYWRkQWxsKFNIRUxMKSkKICAgICAgLnRoZW4oKCkgPT4gc2VsZi5za2lwV2FpdGluZygpKQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCdhY3RpdmF0ZScsIChldmVudCkgPT4gewogIGV2ZW50LndhaXRVbnRpbCgKICAgIGNhY2hlcy5rZXlzKCkKICAgICAgLnRoZW4oKGtleXMpID0+IFByb21pc2UuYWxsKGtleXMuZmlsdGVyKChrKSA9PiBrICE9PSBDQUNIRSkubWFwKChrKSA9PiBjYWNoZXMuZGVsZXRlKGspKSkpCiAgICAgIC50aGVuKCgpID0+IHNlbGYuY2xpZW50cy5jbGFpbSgpKQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCdmZXRjaCcsIChldmVudCkgPT4gewogIGNvbnN0IHVybCA9IG5ldyBVUkwoZXZlbnQucmVxdWVzdC51cmwpOwogIGlmICh1cmwucGF0aG5hbWUuc3RhcnRzV2l0aCgnL2FwaS8nKSB8fCBldmVudC5yZXF1ZXN0Lm1ldGhvZCAhPT0gJ0dFVCcpIHJldHVybjsKCiAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICBmZXRjaChldmVudC5yZXF1ZXN0KQogICAgICAudGhlbigocmVzcG9uc2UpID0+IHsKICAgICAgICBjb25zdCBjb3B5ID0gcmVzcG9uc2UuY2xvbmUoKTsKICAgICAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbigoY2FjaGUpID0+IGNhY2hlLnB1dChldmVudC5yZXF1ZXN0LCBjb3B5KSk7CiAgICAgICAgcmV0dXJuIHJlc3BvbnNlOwogICAgICB9KQogICAgICAuY2F0Y2goKCkgPT4gY2FjaGVzLm1hdGNoKGV2ZW50LnJlcXVlc3QpLnRoZW4oKGhpdCkgPT4gaGl0IHx8IGNhY2hlcy5tYXRjaCgnL2luZGV4Lmh0bWwnKSkpCiAgKTsKfSk7Cg==
+const CACHE = 'nas-notes-v49';
+const SHELL = [
+  '/',
+  '/index.html',
+  '/style.css',
+  '/compat.js',
+  '/cryptofb.js',
+  '/md.js',
+  '/html2md.js',
+  '/nn-index.js',
+  '/app.js',
+  '/manifest.webmanifest',
+  '/icon.svg',
+  '/icon-192.png',
+  '/icon-512.png'
+];
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches.open(CACHE)
+      .then((cache) => cache.addAll(SHELL))
+      .then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('fetch', (event) => {
+  const url = new URL(event.request.url);
+  if (url.pathname.startsWith('/api/') || event.request.method !== 'GET') return;
+
+  event.respondWith(
+    fetch(event.request)
+      .then((response) => {
+        const copy = response.clone();
+        caches.open(CACHE).then((cache) => cache.put(event.request, copy));
+        return response;
+      })
+      .catch(() => caches.match(event.request).then((hit) => hit || caches.match('/index.html')))
+  );
+});

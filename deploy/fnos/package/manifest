@@ -1,1 +1,15 @@
-YXBwbmFtZSAgICAgICAgICAgICAgID0gbmFzbm90ZXMKdmVyc2lvbiAgICAgICAgICAgICAgID0gMy4zLjAKZGlzcGxheV9uYW1lICAgICAgICAgID0g6L27562+CmRlc2MgICAgICAgICAgICAgICAgICA9IOi9u+mHj+OAgeerr+WIsOerr+WKoOWvhueahOiHquaJmOeuoeeslOiusOOAguaJgOacieeslOiusOWcqOacrOacuuS7pemaj+acuuWvhumSpeWKoOWvhuWQjuiQveebmO+8jOacjeWKoeerr+WPquingeWvhuaWh++8m+aUr+aMgeWvjOaWh+acrC/mupDnoIEv5YiG5bGPL+mYheivu+inhuWbvuOAgeWFqOaWh+aQnOe0ouOAgeivremfs+iusOW9leOAgeWkmuerr+WinumHj+WQjOatpeOAgjxicj7pppbmrKHorr/pl67pu5jorqTotKbmiLcgYWRtaW4gLyBhZG1pbu+8jOeZu+W9leWQjuivt+eri+WNs+WcqOOAjOiuvue9ruOAjeS4reS/ruaUuei0puaIt+WPo+S7pOS4juacrOacuuWPo+S7pOOAggpzb3VyY2UgICAgICAgICAgICAgICAgPSB0aGlyZHBhcnR5CnBsYXRmb3JtICAgICAgICAgICAgICA9IGFsbAptYWludGFpbmVyICAgICAgICAgICAgPSBqaWt1bjIwMjUKbWFpbnRhaW5lcl91cmwgICAgICAgID0gaHR0cHM6Ly9naXRodWIuY29tL2ppa3VuMjAyNS9uYXMtbm90ZXMKZGlzdHJpYnV0b3IgICAgICAgICAgID0gamlrdW4yMDI1CmRpc3RyaWJ1dG9yX3VybCAgICAgICA9IGh0dHBzOi8vZ2l0aHViLmNvbS9qaWt1bjIwMjUvbmFzLW5vdGVzCmRlc2t0b3BfdWlkaXIgICAgICAgICA9IHVpCmRlc2t0b3BfYXBwbGF1bmNobmFtZSA9IG5hc25vdGVzLm1haW4Kc2VydmljZV9wb3J0ICAgICAgICAgID0gMTgwODAKY2hlY2twb3J0ICAgICAgICAgICAgID0gdHJ1ZQpjdGxfc3RvcCAgICAgICAgICAgICAgPSB0cnVlCg==
+appname               = nasnotes
+version               = 3.3.0
+display_name          = 轻签
+desc                  = 轻量、端到端加密的自托管笔记。所有笔记在本机以随机密钥加密后落盘，服务端只见密文；支持富文本/源码/分屏/阅读视图、全文搜索、语音记录、多端增量同步。<br>首次访问默认账户 admin / admin，登录后请立即在「设置」中修改账户口令与本机口令。
+source                = thirdparty
+platform              = all
+maintainer            = jikun2025
+maintainer_url        = https://github.com/jikun2025/nas-notes
+distributor           = jikun2025
+distributor_url       = https://github.com/jikun2025/nas-notes
+desktop_uidir         = ui
+desktop_applaunchname = nasnotes.main
+service_port          = 18080
+checkport             = true
+ctl_stop              = true

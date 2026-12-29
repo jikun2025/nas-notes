@@ -1,1 +1,18 @@
-IyDovbvnrb7vvIhuYXMtbm90ZXPvvIlIVFRQUyDlj43ku6MKIyDnm5HlkKzlrr/kuLsgMjg0NDMg4oaSIOWGhee9kSBuYXMtbm90ZXM6ODA4MO+8m+ivgeS5puS4uuiHquetviBDQSDnrb7lj5HnmoQgMTAg5bm06ZW/5pyf6K+B5Lmm77yIU0FOIOS4uuacrOacuuWGhee9keWcsOWdgO+8iQp7CglhZG1pbiBvZmYKCWxvZyB7CgkJb3V0cHV0IGZpbGUgL2NvbmZpZy9hY2Nlc3MubG9nCgl9Cn0KCjoyODQ0MyB7Cgl0bHMgL2NlcnRzL3NlcnZlci5jcnQgL2NlcnRzL3NlcnZlci5rZXkKCXJldmVyc2VfcHJveHkgbmFzLW5vdGVzOjgwODAgewoJCWhlYWRlcl91cCBYLUZvcndhcmRlZC1Qcm90byBodHRwcwoJfQoJZW5jb2RlIGd6aXAKCSMg5rOo5oSP77ya6Ieq562+6K+B5Lmm5LiL57ud5LiN5YqgIEhTVFPigJTigJTmtY/op4jlmajkuIDml6borrDkuIvvvIzlsLHkvJrnoazmi5Lnu53lubbpmpDol4/jgIznu6fnu63orr/pl67jgI3mjInpkq4KCWhlYWRlciBYLUNvbnRlbnQtVHlwZS1PcHRpb25zICJub3NuaWZmIgp9Cg==
+# 轻签（nas-notes）HTTPS 反代
+# 监听宿主 28443 → 内网 nas-notes:8080；证书为自签 CA 签发的 10 年长期证书（SAN 为本机内网地址）
+{
+	admin off
+	log {
+		output file /config/access.log
+	}
+}
+
+:28443 {
+	tls /certs/server.crt /certs/server.key
+	reverse_proxy nas-notes:8080 {
+		header_up X-Forwarded-Proto https
+	}
+	encode gzip
+	# 注意：自签证书下绝不加 HSTS——浏览器一旦记下，就会硬拒绝并隐藏「继续访问」按钮
+	header X-Content-Type-Options "nosniff"
+}

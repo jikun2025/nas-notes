@@ -1,1 +1,115 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIOi9u+etviDCtyDpo57niZsgZm5PUyDlupTnlKjljIXvvIguZnBr77yJ5p6E5bu66ISa5pysCiMKIyDnlKjms5XvvIjlv4XpobvlnKggTGludXgg5LiK5omn6KGM77yM5o6o6I2Q55u05o6l5Zyo6aOe54mb6K6+5aSH5LiK6LeR77yJ77yaCiMgICBiYXNoIGRlcGxveS9mbm9zL2J1aWxkLWZway5zaAojCiMg5L6d6LWW77yaZm5wYWNr77yI6aOe54mb5a6Y5pa55omT5YyF5bel5YW377yJCiMgICBjdXJsIC1mc1NMIC1vIC90bXAvZm5wYWNrIGh0dHBzOi8vc3RhdGljMi5mbm5hcy5jb20vZm5wYWNrL2ZucGFjay0xLjMuMy1saW51eC1hbWQ2NAojICAgY2htb2QgK3ggL3RtcC9mbnBhY2sgJiYgc3VkbyBtdiAvdG1wL2ZucGFjayAvdXNyL2xvY2FsL2Jpbi9mbnBhY2sKIwojIOWPr+mAieeOr+Wig+WPmOmHj++8mgojICAgRk5QQUNLPS9wYXRoL3RvL2ZucGFjayAgIOaMh+WumiBmbnBhY2sg6Lev5b6ECiMgICBGTlBBQ0tfS0VZPS4uLiAgICAgICAgICAg5byA5Y+R6ICF56eB6ZKl77yIZm5wYWNrIDEuMy54IOetvuWQjeeUqO+8m+S4jemFjeWImeeUqOW3suWvvOWFpeeahOivgeS5pu+8iQojICAgRk5QQUNLX0NFUlQ9Li4uICAgICAgICAgIOW8gOWPkeiAheivgeS5pu+8iOWQjOS4iu+8iQojICAgRk5QQUNLX05PU0lHTj0xICAgICAgICAgIOi3s+i/h+etvuWQje+8iOS7heacrOWcsOiwg+ivle+8jGZucGFjayAxLjMueO+8iQojICAgRElTVF9ESVI9Li4uICAgICAgICAgICAgIOS6p+eJqei+k+WHuuebruW9le+8iOm7mOiupCA8cmVwbz4vZGlzdO+8iQojICAgQlVJTERfRElSPS4uLiAgICAgICAgICAgIOS4remXtOebruW9le+8iOm7mOiupCA8cmVwbz4vLnRtcC9mbm9zLWJ1aWxk77yJCgpzZXQgLWV1byBwaXBlZmFpbAoKQVBQTkFNRT1uYXNub3RlcwpIRVJFPSIkKGNkICIkKGRpcm5hbWUgIiR7QkFTSF9TT1VSQ0VbMF19IikiICYmIHB3ZCkiClJPT1Q9IiQoY2QgIiRIRVJFLy4uLy4uIiAmJiBwd2QpIgpQS0c9IiRIRVJFL3BhY2thZ2UiCkRJU1Q9IiR7RElTVF9ESVI6LSRST09UL2Rpc3R9IgpCVUlMRF9ST09UPSIke0JVSUxEX0RJUjotJFJPT1QvLnRtcC9mbm9zLWJ1aWxkfSIKRk5QQUNLPSIke0ZOUEFDSzotZm5wYWNrfSIKCmRpZSgpIHsgZWNobyAiW2Zub3NdIOWksei0pe+8miQqIiA+JjI7IGV4aXQgMTsgfQoKWyAtZiAiJFJPT1Qvc2VydmVyLnB5IiBdIHx8IGRpZSAi5om+5LiN5YiwICRST09UL3NlcnZlci5weSIKWyAtZCAiJFJPT1Qvc3RhdGljIiBdIHx8IGRpZSAi5om+5LiN5YiwICRST09UL3N0YXRpYyIKY29tbWFuZCAtdiAiJEZOUEFDSyIgPi9kZXYvbnVsbCAyPiYxIHx8IGRpZSAi5om+5LiN5YiwIGZucGFja++8jOivt+WFiOWuieijhe+8iOingeiEmuacrOWktOmDqOivtOaYju+8iSIKClZFUlNJT049IiQoYXdrIC1GJz0nICcvXnZlcnNpb24ve2dzdWIoL1sgXHRdLywiIiwkMik7cHJpbnQgJDJ9JyAiJFBLRy9tYW5pZmVzdCIpIgpbIC1uICIkVkVSU0lPTiIgXSB8fCBkaWUgIm1hbmlmZXN0IOS4reivu+WPluS4jeWIsCB2ZXJzaW9uIgoKZWNobyAiW2Zub3NdIOeJiOacrCAkVkVSU0lPTu+8jOe7hOijheebruW9lSAkQlVJTERfUk9PVCIKcm0gLXJmICIkQlVJTERfUk9PVCIKbWtkaXIgLXAgIiRCVUlMRF9ST09UIiAiJERJU1QiCgpXT1JLPSIkQlVJTERfUk9PVC8kQVBQTkFNRSIKY3AgLWEgIiRQS0ciICIkV09SSyIKCiMgMSkg5rOo5YWl6ZWc5YOP5qCH562+77ya5Y2H57qn5pe25b+F6aG75o2i5qCH562+77yM5ZCm5YiZIGNvbXBvc2Ug5Lya5aSN55So5pen6ZWc5YOP5bGCCnNlZCAtaSAicy9fX1ZFUlNJT05fXy8kVkVSU0lPTi9nIiAiJFdPUksvYXBwL2RvY2tlci9kb2NrZXItY29tcG9zZS55YW1sIgpncmVwIC1xICJuYXNub3RlczokVkVSU0lPTiIgIiRXT1JLL2FwcC9kb2NrZXIvZG9ja2VyLWNvbXBvc2UueWFtbCIgfHwgZGllICLplZzlg4/moIfnrb7ms6jlhaXlpLHotKUiCgojIDIpIOaUvua6kOegge+8iOS4jei/myBnaXTvvIzmiZPljIXml7blpI3liLbvvIzkv53or4HkuI7ku5PlupPlkIzniYjmnKzvvIkKbWtkaXIgLXAgIiRXT1JLL2FwcC9kb2NrZXIvc3JjIgpjcCAiJFJPT1Qvc2VydmVyLnB5IiAiJFdPUksvYXBwL2RvY2tlci9zcmMvc2VydmVyLnB5IgpjcCAtYSAiJFJPT1Qvc3RhdGljIiAiJFdPUksvYXBwL2RvY2tlci9zcmMvc3RhdGljIgoKIyAzKSDmuIXnkIbml6DlhbPmlofku7bjgIHkv67mnYPpmZAKZmluZCAiJFdPUksiIC1uYW1lICcuRFNfU3RvcmUnIC1kZWxldGUKZmluZCAiJFdPUksiIC1uYW1lICdfX3B5Y2FjaGVfXycgLXR5cGUgZCAtcHJ1bmUgLWV4ZWMgcm0gLXJmIHt9ICsgMj4vZGV2L251bGwgfHwgdHJ1ZQpmaW5kICIkV09SSyIgLW5hbWUgJyoucHljJyAtZGVsZXRlIDI+L2Rldi9udWxsIHx8IHRydWUKY2htb2QgK3ggIiRXT1JLIi9jbWQvKgoKIyA0KSDlv4Xloavmlofku7boh6rmo4DvvIjkuI4gZm5wYWNrIOeahOagoemqjOmhueWvuem9kO+8iQpmb3IgZiBpbiBtYW5pZmVzdCBJQ09OLlBORyBJQ09OXzI1Ni5QTkcgY29uZmlnL3ByaXZpbGVnZSBjb25maWcvcmVzb3VyY2UgXAogICAgICAgICBhcHAvdWkvY29uZmlnIGFwcC9kb2NrZXIvZG9ja2VyLWNvbXBvc2UueWFtbCBhcHAvZG9ja2VyL0RvY2tlcmZpbGUgXAogICAgICAgICBhcHAvZG9ja2VyL3NyYy9zZXJ2ZXIucHkgTElDRU5TRTsgZG8KICAgIFsgLXMgIiRXT1JLLyRmIiBdIHx8IGRpZSAi57y65bCR5b+F6ZyA5paH5Lu277yaJGYiCmRvbmUKWyAtZCAiJFdPUksvd2l6YXJkIiBdIHx8IGRpZSAi57y65bCRIHdpemFyZCDnm67lvZUiCmZvciBmIGluICIkV09SSyIvd2l6YXJkLyo7IGRvCiAgICBbIC1mICIkZiIgXSB8fCBjb250aW51ZQogICAgcHl0aG9uMyAtYyAiaW1wb3J0IGpzb24sc3lzO2pzb24ubG9hZChvcGVuKHN5cy5hcmd2WzFdKSkiICIkZiIgMj4vZGV2L251bGwgXAogICAgICAgIHx8IGRpZSAid2l6YXJkIOaWh+S7tuS4jeaYr+WQiOazlSBKU09O77yaJChiYXNlbmFtZSAiJGYiKSIKZG9uZQpweXRob24zIC1jICJpbXBvcnQganNvbixzeXM7anNvbi5sb2FkKG9wZW4oc3lzLmFyZ3ZbMV0pKSIgIiRXT1JLL2NvbmZpZy9yZXNvdXJjZSIgPi9kZXYvbnVsbCBcCiAgICB8fCBkaWUgImNvbmZpZy9yZXNvdXJjZSDkuI3mmK/lkIjms5UgSlNPTiIKcHl0aG9uMyAtYyAiaW1wb3J0IGpzb24sc3lzO2pzb24ubG9hZChvcGVuKHN5cy5hcmd2WzFdKSkiICIkV09SSy9jb25maWcvcHJpdmlsZWdlIiA+L2Rldi9udWxsIFwKICAgIHx8IGRpZSAiY29uZmlnL3ByaXZpbGVnZSDkuI3mmK/lkIjms5UgSlNPTiIKcHl0aG9uMyAtYyAiaW1wb3J0IGpzb24sc3lzO2pzb24ubG9hZChvcGVuKHN5cy5hcmd2WzFdKSkiICIkV09SSy9hcHAvdWkvY29uZmlnIiA+L2Rldi9udWxsIFwKICAgIHx8IGRpZSAiYXBwL3VpL2NvbmZpZyDkuI3mmK/lkIjms5UgSlNPTiIKZm9yIGYgaW4gIiRXT1JLIi9jbWQvKjsgZG8KICAgIGJhc2ggLW4gIiRmIiB8fCBkaWUgInNoZWxsIOivreazlemUmeivr++8miQoYmFzZW5hbWUgIiRmIikiCmRvbmUKCiMgNSkg6ZqP5YyF6ZqQ56eB5a6I6Zeo77ya5LiN5b6X5ZCr5YaF572R5Zyw5Z2A77yI5Zue546v5Zyw5Z2AIDEyNy4wLjAuMSDlsZ7mraPluLjnlKjms5XvvIzkuI3lnKjmi6bmiKrojIPlm7TvvIkKaWYgZ3JlcCAtckVuICcoXnxbXjAtOV0pKDEwXC5bMC05XStcLlswLTldK1wuWzAtOV0rfDE5MlwuMTY4XC5bMC05XStcLlswLTldK3wxNzJcLigxWzYtOV18MlswLTldfDNbMDFdKVwuWzAtOV0rXC5bMC05XSspJyBcCiAgICAgICAgIiRXT1JLIiAtLWV4Y2x1ZGUtZGlyPXNyYyA+L2Rldi9udWxsIDI+JjE7IHRoZW4KICAgIGdyZXAgLXJFbiAnKF58W14wLTldKSgxMFwuWzAtOV0rXC5bMC05XStcLlswLTldK3wxOTJcLjE2OFwuWzAtOV0rXC5bMC05XSt8MTcyXC4oMVs2LTldfDJbMC05XXwzWzAxXSlcLlswLTldK1wuWzAtOV0rKScgXAogICAgICAgICIkV09SSyIgLS1leGNsdWRlLWRpcj1zcmMgPiYyIHx8IHRydWUKICAgIGRpZSAi5YyF5YaF5qOA5rWL5Yiw5YaF572R5Zyw5Z2A77yM6K+35riF55CG5ZCO6YeN6K+VIgpmaQoKIyA2KSDmiZPljIXvvIhmbnBhY2sgMS4zLngg5pSv5oyB562+5ZCN77ybMS4yLngg5b+955Wl6L+Z5Lqb5Y+C5pWw5Lmf5peg5a6z77yJCmNkICIkV09SSyIKU0lHTl9BUkdTPSgpCmlmIFsgIiR7Rk5QQUNLX05PU0lHTjotMH0iID0gIjEiIF07IHRoZW4KICAgIFNJR05fQVJHUys9KC0tbm9zaWduKQogICAgZWNobyAiW2Zub3NdIOetvuWQje+8mi0tbm9zaWdu77yI5LuF5pys5Zyw6LCD6K+V77yM5o+Q5a6h5YyF5LiN5Y+v55So77yJIgplbGlmIFsgLW4gIiR7Rk5QQUNLX0tFWTotfSIgXSAmJiBbIC1uICIke0ZOUEFDS19DRVJUOi19IiBdOyB0aGVuCiAgICBbIC1mICIkRk5QQUNLX0tFWSIgXSB8fCBkaWUgIuaJvuS4jeWIsOengemSpe+8miRGTlBBQ0tfS0VZIgogICAgWyAtZiAiJEZOUEFDS19DRVJUIiBdIHx8IGRpZSAi5om+5LiN5Yiw6K+B5Lmm77yaJEZOUEFDS19DRVJUIgogICAgU0lHTl9BUkdTKz0oLS1rZXkgIiRGTlBBQ0tfS0VZIiAtLWNlcnQgIiRGTlBBQ0tfQ0VSVCIpCiAgICBlY2hvICJbZm5vc10g562+5ZCN77yaLS1rZXkvLS1jZXJ077yI5o+Q5a6h55So5q2j5byP5byA5Y+R6ICF6K+B5Lmm77yJIgplbHNlCiAgICBlY2hvICJbZm5vc10g562+5ZCN77ya5rK/55SoIGZucGFjayDlt7Llr7zlhaXnmoTor4HkuabvvIjlhYjmiafooYwgZm5wYWNrIGNlcnQgaW1wb3J0IC1rZXkg4oCmIC1jcnQg4oCm77yJIgpmaQoiJEZOUEFDSyIgYnVpbGQgIiR7U0lHTl9BUkdTW0BdfSIKRlBLX1NSQz0iJChscyAtMSAqLmZwayAyPi9kZXYvbnVsbCB8IGhlYWQgLW4gMSB8fCB0cnVlKSIKWyAtbiAiJEZQS19TUkMiIF0gfHwgZGllICJmbnBhY2sg5pyq5Lqn5Ye6IC5mcGsiCgpPVVQ9IiRESVNUL25hcy1ub3Rlcy1mbm9zLSRWRVJTSU9OLmZwayIKY3AgIiRGUEtfU1JDIiAiJE9VVCIKClNJWkU9JCh3YyAtYyA8ICIkT1VUIikKU1VNPSQoc2hhMjU2c3VtICIkT1VUIiB8IGF3ayAne3ByaW50ICQxfScpCmVjaG8gIltmbm9zXSDkuqfnianvvJokT1VUIgplY2hvICJbZm5vc10g5aSn5bCP77yaJFNJWkUg5a2X6IqCIgplY2hvICJbZm5vc10gc2hhMjU277yaJFNVTSIK
+#!/usr/bin/env bash
+# 轻签 · 飞牛 fnOS 应用包（.fpk）构建脚本
+#
+# 用法（必须在 Linux 上执行，推荐直接在飞牛设备上跑）：
+#   bash deploy/fnos/build-fpk.sh
+#
+# 依赖：fnpack（飞牛官方打包工具）
+#   curl -fsSL -o /tmp/fnpack https://static2.fnnas.com/fnpack/fnpack-1.3.3-linux-amd64
+#   chmod +x /tmp/fnpack && sudo mv /tmp/fnpack /usr/local/bin/fnpack
+#
+# 可选环境变量：
+#   FNPACK=/path/to/fnpack   指定 fnpack 路径
+#   FNPACK_KEY=...           开发者私钥（fnpack 1.3.x 签名用；不配则用已导入的证书）
+#   FNPACK_CERT=...          开发者证书（同上）
+#   FNPACK_NOSIGN=1          跳过签名（仅本地调试，fnpack 1.3.x）
+#   DIST_DIR=...             产物输出目录（默认 <repo>/dist）
+#   BUILD_DIR=...            中间目录（默认 <repo>/.tmp/fnos-build）
+
+set -euo pipefail
+
+APPNAME=nasnotes
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+ROOT="$(cd "$HERE/../.." && pwd)"
+PKG="$HERE/package"
+DIST="${DIST_DIR:-$ROOT/dist}"
+BUILD_ROOT="${BUILD_DIR:-$ROOT/.tmp/fnos-build}"
+FNPACK="${FNPACK:-fnpack}"
+
+die() { echo "[fnos] 失败：$*" >&2; exit 1; }
+
+[ -f "$ROOT/server.py" ] || die "找不到 $ROOT/server.py"
+[ -d "$ROOT/static" ] || die "找不到 $ROOT/static"
+command -v "$FNPACK" >/dev/null 2>&1 || die "找不到 fnpack，请先安装（见脚本头部说明）"
+
+VERSION="$(awk -F'=' '/^version/{gsub(/[ \t]/,"",$2);print $2}' "$PKG/manifest")"
+[ -n "$VERSION" ] || die "manifest 中读取不到 version"
+
+echo "[fnos] 版本 $VERSION，组装目录 $BUILD_ROOT"
+rm -rf "$BUILD_ROOT"
+mkdir -p "$BUILD_ROOT" "$DIST"
+
+WORK="$BUILD_ROOT/$APPNAME"
+cp -a "$PKG" "$WORK"
+
+# 1) 注入镜像标签：升级时必须换标签，否则 compose 会复用旧镜像层
+sed -i "s/__VERSION__/$VERSION/g" "$WORK/app/docker/docker-compose.yaml"
+grep -q "nasnotes:$VERSION" "$WORK/app/docker/docker-compose.yaml" || die "镜像标签注入失败"
+
+# 2) 放源码（不进 git，打包时复制，保证与仓库同版本）
+mkdir -p "$WORK/app/docker/src"
+cp "$ROOT/server.py" "$WORK/app/docker/src/server.py"
+cp -a "$ROOT/static" "$WORK/app/docker/src/static"
+
+# 3) 清理无关文件、修权限
+find "$WORK" -name '.DS_Store' -delete
+find "$WORK" -name '__pycache__' -type d -prune -exec rm -rf {} + 2>/dev/null || true
+find "$WORK" -name '*.pyc' -delete 2>/dev/null || true
+chmod +x "$WORK"/cmd/*
+
+# 4) 必填文件自检（与 fnpack 的校验项对齐）
+for f in manifest ICON.PNG ICON_256.PNG config/privilege config/resource \
+         app/ui/config app/docker/docker-compose.yaml app/docker/Dockerfile \
+         app/docker/src/server.py LICENSE; do
+    [ -s "$WORK/$f" ] || die "缺少必需文件：$f"
+done
+[ -d "$WORK/wizard" ] || die "缺少 wizard 目录"
+for f in "$WORK"/wizard/*; do
+    [ -f "$f" ] || continue
+    python3 -c "import json,sys;json.load(open(sys.argv[1]))" "$f" 2>/dev/null \
+        || die "wizard 文件不是合法 JSON：$(basename "$f")"
+done
+python3 -c "import json,sys;json.load(open(sys.argv[1]))" "$WORK/config/resource" >/dev/null \
+    || die "config/resource 不是合法 JSON"
+python3 -c "import json,sys;json.load(open(sys.argv[1]))" "$WORK/config/privilege" >/dev/null \
+    || die "config/privilege 不是合法 JSON"
+python3 -c "import json,sys;json.load(open(sys.argv[1]))" "$WORK/app/ui/config" >/dev/null \
+    || die "app/ui/config 不是合法 JSON"
+for f in "$WORK"/cmd/*; do
+    bash -n "$f" || die "shell 语法错误：$(basename "$f")"
+done
+
+# 5) 随包隐私守门：不得含内网地址（回环地址 127.0.0.1 属正常用法，不在拦截范围）
+if grep -rEn '(^|[^0-9])(10\.[0-9]+\.[0-9]+\.[0-9]+|192\.168\.[0-9]+\.[0-9]+|172\.(1[6-9]|2[0-9]|3[01])\.[0-9]+\.[0-9]+)' \
+        "$WORK" --exclude-dir=src >/dev/null 2>&1; then
+    grep -rEn '(^|[^0-9])(10\.[0-9]+\.[0-9]+\.[0-9]+|192\.168\.[0-9]+\.[0-9]+|172\.(1[6-9]|2[0-9]|3[01])\.[0-9]+\.[0-9]+)' \
+        "$WORK" --exclude-dir=src >&2 || true
+    die "包内检测到内网地址，请清理后重试"
+fi
+
+# 6) 打包（fnpack 1.3.x 支持签名；1.2.x 忽略这些参数也无害）
+cd "$WORK"
+SIGN_ARGS=()
+if [ "${FNPACK_NOSIGN:-0}" = "1" ]; then
+    SIGN_ARGS+=(--nosign)
+    echo "[fnos] 签名：--nosign（仅本地调试，提审包不可用）"
+elif [ -n "${FNPACK_KEY:-}" ] && [ -n "${FNPACK_CERT:-}" ]; then
+    [ -f "$FNPACK_KEY" ] || die "找不到私钥：$FNPACK_KEY"
+    [ -f "$FNPACK_CERT" ] || die "找不到证书：$FNPACK_CERT"
+    SIGN_ARGS+=(--key "$FNPACK_KEY" --cert "$FNPACK_CERT")
+    echo "[fnos] 签名：--key/--cert（提审用正式开发者证书）"
+else
+    echo "[fnos] 签名：沿用 fnpack 已导入的证书（先执行 fnpack cert import -key … -crt …）"
+fi
+"$FNPACK" build "${SIGN_ARGS[@]}"
+FPK_SRC="$(ls -1 *.fpk 2>/dev/null | head -n 1 || true)"
+[ -n "$FPK_SRC" ] || die "fnpack 未产出 .fpk"
+
+OUT="$DIST/nas-notes-fnos-$VERSION.fpk"
+cp "$FPK_SRC" "$OUT"
+
+SIZE=$(wc -c < "$OUT")
+SUM=$(sha256sum "$OUT" | awk '{print $1}')
+echo "[fnos] 产物：$OUT"
+echo "[fnos] 大小：$SIZE 字节"
+echo "[fnos] sha256：$SUM"

@@ -1,1 +1,165 @@
-J3VzZSBzdHJpY3QnOwovKiDmoanmtYvvvJpOTl9NRCDooajmoLzmuLLmn5MgLyB0YWJsZU9wIOWinuWIoOihjOWIlyAvIGZzV3JhcCDlrZflj7fljIXoo7kgLyB0ZXh0KCkg5Yml56a7ICovCmNvbnN0IGFzc2VydCA9IHJlcXVpcmUoJ25vZGU6YXNzZXJ0Jyk7CmNvbnN0IE5OX01EID0gcmVxdWlyZSgnLi4vc3RhdGljL21kLmpzJyk7CgpsZXQgcGFzc2VkID0gMDsKZnVuY3Rpb24gb2sobmFtZSwgZm4pIHsKICBmbigpOwogIHBhc3NlZCArPSAxOwogIGNvbnNvbGUubG9nKCdvayAtICcgKyBuYW1lKTsKfQoKLy8gLS0tLS0tLS0tLSDmuLLmn5MgLS0tLS0tLS0tLQpvaygncmVuZGVyOiDln7rmnKzooajmoLwg4oaSIDx0YWJsZT4nLCAoKSA9PiB7CiAgY29uc3QgaHRtbCA9IE5OX01ELnJlbmRlcignfCDnlLIgfCDkuZkgfFxufCAtLS0gfCAtLS0gfFxufCAxIHwgMiB8XG4nKTsKICBhc3NlcnQub2soaHRtbC5pbmNsdWRlcygnPHRhYmxlIGNsYXNzPSJtZC10YWJsZSI+JykpOwogIGFzc2VydC5vayhodG1sLmluY2x1ZGVzKCc8dGg+55SyPC90aD4nKSk7CiAgYXNzZXJ0Lm9rKGh0bWwuaW5jbHVkZXMoJzx0ZD4xPC90ZD4nKSk7CiAgYXNzZXJ0Lm9rKGh0bWwuaW5jbHVkZXMoJzx0ZD4yPC90ZD4nKSk7Cn0pOwoKb2soJ3JlbmRlcjog5a+56b2Q5qCH6K6wIDotLS06IC8gLS0tOicsICgpID0+IHsKICBjb25zdCBodG1sID0gTk5fTUQucmVuZGVyKCd8IGEgfCBiIHxcbnwgOi0tLTogfCAtLS06IHxcbnwgMSB8IDIgfFxuJyk7CiAgYXNzZXJ0Lm9rKGh0bWwuaW5jbHVkZXMoJzx0aCBjbGFzcz0ibWQtYWwtY2VudGVyIj5hPC90aD4nKSk7CiAgYXNzZXJ0Lm9rKGh0bWwuaW5jbHVkZXMoJzx0aCBjbGFzcz0ibWQtYWwtcmlnaHQiPmI8L3RoPicpKTsKICBhc3NlcnQub2soaHRtbC5pbmNsdWRlcygnPHRkIGNsYXNzPSJtZC1hbC1jZW50ZXIiPjE8L3RkPicpKTsKfSk7CgpvaygncmVuZGVyOiDpnZ7ooajmoLzooYzvvIjml6DliIbpmpTooYzvvInkuI3lvZPooajmoLwnLCAoKSA9PiB7CiAgY29uc3QgaHRtbCA9IE5OX01ELnJlbmRlcignfCBhIHwgYiB8XG58IDEgfCAyIHxcbicpOwogIGFzc2VydC5vayghaHRtbC5pbmNsdWRlcygnPHRhYmxlJykpOwp9KTsKCm9rKCdyZW5kZXI6IOihqOagvOWNleWFg+mHjOi9rOS5iSBIVE1MJywgKCkgPT4gewogIGNvbnN0IGh0bWwgPSBOTl9NRC5yZW5kZXIoJ3wgYSB8XG58IC0tLSB8XG58IDxzY3JpcHQ+eDwvc2NyaXB0PiB8XG4nKTsKICBhc3NlcnQub2soaHRtbC5pbmNsdWRlcygnJmx0O3NjcmlwdCZndDsnKSk7CiAgYXNzZXJ0Lm9rKCFodG1sLmluY2x1ZGVzKCc8c2NyaXB0PicpKTsKfSk7CgovLyAtLS0tLS0tLS0tIGluc2VydFRhYmxlTWFya2Rvd24gLS0tLS0tLS0tLQpvaygnaW5zZXJ0VGFibGVNYXJrZG93bjogM+WIlzLooYwnLCAoKSA9PiB7CiAgY29uc3QgdCA9IE5OX01ELmluc2VydFRhYmxlTWFya2Rvd24oMiwgMyk7CiAgY29uc3QgbGluZXMgPSB0LnNwbGl0KCdcbicpOwogIGFzc2VydC5zdHJpY3RFcXVhbChsaW5lcy5sZW5ndGgsIDQpOwogIC8vIOavj+ihjCAzIOWIlyDihpIgNCDkuKogfAogIGxpbmVzLmZvckVhY2goKGwpID0+IGFzc2VydC5zdHJpY3RFcXVhbCgobC5tYXRjaCgvXHwvZykgfHwgW10pLmxlbmd0aCwgNCkpOwp9KTsKCi8vIC0tLS0tLS0tLS0gdGFibGVPcCAtLS0tLS0tLS0tCmNvbnN0IFRBQkxFID0gJ+WJjeaWh1xufCBhIHwgYiB8XG58IC0tLSB8IC0tLSB8XG58IDEgfCAyIHxcbuWQjuaWhyc7CmNvbnN0IEhFQURFUl9BVCA9IFRBQkxFLmluZGV4T2YoJ3wgYScpOwpjb25zdCBEQVRBX0FUID0gVEFCTEUuaW5kZXhPZignfCAxJyk7CgpvaygndGFibGVPcDogcm93LWFkZCDlnKjooajmnKvlsL7liqDnqbrooYwnLCAoKSA9PiB7CiAgY29uc3QgcmVzID0gTk5fTUQudGFibGVPcChUQUJMRSwgREFUQV9BVCwgJ3Jvdy1hZGQnKTsKICBhc3NlcnQub2socmVzLm9rKTsKICBjb25zdCBsaW5lcyA9IHJlcy50ZXh0LnNwbGl0KCdcbicpOwogIGNvbnN0IGlkeCA9IGxpbmVzLmZpbmRJbmRleCgobCkgPT4gbCA9PT0gJ3wgMSB8IDIgfCcpOwogIGFzc2VydC5zdHJpY3RFcXVhbChsaW5lc1tpZHggKyAxXSwgJ3wgIHwgIHwnKTsKfSk7CgpvaygndGFibGVPcDogcm93LWRlbCDliKDlhYnmoIfmiYDlnKjmlbDmja7ooYwnLCAoKSA9PiB7CiAgY29uc3QgcmVzID0gTk5fTUQudGFibGVPcChUQUJMRSwgREFUQV9BVCwgJ3Jvdy1kZWwnKTsKICBhc3NlcnQub2socmVzLm9rKTsKICBhc3NlcnQub2soIXJlcy50ZXh0LmluY2x1ZGVzKCd8IDEgfCAyIHwnKSk7CiAgYXNzZXJ0Lm9rKHJlcy50ZXh0LmluY2x1ZGVzKCd8IGEgfCBiIHwnKSk7Cn0pOwoKb2soJ3RhYmxlT3A6IGNvbC1hZGQg5Zyo5YWJ5qCH5YiX5Y+z5L6n5Yqg5YiXJywgKCkgPT4gewogIGNvbnN0IHJlcyA9IE5OX01ELnRhYmxlT3AoVEFCTEUsIERBVEFfQVQgKyAzLCAnY29sLWFkZCcpOyAvLyDlhYnmoIflnKggYS8xIOWIl+WGhQogIGFzc2VydC5vayhyZXMub2spOwogIGNvbnN0IGxpbmVzID0gcmVzLnRleHQuc3BsaXQoJ1xuJyk7CiAgYXNzZXJ0LnN0cmljdEVxdWFsKGxpbmVzWzFdLCAnfCBhIHwgYiB8ICB8Jyk7IC8vIOihqOWktOihpeWIlwogIGFzc2VydC5zdHJpY3RFcXVhbChsaW5lc1syXSwgJ3wgLS0tIHwgLS0tIHwgLS0tIHwnKTsKfSk7CgpvaygndGFibGVPcDogY29sLWRlbCDliKDlhYnmoIfmiYDlnKjliJcnLCAoKSA9PiB7CiAgY29uc3QgcmVzID0gTk5fTUQudGFibGVPcChUQUJMRSwgREFUQV9BVCwgJ2NvbC1kZWwnKTsgLy8g5YWJ5qCH5Zyo56ys5LiA5YiXCiAgYXNzZXJ0Lm9rKHJlcy5vayk7CiAgY29uc3QgbGluZXMgPSByZXMudGV4dC5zcGxpdCgnXG4nKTsKICBhc3NlcnQuc3RyaWN0RXF1YWwobGluZXNbMV0sICd8IGIgfCcpOwogIGFzc2VydC5zdHJpY3RFcXVhbChsaW5lc1szXSwgJ3wgMiB8Jyk7Cn0pOwoKb2soJ3RhYmxlT3A6IGNvbC1kZWwg5pyA5ZCO5LiA5YiXIOKGkiDliKDmlbTooagnLCAoKSA9PiB7CiAgY29uc3Qgb25lID0gJ3wgeCB8XG58IC0tLSB8XG58IDEgfCc7CiAgY29uc3QgcmVzID0gTk5fTUQudGFibGVPcChvbmUsIDIsICdjb2wtZGVsJyk7CiAgYXNzZXJ0Lm9rKHJlcy5vayk7CiAgYXNzZXJ0Lm9rKCFyZXMudGV4dC5pbmNsdWRlcygneCcpKTsKfSk7CgpvaygndGFibGVPcDog5YWJ5qCH5LiN5Zyo6KGo5YaF6L+U5ZueIHJlYXNvbicsICgpID0+IHsKICBjb25zdCByZXMgPSBOTl9NRC50YWJsZU9wKCdoZWxsbyB3b3JsZCcsIDMsICdyb3ctYWRkJyk7CiAgYXNzZXJ0Lm9rKCFyZXMub2spOwogIGFzc2VydC5vayhyZXMucmVhc29uLmluY2x1ZGVzKCflhYnmoIfkuI3lnKjooajmoLzlhoUnKSk7Cn0pOwoKb2soJ3RhYmxlT3A6IHJvdy1kZWwg5YWJ5qCH5Zyo6KGo5aS05LiU5peg5pWw5o2u6KGMIOKGkiDliKDmlbTooagnLCAoKSA9PiB7CiAgY29uc3QgdCA9ICd8IHggfCB5IHxcbnwgLS0tIHwgLS0tIHwnOwogIGNvbnN0IHJlcyA9IE5OX01ELnRhYmxlT3AodCwgMiwgJ3Jvdy1kZWwnKTsKICBhc3NlcnQub2socmVzLm9rKTsKICBhc3NlcnQub2soIXJlcy50ZXh0LmluY2x1ZGVzKCd4JykpOwp9KTsKCm9rKCd0YWJsZU9wOiDlop7liJflkI7muLLmn5Pku43mraPluLgnLCAoKSA9PiB7CiAgY29uc3QgcmVzID0gTk5fTUQudGFibGVPcChUQUJMRSwgREFUQV9BVCwgJ2NvbC1hZGQnKTsKICBjb25zdCBodG1sID0gTk5fTUQucmVuZGVyKHJlcy50ZXh0KTsKICBhc3NlcnQub2soaHRtbC5pbmNsdWRlcygnPHRkPjwvdGQ+JykpOwp9KTsKCi8vIC0tLS0tLS0tLS0gZnNXcmFwIC0tLS0tLS0tLS0Kb2soJ2ZzV3JhcDog6YCJ5Yy65YyF6KO5IGxhcmdlJywgKCkgPT4gewogIGNvbnN0IHQgPSAnaGVsbG8gYmlnIHRleHQnOwogIGNvbnN0IHJlcyA9IE5OX01ELmZzV3JhcCh0LCA2LCA5LCAnbGFyZ2UnKTsKICBhc3NlcnQuc3RyaWN0RXF1YWwocmVzLnRleHQsICdoZWxsbyA8c3BhbiBzdHlsZT0iZm9udC1zaXplOmxhcmdlIj5iaWc8L3NwYW4+IHRleHQnKTsKICBhc3NlcnQuc3RyaWN0RXF1YWwocmVzLnRleHQuc2xpY2UocmVzLnN0YXJ0LCByZXMuZW5kKSwgJ2JpZycpOwp9KTsKCm9rKCdmc1dyYXA6IOWGjeWMheWQjOWtl+WPtyDihpIg5Y+W5raIJywgKCkgPT4gewogIGNvbnN0IHdyYXBwZWQgPSAnaGVsbG8gPHNwYW4gc3R5bGU9ImZvbnQtc2l6ZTpsYXJnZSI+YmlnPC9zcGFuPiB0ZXh0JzsKICBjb25zdCBzID0gd3JhcHBlZC5pbmRleE9mKCdiaWcnKTsKICBjb25zdCByZXMgPSBOTl9NRC5mc1dyYXAod3JhcHBlZCwgcywgcyArIDMsICdsYXJnZScpOwogIGFzc2VydC5zdHJpY3RFcXVhbChyZXMudGV4dCwgJ2hlbGxvIGJpZyB0ZXh0Jyk7Cn0pOwoKb2soJ2ZzV3JhcDog6YCJ5Yy65ZCrIHNwYW4g5pW05L2TIOKGkiDlj5bmtognLCAoKSA9PiB7CiAgY29uc3Qgd3JhcHBlZCA9ICc8c3BhbiBzdHlsZT0iZm9udC1zaXplOnNtYWxsIj54PC9zcGFuPic7CiAgY29uc3QgcmVzID0gTk5fTUQuZnNXcmFwKHdyYXBwZWQsIDAsIHdyYXBwZWQubGVuZ3RoLCAnc21hbGwnKTsKICBhc3NlcnQuc3RyaWN0RXF1YWwocmVzLnRleHQsICd4Jyk7Cn0pOwoKb2soJ2ZzV3JhcDogc21hbGzihpJsYXJnZSDliIfmjaLvvIjliaXml6flo7PljIXmlrDlo7PvvIknLCAoKSA9PiB7CiAgY29uc3Qgd3JhcHBlZCA9ICc8c3BhbiBzdHlsZT0iZm9udC1zaXplOnNtYWxsIj54PC9zcGFuPic7CiAgY29uc3QgcmVzID0gTk5fTUQuZnNXcmFwKHdyYXBwZWQsIDAsIHdyYXBwZWQubGVuZ3RoLCAnbGFyZ2UnKTsKICBhc3NlcnQuc3RyaWN0RXF1YWwocmVzLnRleHQsICc8c3BhbiBzdHlsZT0iZm9udC1zaXplOmxhcmdlIj54PC9zcGFuPicpOwp9KTsKCm9rKCdmc1dyYXA6IOaXoOmAieWMuuaPkuWNoOS9jeaWh+WtlycsICgpID0+IHsKICBjb25zdCByZXMgPSBOTl9NRC5mc1dyYXAoJ2FiJywgMSwgMSwgJ3hsYXJnZScpOwogIGFzc2VydC5vayhyZXMudGV4dC5pbmNsdWRlcygnPHNwYW4gc3R5bGU9ImZvbnQtc2l6ZTp4bGFyZ2UiPuaWh+Wtlzwvc3Bhbj4nKSk7Cn0pOwoKb2soJ2ZzV3JhcDog5riy5p+T5oGi5aSN5Li6IGZzLSogY2xhc3MnLCAoKSA9PiB7CiAgY29uc3QgaHRtbCA9IE5OX01ELnJlbmRlcignYSA8c3BhbiBzdHlsZT0iZm9udC1zaXplOmxhcmdlIj5iaWc8L3NwYW4+IGInKTsKICBhc3NlcnQub2soaHRtbC5pbmNsdWRlcygnPHNwYW4gY2xhc3M9ImZzLWxhcmdlIj5iaWc8L3NwYW4+JykpOwp9KTsKCm9rKCdmc1dyYXA6IOWFtuS7liBIVE1MIOS7jeiiq+i9rOS5iScsICgpID0+IHsKICBjb25zdCBodG1sID0gTk5fTUQucmVuZGVyKCc8c3BhbiBzdHlsZT0iZm9udC1zaXplOmh1Z2UiPng8L3NwYW4+IDxiPnk8L2I+Jyk7CiAgYXNzZXJ0Lm9rKCFodG1sLmluY2x1ZGVzKCc8Yj4nKSk7CiAgYXNzZXJ0Lm9rKGh0bWwuaW5jbHVkZXMoJyZsdDtiJmd0OycpKTsKfSk7CgpvaygndGV4dCgpOiDmkZjopoHliaXnprvlrZflj7cgc3BhbicsICgpID0+IHsKICBjb25zdCB0ID0gTk5fTUQudGV4dCgn5YmNIDxzcGFuIHN0eWxlPSJmb250LXNpemU6bGFyZ2UiPuWkp+Wtlzwvc3Bhbj4g5ZCOJyk7CiAgYXNzZXJ0LnN0cmljdEVxdWFsKHQsICfliY0g5aSn5a2XIOWQjicpOwp9KTsKCm9rKCdyZW5kZXI6IOWtl+WPt+W1jOWll+WKoOeyl+WFseWtmCcsICgpID0+IHsKICBjb25zdCBodG1sID0gTk5fTUQucmVuZGVyKCc8c3BhbiBzdHlsZT0iZm9udC1zaXplOmxhcmdlIj4qKueylyoqPC9zcGFuPicpOwogIGFzc2VydC5vayhodG1sLmluY2x1ZGVzKCdmcy1sYXJnZScpKTsKICBhc3NlcnQub2soaHRtbC5pbmNsdWRlcygnPHN0cm9uZz7nspc8L3N0cm9uZz4nKSk7Cn0pOwoKY29uc29sZS5sb2coJ1xuJyArIHBhc3NlZCArICcgYXNzZXJ0aW9ucyBwYXNzZWQnKTsK
+'use strict';
+/* 桩测：NN_MD 表格渲染 / tableOp 增删行列 / fsWrap 字号包裹 / text() 剥离 */
+const assert = require('node:assert');
+const NN_MD = require('../static/md.js');
+
+let passed = 0;
+function ok(name, fn) {
+  fn();
+  passed += 1;
+  console.log('ok - ' + name);
+}
+
+// ---------- 渲染 ----------
+ok('render: 基本表格 → <table>', () => {
+  const html = NN_MD.render('| 甲 | 乙 |\n| --- | --- |\n| 1 | 2 |\n');
+  assert.ok(html.includes('<table class="md-table">'));
+  assert.ok(html.includes('<th>甲</th>'));
+  assert.ok(html.includes('<td>1</td>'));
+  assert.ok(html.includes('<td>2</td>'));
+});
+
+ok('render: 对齐标记 :---: / ---:', () => {
+  const html = NN_MD.render('| a | b |\n| :---: | ---: |\n| 1 | 2 |\n');
+  assert.ok(html.includes('<th class="md-al-center">a</th>'));
+  assert.ok(html.includes('<th class="md-al-right">b</th>'));
+  assert.ok(html.includes('<td class="md-al-center">1</td>'));
+});
+
+ok('render: 非表格行（无分隔行）不当表格', () => {
+  const html = NN_MD.render('| a | b |\n| 1 | 2 |\n');
+  assert.ok(!html.includes('<table'));
+});
+
+ok('render: 表格单元里转义 HTML', () => {
+  const html = NN_MD.render('| a |\n| --- |\n| <script>x</script> |\n');
+  assert.ok(html.includes('&lt;script&gt;'));
+  assert.ok(!html.includes('<script>'));
+});
+
+// ---------- insertTableMarkdown ----------
+ok('insertTableMarkdown: 3列2行', () => {
+  const t = NN_MD.insertTableMarkdown(2, 3);
+  const lines = t.split('\n');
+  assert.strictEqual(lines.length, 4);
+  // 每行 3 列 → 4 个 |
+  lines.forEach((l) => assert.strictEqual((l.match(/\|/g) || []).length, 4));
+});
+
+// ---------- tableOp ----------
+const TABLE = '前文\n| a | b |\n| --- | --- |\n| 1 | 2 |\n后文';
+const HEADER_AT = TABLE.indexOf('| a');
+const DATA_AT = TABLE.indexOf('| 1');
+
+ok('tableOp: row-add 在表末尾加空行', () => {
+  const res = NN_MD.tableOp(TABLE, DATA_AT, 'row-add');
+  assert.ok(res.ok);
+  const lines = res.text.split('\n');
+  const idx = lines.findIndex((l) => l === '| 1 | 2 |');
+  assert.strictEqual(lines[idx + 1], '|  |  |');
+});
+
+ok('tableOp: row-del 删光标所在数据行', () => {
+  const res = NN_MD.tableOp(TABLE, DATA_AT, 'row-del');
+  assert.ok(res.ok);
+  assert.ok(!res.text.includes('| 1 | 2 |'));
+  assert.ok(res.text.includes('| a | b |'));
+});
+
+ok('tableOp: col-add 在光标列右侧加列', () => {
+  const res = NN_MD.tableOp(TABLE, DATA_AT + 3, 'col-add'); // 光标在 a/1 列内
+  assert.ok(res.ok);
+  const lines = res.text.split('\n');
+  assert.strictEqual(lines[1], '| a | b |  |'); // 表头补列
+  assert.strictEqual(lines[2], '| --- | --- | --- |');
+});
+
+ok('tableOp: col-del 删光标所在列', () => {
+  const res = NN_MD.tableOp(TABLE, DATA_AT, 'col-del'); // 光标在第一列
+  assert.ok(res.ok);
+  const lines = res.text.split('\n');
+  assert.strictEqual(lines[1], '| b |');
+  assert.strictEqual(lines[3], '| 2 |');
+});
+
+ok('tableOp: col-del 最后一列 → 删整表', () => {
+  const one = '| x |\n| --- |\n| 1 |';
+  const res = NN_MD.tableOp(one, 2, 'col-del');
+  assert.ok(res.ok);
+  assert.ok(!res.text.includes('x'));
+});
+
+ok('tableOp: 光标不在表内返回 reason', () => {
+  const res = NN_MD.tableOp('hello world', 3, 'row-add');
+  assert.ok(!res.ok);
+  assert.ok(res.reason.includes('光标不在表格内'));
+});
+
+ok('tableOp: row-del 光标在表头且无数据行 → 删整表', () => {
+  const t = '| x | y |\n| --- | --- |';
+  const res = NN_MD.tableOp(t, 2, 'row-del');
+  assert.ok(res.ok);
+  assert.ok(!res.text.includes('x'));
+});
+
+ok('tableOp: 增列后渲染仍正常', () => {
+  const res = NN_MD.tableOp(TABLE, DATA_AT, 'col-add');
+  const html = NN_MD.render(res.text);
+  assert.ok(html.includes('<td></td>'));
+});
+
+// ---------- fsWrap ----------
+ok('fsWrap: 选区包裹 large', () => {
+  const t = 'hello big text';
+  const res = NN_MD.fsWrap(t, 6, 9, 'large');
+  assert.strictEqual(res.text, 'hello <span style="font-size:large">big</span> text');
+  assert.strictEqual(res.text.slice(res.start, res.end), 'big');
+});
+
+ok('fsWrap: 再包同字号 → 取消', () => {
+  const wrapped = 'hello <span style="font-size:large">big</span> text';
+  const s = wrapped.indexOf('big');
+  const res = NN_MD.fsWrap(wrapped, s, s + 3, 'large');
+  assert.strictEqual(res.text, 'hello big text');
+});
+
+ok('fsWrap: 选区含 span 整体 → 取消', () => {
+  const wrapped = '<span style="font-size:small">x</span>';
+  const res = NN_MD.fsWrap(wrapped, 0, wrapped.length, 'small');
+  assert.strictEqual(res.text, 'x');
+});
+
+ok('fsWrap: small→large 切换（剥旧壳包新壳）', () => {
+  const wrapped = '<span style="font-size:small">x</span>';
+  const res = NN_MD.fsWrap(wrapped, 0, wrapped.length, 'large');
+  assert.strictEqual(res.text, '<span style="font-size:large">x</span>');
+});
+
+ok('fsWrap: 无选区插占位文字', () => {
+  const res = NN_MD.fsWrap('ab', 1, 1, 'xlarge');
+  assert.ok(res.text.includes('<span style="font-size:xlarge">文字</span>'));
+});
+
+ok('fsWrap: 渲染恢复为 fs-* class', () => {
+  const html = NN_MD.render('a <span style="font-size:large">big</span> b');
+  assert.ok(html.includes('<span class="fs-large">big</span>'));
+});
+
+ok('fsWrap: 其他 HTML 仍被转义', () => {
+  const html = NN_MD.render('<span style="font-size:huge">x</span> <b>y</b>');
+  assert.ok(!html.includes('<b>'));
+  assert.ok(html.includes('&lt;b&gt;'));
+});
+
+ok('text(): 摘要剥离字号 span', () => {
+  const t = NN_MD.text('前 <span style="font-size:large">大字</span> 后');
+  assert.strictEqual(t, '前 大字 后');
+});
+
+ok('render: 字号嵌套加粗共存', () => {
+  const html = NN_MD.render('<span style="font-size:large">**粗**</span>');
+  assert.ok(html.includes('fs-large'));
+  assert.ok(html.includes('<strong>粗</strong>'));
+});
+
+console.log('\n' + passed + ' assertions passed');

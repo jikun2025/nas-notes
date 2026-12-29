@@ -1,1 +1,81 @@
-J3VzZSBzdHJpY3QnOwovLyDnmbvlvZXpobUgVUkg5Zue5b2S77ya6ZqQ6JeP5a2X5q615b+F6aG755yf55qE5LiN5pi+56S677yb5riF5bqT5YWl5Y+j5b+F6aG75pi+6JGX6K2m56S65LiU6ZyA5omL5Yqo56Gu6K6k44CCCi8vIOe6r+mdmeaAgeajgOafpe+8jOmbtuS+nei1luOAgui/kOihjO+8mm5vZGUgdG9vbHMvdGVzdF9sb2dpbl91aS5qcwoKY29uc3QgZnMgPSByZXF1aXJlKCdmcycpOwpjb25zdCBwYXRoID0gcmVxdWlyZSgncGF0aCcpOwpjb25zdCBhc3NlcnQgPSByZXF1aXJlKCdub2RlOmFzc2VydCcpOwoKY29uc3QgUk9PVCA9IHBhdGguam9pbihfX2Rpcm5hbWUsICcuLicpOwpjb25zdCByZWFkID0gKG5hbWUpID0+IGZzLnJlYWRGaWxlU3luYyhwYXRoLmpvaW4oUk9PVCwgJ3N0YXRpYycsIG5hbWUpLCAndXRmOCcpOwpjb25zdCBodG1sID0gcmVhZCgnaW5kZXguaHRtbCcpOwpjb25zdCBjc3MgPSByZWFkKCdzdHlsZS5jc3MnKTsKY29uc3QgYXBwID0gcmVhZCgnYXBwLmpzJyk7CmNvbnN0IHN3ID0gcmVhZCgnc3cuanMnKTsKY29uc3Qgc2VydmVyID0gZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihST09ULCAnc2VydmVyLnB5JyksICd1dGY4Jyk7CgpsZXQgcGFzcyA9IDA7CmZ1bmN0aW9uIG9rKG5hbWUsIGZuKSB7CiAgdHJ5IHsgZm4oKTsgcGFzcysrOyBjb25zb2xlLmxvZygnICBQQVNTICcgKyBuYW1lKTsgfQogIGNhdGNoIChlKSB7IGNvbnNvbGUuZXJyb3IoJyAgRkFJTCAnICsgbmFtZSArICc6ICcgKyBlLm1lc3NhZ2UpOyBwcm9jZXNzLmV4aXRDb2RlID0gMTsgfQp9Cgpvaygn56Gu6K6k5a+G56CB5qCH562+5LiO6L6T5YWl5qGG6buY6K6kIGhpZGRlbicsICgpID0+IHsKICBhc3NlcnQubWF0Y2goaHRtbCwgL2lkPSJjb25maXJtTGFiZWwiW14+XSpcc2hpZGRlbi8pOwogIGFzc2VydC5tYXRjaChodG1sLCAvaWQ9ImNvbmZpcm1JbnB1dCJbXj5dKlxzaGlkZGVuLyk7Cn0pOwoKb2soJ+mUgeWxj+WMuiBbaGlkZGVuXSDkuI3ooqsgbGFiZWx7ZGlzcGxheTpibG9ja30g6KaG55uWJywgKCkgPT4gewogIGFzc2VydC5tYXRjaChjc3MsIC9cLmxvY2stY2FyZCBcW2hpZGRlblxdXHMqXHtccypkaXNwbGF5OlxzKm5vbmVccyohaW1wb3J0YW50Lyk7Cn0pOwoKb2soJ+a4heW6k+mdouadv+m7mOiupOmakOiXjycsICgpID0+IHsKICBhc3NlcnQubWF0Y2goaHRtbCwgL2lkPSJyZXNldFBhbmVsIltePl0qXHNoaWRkZW4vKTsKfSk7Cgpvaygn5riF5bqT6K2m56S65YaZ5piO5Yig6Zmk5YWo6YOo5pWw5o2u5LiU6LSm5Y+35a+G56CB5LiN5Y+YJywgKCkgPT4gewogIGNvbnN0IHBhbmVsID0gaHRtbC5zbGljZShodG1sLmluZGV4T2YoJ2lkPSJyZXNldFBhbmVsIicpLCBodG1sLmluZGV4T2YoJ2lkPSJyZXNldFBhbmVsIicpICsgOTAwKTsKICBhc3NlcnQubWF0Y2gocGFuZWwsIC/lhajpg6jkvr/nrb7jgIHlm77niYflkozlvZXpn7MvKTsKICBhc3NlcnQubWF0Y2gocGFuZWwsIC/otKbmiLflkI3lkozlr4bnoIHkuI3kvJrmlLnlj5gvKTsKfSk7Cgpvaygn5riF5bqT6ZyA5omL5Yqo6L6T5YWl44CM5riF56m65pWw5o2u44CNJywgKCkgPT4gewogIGNvbnN0IGJsb2NrID0gYXBwLnNsaWNlKGFwcC5pbmRleE9mKCJlbHMucmVzZXRWYXVsdENvbmZpcm1CdG4uYWRkRXZlbnRMaXN0ZW5lciIpLCBhcHAuaW5kZXhPZignLy8g6K6+572u5YaF6Ieq5Yqp5pS56LSm5oi35ZCNJykpOwogIGFzc2VydC5tYXRjaChibG9jaywgLyE9PSAn5riF56m65pWw5o2uJy8pOwogIGFzc2VydC5kb2VzTm90TWF0Y2goYmxvY2ssIC93aW5kb3dcLmNvbmZpcm18XGJjb25maXJtXCgvKTsKfSk7Cgpvaygn5pyN5Yqh56uv5riF5bqT5Y+q5YigIHZhdWx0IOS4jiBub3Rlc++8jOS4jeWKqCBhY2NvdW50cycsICgpID0+IHsKICBjb25zdCBibG9jayA9IHNlcnZlci5zbGljZShzZXJ2ZXIuaW5kZXhPZignaWYgcGF0aCA9PSAiL2FwaS92YXVsdCInKSwgc2VydmVyLmluZGV4T2YoJ2lmIHBhdGggPT0gIi9hcGkvdmF1bHQiJykgKyA4MDApOwogIGFzc2VydC5tYXRjaChibG9jaywgL0RFTEVURSBGUk9NIG1ldGEgV0hFUkUga2V5ID0gJ3ZhdWx0Jy8pOwogIGFzc2VydC5tYXRjaChibG9jaywgL0RFTEVURSBGUk9NIG5vdGVzLyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChibG9jaywgL0RFTEVURSBGUk9NIGFjY291bnRzLyk7Cn0pOwoKb2soJ1NlcnZpY2UgV29ya2VyIOe8k+WtmOW3suWNh+eJiCcsICgpID0+IHsKICBjb25zdCBjYWNoZWQgPSBOdW1iZXIoKC9jb25zdCBDQUNIRSA9ICduYXMtbm90ZXMtdihcZCspJy8uZXhlYyhzdykgfHwgWzAsICcwJ10pWzFdKTsKICBhc3NlcnQub2soY2FjaGVkID49IDI1LCAnQ0FDSEUg54mI5pys6ZyAID49IDI177yM5b2T5YmNICcgKyBjYWNoZWQpOwp9KTsKCm9rKCfnmbvlvZXpobXmnIkgTkFTIOWcsOWdgOahhuS4lOm7mOiupOmakOiXj++8iOS7heWuieWNk+Wjs+aYvuekuu+8iScsICgpID0+IHsKICBhc3NlcnQubWF0Y2goaHRtbCwgL2lkPSJsb2NrU2VydmVyQmxvY2siW14+XSpcc2hpZGRlbi8pOwogIGFzc2VydC5tYXRjaChodG1sLCAvaWQ9ImxvY2tTZXJ2ZXJJbnB1dCIvKTsKICBhc3NlcnQubWF0Y2goYXBwLCAvZWxzXC5sb2NrU2VydmVyQmxvY2tcLmhpZGRlbiA9ICFhcGkvKTsKfSk7Cgpvaygn55m75b2V5YmN5YWI5oqKIE5BUyDlnLDlnYDlhpnov5vljp/nlJ/phY3nva7vvIzlho3lj5HnmbvlvZXor7fmsYInLCAoKSA9PiB7CiAgY29uc3QgYmxvY2sgPSBhcHAuc2xpY2UoYXBwLmluZGV4T2YoJ2FzeW5jIGZ1bmN0aW9uIGhhbmRsZVVubG9jaygpJyksIGFwcC5pbmRleE9mKCdhc3luYyBmdW5jdGlvbiBjaGVja0xlZ2FjeVZlcmlmaWVyJykpOwogIGNvbnN0IHNhdmVBdCA9IGJsb2NrLmluZGV4T2YoJ3NhdmVTZXJ2ZXJGcm9tTG9ja0lucHV0KCknKTsKICBjb25zdCBsb2dpbkF0ID0gYmxvY2suaW5kZXhPZigndW5sb2NrT25saW5lKCcpOwogIGFzc2VydC5vayhzYXZlQXQgPiAwLCAnaGFuZGxlVW5sb2NrIOacquiwg+eUqCBzYXZlU2VydmVyRnJvbUxvY2tJbnB1dCcpOwogIGFzc2VydC5vayhsb2dpbkF0ID4gc2F2ZUF0LCAn5L+d5a2Y5Zyw5Z2A5b+F6aG75pep5LqO55m75b2V6K+35rGCJyk7Cn0pOwoKb2soJ05BUyDlnLDlnYDlvZLkuIDljJbvvJrooaUgaHR0cHM6Ly/jgIHljrvlsL7mlpzmnaDjgIHmi5Lnu53luKbot6/lvoQnLCAoKSA9PiB7CiAgY29uc3QgYmxvY2sgPSBhcHAuc2xpY2UoYXBwLmluZGV4T2YoJ2Z1bmN0aW9uIG5vcm1hbGl6ZVNlcnZlclVybCcpLCBhcHAuaW5kZXhPZignZnVuY3Rpb24gZmlsbExvY2tTZXJ2ZXJJbnB1dCcpKTsKICBhc3NlcnQubWF0Y2goYmxvY2ssIC92YWx1ZSA9ICdodHRwczpcL1wvJyBcKyB2YWx1ZS8pOwogIGFzc2VydC5tYXRjaChibG9jaywgL3JlcGxhY2VcKFwvXFxcL1wrXCRcLywgJydcKS8pOwogIGFzc2VydC5tYXRjaChibG9jaywgL1xeaHR0cHNcPy8pOwp9KTsKCmNvbnNvbGUubG9nKCdcbmxvZ2luIFVJIHRlc3RzOiAnICsgcGFzcyArICcgcGFzcycpOwo=
+'use strict';
+// 登录页 UI 回归：隐藏字段必须真的不显示；清库入口必须显著警示且需手动确认。
+// 纯静态检查，零依赖。运行：node tools/test_login_ui.js
+
+const fs = require('fs');
+const path = require('path');
+const assert = require('node:assert');
+
+const ROOT = path.join(__dirname, '..');
+const read = (name) => fs.readFileSync(path.join(ROOT, 'static', name), 'utf8');
+const html = read('index.html');
+const css = read('style.css');
+const app = read('app.js');
+const sw = read('sw.js');
+const server = fs.readFileSync(path.join(ROOT, 'server.py'), 'utf8');
+
+let pass = 0;
+function ok(name, fn) {
+  try { fn(); pass++; console.log('  PASS ' + name); }
+  catch (e) { console.error('  FAIL ' + name + ': ' + e.message); process.exitCode = 1; }
+}
+
+ok('确认密码标签与输入框默认 hidden', () => {
+  assert.match(html, /id="confirmLabel"[^>]*\shidden/);
+  assert.match(html, /id="confirmInput"[^>]*\shidden/);
+});
+
+ok('锁屏区 [hidden] 不被 label{display:block} 覆盖', () => {
+  assert.match(css, /\.lock-card \[hidden\]\s*\{\s*display:\s*none\s*!important/);
+});
+
+ok('清库面板默认隐藏', () => {
+  assert.match(html, /id="resetPanel"[^>]*\shidden/);
+});
+
+ok('清库警示写明删除全部数据且账号密码不变', () => {
+  const panel = html.slice(html.indexOf('id="resetPanel"'), html.indexOf('id="resetPanel"') + 900);
+  assert.match(panel, /全部便签、图片和录音/);
+  assert.match(panel, /账户名和密码不会改变/);
+});
+
+ok('清库需手动输入「清空数据」', () => {
+  const block = app.slice(app.indexOf("els.resetVaultConfirmBtn.addEventListener"), app.indexOf('// 设置内自助改账户名'));
+  assert.match(block, /!== '清空数据'/);
+  assert.doesNotMatch(block, /window\.confirm|\bconfirm\(/);
+});
+
+ok('服务端清库只删 vault 与 notes，不动 accounts', () => {
+  const block = server.slice(server.indexOf('if path == "/api/vault"'), server.indexOf('if path == "/api/vault"') + 800);
+  assert.match(block, /DELETE FROM meta WHERE key = 'vault'/);
+  assert.match(block, /DELETE FROM notes/);
+  assert.doesNotMatch(block, /DELETE FROM accounts/);
+});
+
+ok('Service Worker 缓存已升版', () => {
+  const cached = Number((/const CACHE = 'nas-notes-v(\d+)'/.exec(sw) || [0, '0'])[1]);
+  assert.ok(cached >= 25, 'CACHE 版本需 >= 25，当前 ' + cached);
+});
+
+ok('登录页有 NAS 地址框且默认隐藏（仅安卓壳显示）', () => {
+  assert.match(html, /id="lockServerBlock"[^>]*\shidden/);
+  assert.match(html, /id="lockServerInput"/);
+  assert.match(app, /els\.lockServerBlock\.hidden = !api/);
+});
+
+ok('登录前先把 NAS 地址写进原生配置，再发登录请求', () => {
+  const block = app.slice(app.indexOf('async function handleUnlock()'), app.indexOf('async function checkLegacyVerifier'));
+  const saveAt = block.indexOf('saveServerFromLockInput()');
+  const loginAt = block.indexOf('unlockOnline(');
+  assert.ok(saveAt > 0, 'handleUnlock 未调用 saveServerFromLockInput');
+  assert.ok(loginAt > saveAt, '保存地址必须早于登录请求');
+});
+
+ok('NAS 地址归一化：补 https://、去尾斜杠、拒绝带路径', () => {
+  const block = app.slice(app.indexOf('function normalizeServerUrl'), app.indexOf('function fillLockServerInput'));
+  assert.match(block, /value = 'https:\/\/' \+ value/);
+  assert.match(block, /replace\(\/\\\/\+\$\/, ''\)/);
+  assert.match(block, /\^https\?/);
+});
+
+console.log('\nlogin UI tests: ' + pass + ' pass');

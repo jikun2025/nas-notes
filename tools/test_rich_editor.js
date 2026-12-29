@@ -1,1 +1,245 @@
-J3VzZSBzdHJpY3QnOw0KLy8g5a+M5paH5pys57yW6L6R5Zmo5Zue5b2S77ya6Z2Z5oCB57uT5p6EICsgSFRNTOKGkk1hcmtkb3duIOW+gOi/lOeos+WumuaAp++8iOecn+Wunua1j+iniOWZqOaJp+ihjO+8ieOAgg0KLy8g6Zu25L6d6LWW77ya5Y+q55SoIG5vZGUg5YaF572uIGh0dHAvZnMvY2hpbGRfcHJvY2Vzc++8jOa1j+iniOWZqOeUqOezu+e7n+iHquW4piBFZGdlL0Nocm9tZe+8iENEUCDlj5bnu5PmnpzvvInjgIINCi8vIOi/kOihjO+8mm5vZGUgdG9vbHMvdGVzdF9yaWNoX2VkaXRvci5qcw0KDQpjb25zdCBmcyA9IHJlcXVpcmUoJ2ZzJyk7DQpjb25zdCBwYXRoID0gcmVxdWlyZSgncGF0aCcpOw0KY29uc3QgaHR0cCA9IHJlcXVpcmUoJ2h0dHAnKTsNCmNvbnN0IG9zID0gcmVxdWlyZSgnb3MnKTsKY29uc3QgeyBzcGF3biB9ID0gcmVxdWlyZSgnY2hpbGRfcHJvY2VzcycpOw0KY29uc3QgYXNzZXJ0ID0gcmVxdWlyZSgnbm9kZTphc3NlcnQnKTsNCg0KY29uc3QgUk9PVCA9IHBhdGguam9pbihfX2Rpcm5hbWUsICcuLicpOw0KY29uc3QgcmVhZCA9IChuYW1lKSA9PiBmcy5yZWFkRmlsZVN5bmMocGF0aC5qb2luKFJPT1QsICdzdGF0aWMnLCBuYW1lKSwgJ3V0ZjgnKTsNCmNvbnN0IGh0bWwgPSByZWFkKCdpbmRleC5odG1sJyk7DQpjb25zdCBjc3MgPSByZWFkKCdzdHlsZS5jc3MnKTsNCmNvbnN0IGFwcCA9IHJlYWQoJ2FwcC5qcycpOw0KY29uc3Qgc3cgPSByZWFkKCdzdy5qcycpOw0KY29uc3QgaHRtbDJtZCA9IHJlYWQoJ2h0bWwybWQuanMnKTsNCmNvbnN0IG1kanMgPSByZWFkKCdtZC5qcycpOw0KDQpsZXQgcGFzcyA9IDA7DQpmdW5jdGlvbiBvayhuYW1lLCBmbikgew0KICB0cnkgeyBmbigpOyBwYXNzKys7IGNvbnNvbGUubG9nKCcgIFBBU1MgJyArIG5hbWUpOyB9DQogIGNhdGNoIChlcnJvcikgeyBjb25zb2xlLmVycm9yKCcgIEZBSUwgJyArIG5hbWUgKyAnOiAnICsgZXJyb3IubWVzc2FnZSk7IHByb2Nlc3MuZXhpdENvZGUgPSAxOyB9DQp9DQoNCi8vIC0tLS0tLS0tLS0g6Z2Z5oCB57uT5p6EIC0tLS0tLS0tLS0NCm9rKCflr4zmlofmnKznvJbovpHljLrlrZjlnKjlubbpu5jorqTlsZXnpLonLCAoKSA9PiB7DQogIGFzc2VydC5tYXRjaChodG1sLCAvPGRpdiBjbGFzcz0icmljaC1wYW5lIiBpZD0icmljaFBhbmUiPi8pOw0KICBhc3NlcnQubWF0Y2goaHRtbCwgL2lkPSJyaWNoRWRpdG9yIiBjbGFzcz0ibWQtcHJldmlldyByaWNoLWVkaXRvciIgY29udGVudGVkaXRhYmxlPSJ0cnVlIi8pOw0KICBhc3NlcnQubWF0Y2goY3NzLCAvYm9keTpub3RcKFwudmlldy1yaWNoXCkgXC5yaWNoLXBhbmVccypce1xzKmRpc3BsYXk6XHMqbm9uZS8pOw0KICBhc3NlcnQubWF0Y2goY3NzLCAvYm9keVwudmlldy1yaWNoIFwud3JpdGluZy1wYW5lXHMqXHtccypkaXNwbGF5OlxzKm5vbmUvKTsNCn0pOw0KDQpvaygn5Zub56eN6KeG5Zu+77ya5a+M5paH5pysIC8g5rqQ56CBIC8g5YiG5qCPIC8g6aKE6KeIJywgKCkgPT4gew0KICBbJ3JpY2gnLCAnc291cmNlJywgJ3NwbGl0JywgJ3ZpZXcnXS5mb3JFYWNoKCh2aWV3KSA9PiB7DQogICAgYXNzZXJ0Lm1hdGNoKGh0bWwsIG5ldyBSZWdFeHAoJ2RhdGEtdmlldz0iJyArIHZpZXcgKyAnIicpKTsNCiAgfSk7DQogIGFzc2VydC5tYXRjaChhcHAsIC9jb25zdCBWSUVXX01PREVTID0gXFsncmljaCcsICdzb3VyY2UnLCAnc3BsaXQnLCAndmlldydcXS8pOw0KICBhc3NlcnQubWF0Y2goYXBwLCAvZnVuY3Rpb24gaXNSaWNoTW9kZVwoXCkvKTsNCiAgYXNzZXJ0Lm1hdGNoKGFwcCwgL2Z1bmN0aW9uIGlzU291cmNlTW9kZVwoXCkvKTsNCn0pOw0KDQpvaygn6buY6K6k6KeG5Zu+6L+B56e75Yiw5a+M5paH5pys77yI6ICBIGVkaXQvc3BsaXQg5LiA5qyh5oCn6L+B56e777yJJywgKCkgPT4gew0KICBhc3NlcnQubWF0Y2goYXBwLCAvbm4tdmlldy12Mi8pOw0KICBhc3NlcnQubWF0Y2goYXBwLCAvY29uc3QgbGVnYWN5TWFwID0gXHsgZWRpdDogJ3NvdXJjZScsIHNwbGl0OiAncmljaCcgXH0vKTsNCiAgYXNzZXJ0Lm1hdGNoKGFwcCwgL2xvY2FsU3RvcmFnZVwuZ2V0SXRlbVwoJ25uLWRlZmF1bHQtdmlldydcKSBcfFx8ICdyaWNoJy8pOw0KfSk7DQoNCm9rKCflt6XlhbfmoI/lnKjlr4zmlofmnKzkuIvmlLkgRE9N77yM5LiN5o+S5YWlIE1hcmtkb3duIOespuWPtycsICgpID0+IHsNCiAgYXNzZXJ0Lm1hdGNoKGFwcCwgL2Z1bmN0aW9uIGhhbmRsZVJpY2hBY3Rpb25cKGtpbmRcKS8pOw0KICBhc3NlcnQubWF0Y2goYXBwLCAvaWYgXChpc1JpY2hNb2RlXChcKVwpIFx7IGhhbmRsZVJpY2hBY3Rpb25cKGtpbmRcKTsgc3luY0hlYWRpbmdTZWxlY3RcKFwpOyByZXR1cm47IFx9Lyk7DQogIC8vIOWKoOeyl+i1sCBleGVjQ29tbWFuZO+8jOiAjOS4jeaYryBhcHBseUFyb3VuZCgnKionLCcqKicpDQogIGNvbnN0IGJsb2NrID0gYXBwLnNsaWNlKGFwcC5pbmRleE9mKCdmdW5jdGlvbiBoYW5kbGVSaWNoQWN0aW9uJyksIGFwcC5pbmRleE9mKCdmdW5jdGlvbiByaWNoS2V5ZG93bicpKTsNCiAgYXNzZXJ0Lm1hdGNoKGJsb2NrLCAvcmljaEV4ZWNcKCdib2xkJ1wpLyk7DQogIGFzc2VydC5kb2VzTm90TWF0Y2goYmxvY2ssIC9hcHBseUFyb3VuZC8pOw0KICAvLyDngrnlt6XlhbfmoI/ml7bkuI3og73kuKLlpLEgY29udGVudGVkaXRhYmxlIOeahOmAieWMug0KICBhc3NlcnQubWF0Y2goYXBwLCAvZWxzXC5tZFRvb2xiYXJcLmFkZEV2ZW50TGlzdGVuZXJcKCdtb3VzZWRvd24nLyk7DQp9KTsNCg0Kb2soJ+WvjOaWh+acrOWGheWuueW6j+WIl+WMluWbniBNYXJrZG93biDlkI7otbDljp/mnInliqDlr4bkv53lrZgnLCAoKSA9PiB7DQogIGFzc2VydC5tYXRjaChodG1sLCAvPHNjcmlwdCBzcmM9IlwvaHRtbDJtZFwuanMiPjxcL3NjcmlwdD4vKTsNCiAgYXNzZXJ0Lm1hdGNoKGFwcCwgL2Z1bmN0aW9uIHJpY2hNYXJrZG93blwoXCkvKTsNCiAgYXNzZXJ0Lm1hdGNoKGFwcCwgL05OX0hUTUwyTURcLmZyb21Ob2RlXChlbHNcLnJpY2hFZGl0b3JcKS8pOw0KICBhc3NlcnQubWF0Y2goYXBwLCAvZnVuY3Rpb24gZmx1c2hSaWNoXChcKS8pOw0KICBhc3NlcnQubWF0Y2goYXBwLCAvcGxhaW5cLmJvZHkgPSBjdXJyZW50Qm9keU1kXChcKTsvKTsNCiAgYXNzZXJ0Lm1hdGNoKGFwcCwgL2Vsc1wucmljaEVkaXRvclwuYWRkRXZlbnRMaXN0ZW5lclwoJ2lucHV0Jy8pOw0KfSk7DQoNCm9rKCfnspjotLTlj6rmjqXlj5fnuq/mlofmnKzvvIzpgb/lhY3lpJbpg6ggSFRNTCDmsaHmn5Pkvr/nrb4nLCAoKSA9PiB7DQogIGFzc2VydC5tYXRjaChhcHAsIC9lbHNcLnJpY2hFZGl0b3JcLmFkZEV2ZW50TGlzdGVuZXJcKCdwYXN0ZScvKTsNCiAgYXNzZXJ0Lm1hdGNoKGFwcCwgL2dldERhdGFcKCd0ZXh0XC9wbGFpbidcKS8pOw0KICBhc3NlcnQubWF0Y2goYXBwLCAvZXZlbnRcLnByZXZlbnREZWZhdWx0XChcKTtccypcblxzKmNvbnN0IGRhdGEgPSBldmVudFwuY2xpcGJvYXJkRGF0YS8pOw0KfSk7DQoNCm9rKCfooajmoLzlnKjlr4zmlofmnKzph4znm7TmjqXmk43kvZwgRE9NIOihjOWIlycsICgpID0+IHsNCiAgYXNzZXJ0Lm1hdGNoKGFwcCwgL2Z1bmN0aW9uIGluc2VydFRhYmxlUmljaFwoY29scyA9IDMsIHJvd3MgPSAyXCkvKTsNCiAgYXNzZXJ0Lm1hdGNoKGFwcCwgL2Z1bmN0aW9uIHJpY2hUYWJsZU9wXChvcFwpLyk7DQogIGFzc2VydC5tYXRjaChhcHAsIC9jYXNlICdyb3ctYWRkJzogY2FzZSAncm93LWRlbCc6IGNhc2UgJ2NvbC1hZGQnOiBjYXNlICdjb2wtZGVsJzogcmljaFRhYmxlT3BcKGtpbmRcKTsgYnJlYWs7Lyk7DQp9KTsNCg0Kb2soJ+a6kOeggeWNleagj+iHquWKqOWinumrmO+8jOWOu+aOieebkuS4reebkua7muWKqCcsICgpID0+IHsNCiAgYXNzZXJ0Lm1hdGNoKGFwcCwgL2Z1bmN0aW9uIGF1dG9Hcm93Qm9keVwoXCkvKTsNCiAgYXNzZXJ0Lm1hdGNoKGNzcywgL2JvZHlcLnZpZXctc291cmNlIFwuYm9keS1pbnB1dFxzKlx7XHMqb3ZlcmZsb3c6XHMqaGlkZGVuLyk7DQp9KTsNCg0Kb2soJ+WbvueJh+a4suafk+W4piBkYXRhLWF0dO+8jOaJjeiDveW+gOi/lOaIkOWNoOS9jeespicsICgpID0+IHsNCiAgYXNzZXJ0Lm1hdGNoKG1kanMsIC9kYXRhLWF0dD0vKTsNCiAgYXNzZXJ0Lm1hdGNoKGh0bWwybWQsIC8hXFtcW2F0dDonIFwrIGF0dCBcKyAnXF1cXS8pOw0KfSk7DQoNCm9rKCdTZXJ2aWNlIFdvcmtlciDnvJPlrZjlt7LljYfniYjlubbnurPlhaUgaHRtbDJtZC5qcycsICgpID0+IHsNCiAgY29uc3QgY2FjaGVkVmVyID0gTnVtYmVyKCgvY29uc3QgQ0FDSEUgPSAnbmFzLW5vdGVzLXYoXGQrKScvLmV4ZWMoc3cpIHx8IFswLCAnMCddKVsxXSk7CiAgYXNzZXJ0Lm9rKGNhY2hlZFZlciA+PSAyNSwgJ0NBQ0hFIOeJiOacrOmcgCA+PSAyNe+8jOW9k+WJjSAnICsgY2FjaGVkVmVyKTsNCiAgYXNzZXJ0Lm1hdGNoKHN3LCAvJ1wvaHRtbDJtZFwuanMnLyk7DQp9KTsNCg0KLy8gLS0tLS0tLS0tLSDmtY/op4jlmajlvoDov5TmtYvor5UgLS0tLS0tLS0tLQ0KZnVuY3Rpb24gZmluZEJyb3dzZXIoKSB7DQogIGNvbnN0IGNhbmRpZGF0ZXMgPSBbDQogICAgJ0M6L1Byb2dyYW0gRmlsZXMgKHg4NikvTWljcm9zb2Z0L0VkZ2UvQXBwbGljYXRpb24vbXNlZGdlLmV4ZScsDQogICAgJ0M6L1Byb2dyYW0gRmlsZXMvTWljcm9zb2Z0L0VkZ2UvQXBwbGljYXRpb24vbXNlZGdlLmV4ZScsDQogICAgJ0M6L1Byb2dyYW0gRmlsZXMvR29vZ2xlL0Nocm9tZS9BcHBsaWNhdGlvbi9jaHJvbWUuZXhlJywNCiAgICAnQzovUHJvZ3JhbSBGaWxlcyAoeDg2KS9Hb29nbGUvQ2hyb21lL0FwcGxpY2F0aW9uL2Nocm9tZS5leGUnDQogIF07DQogIHJldHVybiBjYW5kaWRhdGVzLmZpbmQoKGZpbGUpID0+IHsgdHJ5IHsgcmV0dXJuIGZzLmV4aXN0c1N5bmMoZmlsZSk7IH0gY2F0Y2ggKGUpIHsgcmV0dXJuIGZhbHNlOyB9IH0pIHx8ICcnOw0KfQ0KDQpmdW5jdGlvbiBodHRwSnNvbih1cmwpIHsNCiAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlLCByZWplY3QpID0+IHsNCiAgICBodHRwLmdldCh1cmwsIChyZXMpID0+IHsNCiAgICAgIGxldCBib2R5ID0gJyc7DQogICAgICByZXMuc2V0RW5jb2RpbmcoJ3V0ZjgnKTsNCiAgICAgIHJlcy5vbignZGF0YScsIChjaHVuaykgPT4geyBib2R5ICs9IGNodW5rOyB9KTsNCiAgICAgIHJlcy5vbignZW5kJywgKCkgPT4geyB0cnkgeyByZXNvbHZlKEpTT04ucGFyc2UoYm9keSkpOyB9IGNhdGNoIChlcnJvcikgeyByZWplY3QoZXJyb3IpOyB9IH0pOw0KICAgIH0pLm9uKCdlcnJvcicsIHJlamVjdCk7DQogIH0pOw0KfQ0KDQovLyDmtY/op4jlmajlvoDov5TvvJrnlKggQ0RQIOivuyBmaXh0dXJlIOeul+WHuueahOe7k+aenOOAgg0KLy8g5LiN55SoIC0tZHVtcC1kb23vvJrmlrDniYggRWRnZSDlnKggaGVhZGxlc3Mg5LiL5LiN5YaN5oqKIERPTSDlhpnliLAgc3Rkb3V077yI5pys5py65a6e5rWL5oGS5Li656m66L6T5Ye677yJ77yMDQovLyDkvJrorqnov5nkuKrnlKjkvovmsLjkuYXlpLHotKXjgIJDRFAg5LiOIHRlc3Rfb2ZmbGluZV9tb2RlIC8gdGVzdF9tb2JpbGVfbGF5b3V0IC8gdGVzdF9zaGVsbF9wYWdlIOWQjOS4gOadoemAmumBk+OAgg0KYXN5bmMgZnVuY3Rpb24gcnVuUm91bmR0cmlwKCkgew0KICBjb25zdCBicm93c2VyID0gZmluZEJyb3dzZXIoKTsNCiAgaWYgKCFicm93c2VyKSB7DQogICAgY29uc29sZS5sb2coJyAgU0tJUCDmtY/op4jlmajlvoDov5TvvIjmnKrmib7liLAgRWRnZS9DaHJvbWXvvIzlj6/miYvlt6XmiZPlvIAgdG9vbHMvcmljaC1maXh0dXJlLmh0bWzvvIknKTsNCiAgICByZXR1cm47DQogIH0NCiAgY29uc3QgdHlwZXMgPSB7ICcuaHRtbCc6ICd0ZXh0L2h0bWw7IGNoYXJzZXQ9dXRmLTgnLCAnLmpzJzogJ3RleHQvamF2YXNjcmlwdDsgY2hhcnNldD11dGYtOCcsICcuY3NzJzogJ3RleHQvY3NzOyBjaGFyc2V0PXV0Zi04JyB9Ow0KICBjb25zdCBzZXJ2ZXIgPSBodHRwLmNyZWF0ZVNlcnZlcigocmVxLCByZXMpID0+IHsNCiAgICBjb25zdCByZWwgPSBkZWNvZGVVUklDb21wb25lbnQocmVxLnVybC5zcGxpdCgnPycpWzBdKTsNCiAgICBjb25zdCBmaWxlID0gcGF0aC5qb2luKFJPT1QsIHJlbCk7DQogICAgaWYgKCFmaWxlLnN0YXJ0c1dpdGgoUk9PVCkgfHwgIWZzLmV4aXN0c1N5bmMoZmlsZSkgfHwgZnMuc3RhdFN5bmMoZmlsZSkuaXNEaXJlY3RvcnkoKSkgew0KICAgICAgcmVzLndyaXRlSGVhZCg0MDQpOyByZXMuZW5kKCdub3QgZm91bmQnKTsgcmV0dXJuOw0KICAgIH0NCiAgICByZXMud3JpdGVIZWFkKDIwMCwgeyAnQ29udGVudC1UeXBlJzogdHlwZXNbcGF0aC5leHRuYW1lKGZpbGUpXSB8fCAnYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtJyB9KTsNCiAgICByZXMuZW5kKGZzLnJlYWRGaWxlU3luYyhmaWxlKSk7DQogIH0pOw0KICBjb25zdCBwb3J0ID0gMTkwMDAgKyBNYXRoLmZsb29yKE1hdGgucmFuZG9tKCkgKiAyMDApOw0KICBhd2FpdCBuZXcgUHJvbWlzZSgocmVzb2x2ZSkgPT4gc2VydmVyLmxpc3Rlbihwb3J0LCAnMTI3LjAuMC4xJywgcmVzb2x2ZSkpOw0KICBjb25zdCBkYmcgPSAxOTMyMCArIE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIDYwKTsNCiAgY29uc3QgcHJvZmlsZSA9IGZzLm1rZHRlbXBTeW5jKHBhdGguam9pbihvcy50bXBkaXIoKSwgJ25uLXJpY2gtJykpOw0KICBjb25zdCBjaGlsZCA9IHNwYXduKGJyb3dzZXIsIFsnLS1oZWFkbGVzcz1uZXcnLCAnLS1kaXNhYmxlLWdwdScsICctLW5vLWZpcnN0LXJ1bicsDQogICAgJy0tbm8tZGVmYXVsdC1icm93c2VyLWNoZWNrJywgJy0tZGlzYWJsZS1leHRlbnNpb25zJywNCiAgICAnLS1yZW1vdGUtZGVidWdnaW5nLXBvcnQ9JyArIGRiZywgJy0tdXNlci1kYXRhLWRpcj0nICsgcHJvZmlsZSwNCiAgICAnaHR0cDovLzEyNy4wLjAuMTonICsgcG9ydCArICcvdG9vbHMvcmljaC1maXh0dXJlLmh0bWwnXSwgeyBzdGRpbzogJ2lnbm9yZScgfSk7DQogIGNvbnN0IGNsZWFudXAgPSAoKSA9PiB7DQogICAgdHJ5IHsNCiAgICAgIC8vIFdpbmRvd3Mg5LiKIGNoaWxkLmtpbGwoKSDlj6rmnYDniLbov5vnqIvvvIzmtY/op4jlmajlrZDov5vnqIvkvJrnu6fnu63ljaDnnYDosIPor5Xnq6/lj6PvvIwNCiAgICAgIC8vIOS4i+asoei/kOihjOWPr+iDvei/nuWIsOaXp+WunuS+i++8jOaVheaVtOajteagkea4heaOieOAgg0KICAgICAgaWYgKHByb2Nlc3MucGxhdGZvcm0gPT09ICd3aW4zMicpIHsNCiAgICAgICAgc3Bhd24oJ3Rhc2traWxsJywgWycvUElEJywgU3RyaW5nKGNoaWxkLnBpZCksICcvVCcsICcvRiddLCB7IHN0ZGlvOiAnaWdub3JlJyB9KTsNCiAgICAgIH0gZWxzZSB7DQogICAgICAgIGNoaWxkLmtpbGwoKTsNCiAgICAgIH0NCiAgICB9IGNhdGNoIChlcnJvcikgeyAvKiBpZ25vcmUgKi8gfQ0KICAgIHRyeSB7IHNlcnZlci5jbG9zZSgpOyB9IGNhdGNoIChlcnJvcikgeyAvKiBpZ25vcmUgKi8gfQ0KICAgIHNldFRpbWVvdXQoKCkgPT4geyB0cnkgeyBmcy5ybVN5bmMocHJvZmlsZSwgeyByZWN1cnNpdmU6IHRydWUsIGZvcmNlOiB0cnVlIH0pOyB9IGNhdGNoIChlcnJvcikgeyAvKiBpZ25vcmUgKi8gfSB9LCAzMDApOw0KICB9Ow0KICBsZXQgd3MgPSBudWxsOw0KICB0cnkgew0KICAgIGxldCB0YXJnZXQgPSBudWxsOw0KICAgIGZvciAobGV0IGkgPSAwOyBpIDwgODAgJiYgIXRhcmdldDsgaSArPSAxKSB7DQogICAgICBhd2FpdCBuZXcgUHJvbWlzZSgocikgPT4gc2V0VGltZW91dChyLCAyMDApKTsNCiAgICAgIHRyeSB7DQogICAgICAgIGNvbnN0IGxpc3QgPSBhd2FpdCBodHRwSnNvbignaHR0cDovLzEyNy4wLjAuMTonICsgZGJnICsgJy9qc29uL2xpc3QnKTsNCiAgICAgICAgY29uc3QgcGFnZXMgPSAobGlzdCB8fCBbXSkuZmlsdGVyKChpdGVtKSA9PiBpdGVtLnR5cGUgPT09ICdwYWdlJyAmJiBpdGVtLndlYlNvY2tldERlYnVnZ2VyVXJsKTsNCiAgICAgICAgdGFyZ2V0ID0gcGFnZXMuZmluZCgoaXRlbSkgPT4gU3RyaW5nKGl0ZW0udXJsIHx8ICcnKS5pbmRleE9mKCdyaWNoLWZpeHR1cmUuaHRtbCcpID49IDApIHx8IHBhZ2VzWzBdIHx8IG51bGw7DQogICAgICB9IGNhdGNoIChlcnJvcikgeyAvKiDmtY/op4jlmajov5jmsqHotbfmnaXvvIznu6fnu63nrYkgKi8gfQ0KICAgIH0NCiAgICBpZiAoIXRhcmdldCkgdGhyb3cgbmV3IEVycm9yKCdDRFAg55uu5qCH5pyq5bCx57uqJyk7DQoNCiAgICB3cyA9IG5ldyBXZWJTb2NrZXQodGFyZ2V0LndlYlNvY2tldERlYnVnZ2VyVXJsKTsNCiAgICBhd2FpdCBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7DQogICAgICB3cy5hZGRFdmVudExpc3RlbmVyKCdvcGVuJywgcmVzb2x2ZSk7DQogICAgICB3cy5hZGRFdmVudExpc3RlbmVyKCdlcnJvcicsICgpID0+IHJlamVjdChuZXcgRXJyb3IoJ0NEUCDov57mjqXlpLHotKUnKSkpOw0KICAgIH0pOw0KICAgIGxldCBzZXEgPSAwOw0KICAgIGNvbnN0IHBlbmRpbmcgPSBuZXcgTWFwKCk7DQogICAgd3MuYWRkRXZlbnRMaXN0ZW5lcignbWVzc2FnZScsIChldikgPT4gew0KICAgICAgbGV0IG1zZyA9IG51bGw7DQogICAgICB0cnkgeyBtc2cgPSBKU09OLnBhcnNlKGV2LmRhdGEpOyB9IGNhdGNoIChlcnJvcikgeyByZXR1cm47IH0NCiAgICAgIGlmIChtc2cuaWQgJiYgcGVuZGluZy5oYXMobXNnLmlkKSkgeyBwZW5kaW5nLmdldChtc2cuaWQpKG1zZyk7IHBlbmRpbmcuZGVsZXRlKG1zZy5pZCk7IH0NCiAgICB9KTsNCiAgICBjb25zdCBzZW5kID0gKG1ldGhvZCwgcGFyYW1zKSA9PiBuZXcgUHJvbWlzZSgocmVzb2x2ZSkgPT4gew0KICAgICAgY29uc3QgaWQgPSArK3NlcTsNCiAgICAgIHBlbmRpbmcuc2V0KGlkLCByZXNvbHZlKTsNCiAgICAgIHdzLnNlbmQoSlNPTi5zdHJpbmdpZnkoeyBpZCwgbWV0aG9kLCBwYXJhbXM6IHBhcmFtcyB8fCB7fSB9KSk7DQogICAgfSk7DQoNCiAgICAvLyBmaXh0dXJlIOi3keWujOaKiue7k+aenOWGmei/myAjcmVzdWx077yI5Yid5aeL5YC8IFBFTkRJTkfvvInvvIzova7or6LliLDkuI3lho3mmK8gUEVORElORyDkuLrmraLjgIINCiAgICBsZXQgcmF3ID0gJyc7DQogICAgZm9yIChsZXQgaSA9IDA7IGkgPCA3NTsgaSArPSAxKSB7DQogICAgICBjb25zdCBvdXQgPSBhd2FpdCBzZW5kKCdSdW50aW1lLmV2YWx1YXRlJywgew0KICAgICAgICBleHByZXNzaW9uOiAiKGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdyZXN1bHQnKSB8fCB7fSkudGV4dENvbnRlbnQgfHwgJyciLA0KICAgICAgICByZXR1cm5CeVZhbHVlOiB0cnVlDQogICAgICB9KTsNCiAgICAgIHJhdyA9IFN0cmluZygob3V0LnJlc3VsdCAmJiBvdXQucmVzdWx0LnJlc3VsdCAmJiBvdXQucmVzdWx0LnJlc3VsdC52YWx1ZSkgfHwgJycpOw0KICAgICAgaWYgKHJhdyAmJiByYXcgIT09ICdQRU5ESU5HJykgYnJlYWs7DQogICAgICBhd2FpdCBuZXcgUHJvbWlzZSgocikgPT4gc2V0VGltZW91dChyLCAyMDApKTsNCiAgICB9DQogICAgaWYgKCFyYXcgfHwgcmF3ID09PSAnUEVORElORycpIHsNCiAgICAgIGNvbnNvbGUuZXJyb3IoJyAgRkFJTCDmtY/op4jlmajlvoDov5TvvJrmnKrlj5bliLDnu5PmnpzvvIhmaXh0dXJlIOayoeacieWGmeWbniAjcmVzdWx077yJJyk7DQogICAgICBwcm9jZXNzLmV4aXRDb2RlID0gMTsNCiAgICAgIHJldHVybjsNCiAgICB9DQogICAgbGV0IHJlcG9ydDsNCiAgICB0cnkgew0KICAgICAgcmVwb3J0ID0gSlNPTi5wYXJzZShyYXcpOw0KICAgIH0gY2F0Y2ggKGVycm9yKSB7DQogICAgICBjb25zb2xlLmVycm9yKCcgIEZBSUwg5rWP6KeI5Zmo5b6A6L+U77ya57uT5p6c5LiN5piv5ZCI5rOVIEpTT04nKTsNCiAgICAgIGNvbnNvbGUuZXJyb3IoJyAgJyArIHJhdy5zbGljZSgwLCA0MDApKTsNCiAgICAgIHByb2Nlc3MuZXhpdENvZGUgPSAxOw0KICAgICAgcmV0dXJuOw0KICAgIH0NCiAgICBpZiAocmVwb3J0LmZhaWxlZCkgew0KICAgICAgY29uc29sZS5lcnJvcignICBGQUlMIEhUTUzihpJNYXJrZG93biDlvoDov5TvvJonICsgcmVwb3J0LmZhaWxlZCArICcvJyArIHJlcG9ydC50b3RhbCArICcg6aG55LiN56iz5a6aJyk7DQogICAgICAocmVwb3J0LmZhaWx1cmVzIHx8IFtdKS5mb3JFYWNoKChpdGVtKSA9PiB7DQogICAgICAgIGNvbnNvbGUuZXJyb3IoJyAgICAtICcgKyBpdGVtLm5hbWUgKyAoaXRlbS5lcnJvciA/ICfvvIgnICsgaXRlbS5lcnJvciArICfvvIknIDogJycpKTsNCiAgICAgICAgaWYgKCFpdGVtLmVycm9yKSB7DQogICAgICAgICAgY29uc29sZS5lcnJvcignICAgICAgbWQ6ICcgKyBKU09OLnN0cmluZ2lmeShpdGVtLm1kMikpOw0KICAgICAgICAgIGNvbnNvbGUuZXJyb3IoJyAgICAgIGJlZm9yZTogJyArIGl0ZW0uaHRtbDEpOw0KICAgICAgICAgIGNvbnNvbGUuZXJyb3IoJyAgICAgIGFmdGVyIDogJyArIGl0ZW0uaHRtbDIpOw0KICAgICAgICB9DQogICAgICB9KTsNCiAgICAgIHByb2Nlc3MuZXhpdENvZGUgPSAxOw0KICAgICAgcmV0dXJuOw0KICAgIH0NCiAgICBwYXNzICs9IDE7DQogICAgY29uc29sZS5sb2coJyAgUEFTUyBIVE1M4oaSTWFya2Rvd24g5b6A6L+U56iz5a6a77yIJyArIHJlcG9ydC50b3RhbCArICcg5Liq55So5L6L77yJJyk7DQogIH0gY2F0Y2ggKGVycm9yKSB7DQogICAgY29uc29sZS5lcnJvcignICBGQUlMIOa1j+iniOWZqOW+gOi/lO+8micgKyAoZXJyb3IgJiYgZXJyb3IubWVzc2FnZSA/IGVycm9yLm1lc3NhZ2UgOiBlcnJvcikpOw0KICAgIHByb2Nlc3MuZXhpdENvZGUgPSAxOw0KICB9IGZpbmFsbHkgew0KICAgIHRyeSB7IGlmICh3cykgd3MuY2xvc2UoKTsgfSBjYXRjaCAoZXJyb3IpIHsgLyogaWdub3JlICovIH0NCiAgICBjbGVhbnVwKCk7DQogIH0NCn0NCg0KcnVuUm91bmR0cmlwKCkuZmluYWxseSgoKSA9PiB7DQogIGNvbnNvbGUubG9nKCdcblJpY2ggZWRpdG9yIHRlc3RzOiAnICsgcGFzcyArICcgcGFzcycpOw0KICAvLyB0YXNra2lsbCDlrZDov5vnqIvkuI4gaHR0cCDlj6Xmn4TkvJrorqnkuovku7blvqrnjq/kuI3nqbrvvIzmlq3oqIDot5HlrozlsLHmmI7noa7pgIDlh7rjgIINCiAgc2V0VGltZW91dCgoKSA9PiBwcm9jZXNzLmV4aXQocHJvY2Vzcy5leGl0Q29kZSB8fCAwKSwgMzAwKTsNCn0pOw0K
+'use strict';
+// 富文本编辑器回归：静态结构 + HTML→Markdown 往返稳定性（真实浏览器执行）。
+// 零依赖：只用 node 内置 http/fs/child_process，浏览器用系统自带 Edge/Chrome（CDP 取结果）。
+// 运行：node tools/test_rich_editor.js
+
+const fs = require('fs');
+const path = require('path');
+const http = require('http');
+const os = require('os');
+const { spawn } = require('child_process');
+const assert = require('node:assert');
+
+const ROOT = path.join(__dirname, '..');
+const read = (name) => fs.readFileSync(path.join(ROOT, 'static', name), 'utf8');
+const html = read('index.html');
+const css = read('style.css');
+const app = read('app.js');
+const sw = read('sw.js');
+const html2md = read('html2md.js');
+const mdjs = read('md.js');
+
+let pass = 0;
+function ok(name, fn) {
+  try { fn(); pass++; console.log('  PASS ' + name); }
+  catch (error) { console.error('  FAIL ' + name + ': ' + error.message); process.exitCode = 1; }
+}
+
+// ---------- 静态结构 ----------
+ok('富文本编辑区存在并默认展示', () => {
+  assert.match(html, /<div class="rich-pane" id="richPane">/);
+  assert.match(html, /id="richEditor" class="md-preview rich-editor" contenteditable="true"/);
+  assert.match(css, /body:not\(\.view-rich\) \.rich-pane\s*\{\s*display:\s*none/);
+  assert.match(css, /body\.view-rich \.writing-pane\s*\{\s*display:\s*none/);
+});
+
+ok('四种视图：富文本 / 源码 / 分栏 / 预览', () => {
+  ['rich', 'source', 'split', 'view'].forEach((view) => {
+    assert.match(html, new RegExp('data-view="' + view + '"'));
+  });
+  assert.match(app, /const VIEW_MODES = \['rich', 'source', 'split', 'view'\]/);
+  assert.match(app, /function isRichMode\(\)/);
+  assert.match(app, /function isSourceMode\(\)/);
+});
+
+ok('默认视图迁移到富文本（老 edit/split 一次性迁移）', () => {
+  assert.match(app, /nn-view-v2/);
+  assert.match(app, /const legacyMap = \{ edit: 'source', split: 'rich' \}/);
+  assert.match(app, /localStorage\.getItem\('nn-default-view'\) \|\| 'rich'/);
+});
+
+ok('工具栏在富文本下改 DOM，不插入 Markdown 符号', () => {
+  assert.match(app, /function handleRichAction\(kind\)/);
+  assert.match(app, /if \(isRichMode\(\)\) \{ handleRichAction\(kind\); syncHeadingSelect\(\); return; \}/);
+  // 加粗走 execCommand，而不是 applyAround('**','**')
+  const block = app.slice(app.indexOf('function handleRichAction'), app.indexOf('function richKeydown'));
+  assert.match(block, /richExec\('bold'\)/);
+  assert.doesNotMatch(block, /applyAround/);
+  // 点工具栏时不能丢失 contenteditable 的选区
+  assert.match(app, /els\.mdToolbar\.addEventListener\('mousedown'/);
+});
+
+ok('富文本内容序列化回 Markdown 后走原有加密保存', () => {
+  assert.match(html, /<script src="\/html2md\.js"><\/script>/);
+  assert.match(app, /function richMarkdown\(\)/);
+  assert.match(app, /NN_HTML2MD\.fromNode\(els\.richEditor\)/);
+  assert.match(app, /function flushRich\(\)/);
+  assert.match(app, /plain\.body = currentBodyMd\(\);/);
+  assert.match(app, /els\.richEditor\.addEventListener\('input'/);
+});
+
+ok('粘贴只接受纯文本，避免外部 HTML 污染便签', () => {
+  assert.match(app, /els\.richEditor\.addEventListener\('paste'/);
+  assert.match(app, /getData\('text\/plain'\)/);
+  assert.match(app, /event\.preventDefault\(\);\s*\n\s*const data = event\.clipboardData/);
+});
+
+ok('表格在富文本里直接操作 DOM 行列', () => {
+  assert.match(app, /function insertTableRich\(cols = 3, rows = 2\)/);
+  assert.match(app, /function richTableOp\(op\)/);
+  assert.match(app, /case 'row-add': case 'row-del': case 'col-add': case 'col-del': richTableOp\(kind\); break;/);
+});
+
+ok('源码单栏自动增高，去掉盒中盒滚动', () => {
+  assert.match(app, /function autoGrowBody\(\)/);
+  assert.match(css, /body\.view-source \.body-input\s*\{\s*overflow:\s*hidden/);
+});
+
+ok('图片渲染带 data-att，才能往返成占位符', () => {
+  assert.match(mdjs, /data-att=/);
+  assert.match(html2md, /!\[\[att:' \+ att \+ '\]\]/);
+});
+
+ok('Service Worker 缓存已升版并纳入 html2md.js', () => {
+  const cachedVer = Number((/const CACHE = 'nas-notes-v(\d+)'/.exec(sw) || [0, '0'])[1]);
+  assert.ok(cachedVer >= 25, 'CACHE 版本需 >= 25，当前 ' + cachedVer);
+  assert.match(sw, /'\/html2md\.js'/);
+});
+
+// ---------- 浏览器往返测试 ----------
+function findBrowser() {
+  const candidates = [
+    'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
+    'C:/Program Files/Microsoft/Edge/Application/msedge.exe',
+    'C:/Program Files/Google/Chrome/Application/chrome.exe',
+    'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe'
+  ];
+  return candidates.find((file) => { try { return fs.existsSync(file); } catch (e) { return false; } }) || '';
+}
+
+function httpJson(url) {
+  return new Promise((resolve, reject) => {
+    http.get(url, (res) => {
+      let body = '';
+      res.setEncoding('utf8');
+      res.on('data', (chunk) => { body += chunk; });
+      res.on('end', () => { try { resolve(JSON.parse(body)); } catch (error) { reject(error); } });
+    }).on('error', reject);
+  });
+}
+
+// 浏览器往返：用 CDP 读 fixture 算出的结果。
+// 不用 --dump-dom：新版 Edge 在 headless 下不再把 DOM 写到 stdout（本机实测恒为空输出），
+// 会让这个用例永久失败。CDP 与 test_offline_mode / test_mobile_layout / test_shell_page 同一条通道。
+async function runRoundtrip() {
+  const browser = findBrowser();
+  if (!browser) {
+    console.log('  SKIP 浏览器往返（未找到 Edge/Chrome，可手工打开 tools/rich-fixture.html）');
+    return;
+  }
+  const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8' };
+  const server = http.createServer((req, res) => {
+    const rel = decodeURIComponent(req.url.split('?')[0]);
+    const file = path.join(ROOT, rel);
+    if (!file.startsWith(ROOT) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) {
+      res.writeHead(404); res.end('not found'); return;
+    }
+    res.writeHead(200, { 'Content-Type': types[path.extname(file)] || 'application/octet-stream' });
+    res.end(fs.readFileSync(file));
+  });
+  const port = 19000 + Math.floor(Math.random() * 200);
+  await new Promise((resolve) => server.listen(port, '127.0.0.1', resolve));
+  const dbg = 19320 + Math.floor(Math.random() * 60);
+  const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'nn-rich-'));
+  const child = spawn(browser, ['--headless=new', '--disable-gpu', '--no-first-run',
+    '--no-default-browser-check', '--disable-extensions',
+    '--remote-debugging-port=' + dbg, '--user-data-dir=' + profile,
+    'http://127.0.0.1:' + port + '/tools/rich-fixture.html'], { stdio: 'ignore' });
+  const cleanup = () => {
+    try {
+      // Windows 上 child.kill() 只杀父进程，浏览器子进程会继续占着调试端口，
+      // 下次运行可能连到旧实例，故整棵树清掉。
+      if (process.platform === 'win32') {
+        spawn('taskkill', ['/PID', String(child.pid), '/T', '/F'], { stdio: 'ignore' });
+      } else {
+        child.kill();
+      }
+    } catch (error) { /* ignore */ }
+    try { server.close(); } catch (error) { /* ignore */ }
+    setTimeout(() => { try { fs.rmSync(profile, { recursive: true, force: true }); } catch (error) { /* ignore */ } }, 300);
+  };
+  let ws = null;
+  try {
+    let target = null;
+    for (let i = 0; i < 80 && !target; i += 1) {
+      await new Promise((r) => setTimeout(r, 200));
+      try {
+        const list = await httpJson('http://127.0.0.1:' + dbg + '/json/list');
+        const pages = (list || []).filter((item) => item.type === 'page' && item.webSocketDebuggerUrl);
+        target = pages.find((item) => String(item.url || '').indexOf('rich-fixture.html') >= 0) || pages[0] || null;
+      } catch (error) { /* 浏览器还没起来，继续等 */ }
+    }
+    if (!target) throw new Error('CDP 目标未就绪');
+
+    ws = new WebSocket(target.webSocketDebuggerUrl);
+    await new Promise((resolve, reject) => {
+      ws.addEventListener('open', resolve);
+      ws.addEventListener('error', () => reject(new Error('CDP 连接失败')));
+    });
+    let seq = 0;
+    const pending = new Map();
+    ws.addEventListener('message', (ev) => {
+      let msg = null;
+      try { msg = JSON.parse(ev.data); } catch (error) { return; }
+      if (msg.id && pending.has(msg.id)) { pending.get(msg.id)(msg); pending.delete(msg.id); }
+    });
+    const send = (method, params) => new Promise((resolve) => {
+      const id = ++seq;
+      pending.set(id, resolve);
+      ws.send(JSON.stringify({ id, method, params: params || {} }));
+    });
+
+    // fixture 跑完把结果写进 #result（初始值 PENDING），轮询到不再是 PENDING 为止。
+    let raw = '';
+    for (let i = 0; i < 75; i += 1) {
+      const out = await send('Runtime.evaluate', {
+        expression: "(document.getElementById('result') || {}).textContent || ''",
+        returnByValue: true
+      });
+      raw = String((out.result && out.result.result && out.result.result.value) || '');
+      if (raw && raw !== 'PENDING') break;
+      await new Promise((r) => setTimeout(r, 200));
+    }
+    if (!raw || raw === 'PENDING') {
+      console.error('  FAIL 浏览器往返：未取到结果（fixture 没有写回 #result）');
+      process.exitCode = 1;
+      return;
+    }
+    let report;
+    try {
+      report = JSON.parse(raw);
+    } catch (error) {
+      console.error('  FAIL 浏览器往返：结果不是合法 JSON');
+      console.error('  ' + raw.slice(0, 400));
+      process.exitCode = 1;
+      return;
+    }
+    if (report.failed) {
+      console.error('  FAIL HTML→Markdown 往返：' + report.failed + '/' + report.total + ' 项不稳定');
+      (report.failures || []).forEach((item) => {
+        console.error('    - ' + item.name + (item.error ? '（' + item.error + '）' : ''));
+        if (!item.error) {
+          console.error('      md: ' + JSON.stringify(item.md2));
+          console.error('      before: ' + item.html1);
+          console.error('      after : ' + item.html2);
+        }
+      });
+      process.exitCode = 1;
+      return;
+    }
+    pass += 1;
+    console.log('  PASS HTML→Markdown 往返稳定（' + report.total + ' 个用例）');
+  } catch (error) {
+    console.error('  FAIL 浏览器往返：' + (error && error.message ? error.message : error));
+    process.exitCode = 1;
+  } finally {
+    try { if (ws) ws.close(); } catch (error) { /* ignore */ }
+    cleanup();
+  }
+}
+
+runRoundtrip().finally(() => {
+  console.log('\nRich editor tests: ' + pass + ' pass');
+  // taskkill 子进程与 http 句柄会让事件循环不空，断言跑完就明确退出。
+  setTimeout(() => process.exit(process.exitCode || 0), 300);
+});

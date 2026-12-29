@@ -1,1 +1,231 @@
-J3VzZSBzdHJpY3QnOwovLyDml6cgdmVyaWZpZXIg5Yqg5a+G5bqTIOKGkiDmlrAgd2tleSDljIXoo7nnu5PmnoQg55qE56uv5Yiw56uv6L+B56e75ryU57uD77yI6Zu256ys5LiJ5pa55L6d6LWW77yJ44CCCi8vCi8vIOeUqCBub2RlOnNxbGl0ZSDpooTms6jlhaUgTkFTIOe6v+S4iuWQjOasvuaXp+agvOW8jyB2YXVsdO+8iHNhbHQrdmVyaWZpZXIrMzEwa++8jAovLyDlj6Pku6Tlr4bpkqXnm7TliqDlr4bnrJTorrDvvInvvIzotbfnnJ/lrp4gc2VydmVyLnB577yM5oyJ5YmN56uvIGhhbmRsZVVubG9jayAvCi8vIG1pZ3JhdGVMZWdhY3lWYXVsdCAvIHNhdmVBY2NvdW50IOeahOiwg+eUqOW6j+WIl+i1sOS4gOmBje+8mgovLyAgIOeZu+W9lSDihpIg5pen5Y+j5Luk5qCh6aqMIOKGkiB3a2V5IOmHjeWKoOWvhiDihpIgcmVwbGFjZSDmm7/mjaIgdmF1bHQg4oaSCi8vICAg5pS55a+G77yI6LSm5oi35ZOI5biMK+WMheijueWOn+WtkOabv+aNou+8ieKGkiDmlrDlj6Pku6TnmbvlvZXop6PljIUg4oaSIOino+WvhuWFqOmDqOeslOiusOOAggovLyDlrqLmiLfnq6/kvqfliqDop6Plr4botbAgY3J5cHRvZmIuanMgaW50ZXJuYWxz77yI5LiO5YmN56uvIGh0dHAg5YWc5bqV5a6e546w5ZCM5rqQ44CBCi8vIOW3sumqjOS4jiBXZWJDcnlwdG8vTm9kZSDlrZfoioLnuqfkupLmk43kvZzvvInvvIzmnI3liqHnq6/kuLrnnJ/lrp4gc2VydmVyLnB544CCCi8vCi8vIOi/kOihjO+8mm5vZGUgdG9vbHMvdGVzdF9sZWdhY3lfbWlncmF0aW9uLmpzICAg77yITk5fTUlHX1BPUlQg5Y+v6KaG55uW56uv5Y+j77yJCgpjb25zdCBmcyA9IHJlcXVpcmUoJ2ZzJyk7CmNvbnN0IG9zID0gcmVxdWlyZSgnb3MnKTsKY29uc3QgcGF0aCA9IHJlcXVpcmUoJ3BhdGgnKTsKY29uc3QgeyBzcGF3biB9ID0gcmVxdWlyZSgnY2hpbGRfcHJvY2VzcycpOwpjb25zdCBub2RlQ3J5cHRvID0gcmVxdWlyZSgnY3J5cHRvJyk7CmNvbnN0IHsgRGF0YWJhc2VTeW5jIH0gPSByZXF1aXJlKCdub2RlOnNxbGl0ZScpOwoKY29uc3QgUk9PVCA9IHBhdGguam9pbihfX2Rpcm5hbWUsICcuLicpOwpjb25zdCBQT1JUID0gTnVtYmVyKHByb2Nlc3MuZW52Lk5OX01JR19QT1JUIHx8ICcxODc5NicpOwpjb25zdCBCQVNFID0gJ2h0dHA6Ly8xMjcuMC4wLjE6JyArIFBPUlQ7CmNvbnN0IERBVEEgPSBmcy5ta2R0ZW1wU3luYyhwYXRoLmpvaW4ob3MudG1wZGlyKCksICdubi1taWctJykpOwoKY29uc3QgUEJLREYyX0lURVIgPSAzMTAwMDA7CmNvbnN0IExPR0lOX0lURVJTID0gMTAwMDAwOwpjb25zdCBPTERfVkFVTFRfUEFTUyA9ICdvbGQtc2VjcmV0LeS4reaWhyc7ICAgLy8g5pen54mI6ZSB5bGP5Yqg5a+G5Y+j5Luk77yI5LiO55m75b2V5Y+j5Luk5LiN5ZCM77yJCmNvbnN0IE5FV19MT0dJTl9QQVNTID0gJ2FkbWluJzsgICAgICAgICAgICAgLy8g6buY6K6k55m75b2V5Y+j5LukCmNvbnN0IE5FV19QQVNTX0FGVEVSID0gJ2JyYW5kLW5ldy1wQHNzJzsgICAgLy8g5pS55a+G5ZCO55qE5paw5Y+j5LukCgpsZXQgcGFzcyA9IDAsIGZhaWwgPSAwOwpmdW5jdGlvbiBvayhuYW1lLCBjb25kKSB7CiAgaWYgKGNvbmQpIHsgcGFzcysrOyBjb25zb2xlLmxvZygnICBQQVNTICcgKyBuYW1lKTsgfQogIGVsc2UgeyBmYWlsKys7IGNvbnNvbGUubG9nKCcgIEZBSUwgJyArIG5hbWUpOyB9Cn0KCi8vIC0tLS0tLS0tLS0g5a6i5oi356uv5Yqg5a+G5Y6f6K+t77yIY3J5cHRvZmIgaW50ZXJuYWxz77yM5ZCM5YmN56uvIGh0dHAg5YWc5bqV77yJIC0tLS0tLS0tLS0KZ2xvYmFsVGhpcy5fX2NyeXB0b2ZiX2V4cG9ydF9pbnRlcm5hbHNfXyA9IHRydWU7CmV2YWwoZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihST09ULCAnc3RhdGljJywgJ2NyeXB0b2ZiLmpzJyksICd1dGY4JykpOwpjb25zdCBJID0gZ2xvYmFsVGhpcy5fX2NyeXB0b2ZiX2ludGVybmFsc19fOwpjb25zdCBlbmMgPSBuZXcgVGV4dEVuY29kZXIoKTsKY29uc3QgZGVjID0gbmV3IFRleHREZWNvZGVyKCk7CmNvbnN0IGI2NCA9IChiKSA9PiBCdWZmZXIuZnJvbShiKS50b1N0cmluZygnYmFzZTY0Jyk7CmNvbnN0IHVuYjY0ID0gKHMpID0+IG5ldyBVaW50OEFycmF5KEJ1ZmZlci5mcm9tKHMsICdiYXNlNjQnKSk7CgpmdW5jdGlvbiBkZXJpdmVLZXlCeXRlcyhwYXNzcGhyYXNlLCBzYWx0QjY0LCBpdGVycykgewogIHJldHVybiBJLnBia2RmMihlbmMuZW5jb2RlKHBhc3NwaHJhc2UpLCB1bmI2NChzYWx0QjY0KSwgaXRlcnMsIDMyKTsKfQpmdW5jdGlvbiBnY21TZWFsKGtleUJ5dGVzLCBwdEJ5dGVzKSB7ICAgICAgICAgIC8vIOKGkiB7aXYsIHBheWxvYWR977yI5ZCMIGFwcC5qcyBlbmNyeXB0SlNPTu+8iQogIGNvbnN0IGl2ID0gbmV3IFVpbnQ4QXJyYXkobm9kZUNyeXB0by5yYW5kb21CeXRlcygxMikpOwogIGNvbnN0IHIgPSBJLmdjbUVuY3J5cHQoSS5leHBhbmRLZXkoa2V5Qnl0ZXMpLCBpdiwgcHRCeXRlcywgbnVsbCk7CiAgcmV0dXJuIHsgaXY6IGI2NChpdiksIHBheWxvYWQ6IGI2NChCdWZmZXIuY29uY2F0KFtCdWZmZXIuZnJvbShyLmNpcGhlcnRleHQpLCBCdWZmZXIuZnJvbShyLnRhZyldKSkgfTsKfQpmdW5jdGlvbiBnY21PcGVuKGtleUJ5dGVzLCBpdkI2NCwgcGF5bG9hZEI2NCkgeyAvLyDihpIg5piO5paHIFVpbnQ4QXJyYXnvvIjlpLHotKXmipvplJnvvIkKICBjb25zdCBpdiA9IHVuYjY0KGl2QjY0KSwgYmxvYiA9IHVuYjY0KHBheWxvYWRCNjQpOwogIHJldHVybiBJLmdjbURlY3J5cHQoSS5leHBhbmRLZXkoa2V5Qnl0ZXMpLCBpdiwgYmxvYi5zdWJhcnJheSgwLCBibG9iLmxlbmd0aCAtIDE2KSwgYmxvYi5zdWJhcnJheShibG9iLmxlbmd0aCAtIDE2KSwgbnVsbCk7Cn0KZnVuY3Rpb24gc2VhbEpTT04oa2V5Qnl0ZXMsIHZhbHVlKSB7IHJldHVybiBnY21TZWFsKGtleUJ5dGVzLCBlbmMuZW5jb2RlKEpTT04uc3RyaW5naWZ5KHZhbHVlKSkpOyB9CmZ1bmN0aW9uIG9wZW5KU09OKGtleUJ5dGVzLCBpdkI2NCwgcGF5bG9hZEI2NCkgeyByZXR1cm4gSlNPTi5wYXJzZShkZWMuZGVjb2RlKGdjbU9wZW4oa2V5Qnl0ZXMsIGl2QjY0LCBwYXlsb2FkQjY0KSkpOyB9CmZ1bmN0aW9uIHdyYXBWYXVsdEI2NCh3cmFwS2V5Qnl0ZXMsIHdrZXlCeXRlcykgeyAgLy8g5ZCMIGFwcC5qcyB3cmFwVmF1bHTvvJppdjpwYXlsb2FkCiAgY29uc3QgcyA9IHNlYWxKU09OKHdyYXBLZXlCeXRlcywgeyB3OiBiNjQod2tleUJ5dGVzKSB9KTsKICByZXR1cm4gcy5pdiArICc6JyArIHMucGF5bG9hZDsKfQpmdW5jdGlvbiB1bndyYXBWYXVsdEI2NCh3cmFwS2V5Qnl0ZXMsIHdyYXBwZWQpIHsKICBjb25zdCBwYXJ0cyA9IFN0cmluZyh3cmFwcGVkKS5zcGxpdCgnOicpOwogIGlmIChwYXJ0cy5sZW5ndGggIT09IDIpIHRocm93IG5ldyBFcnJvcignYmFkIHdyYXBwZWQgZm9ybWF0Jyk7CiAgY29uc3QgdiA9IG9wZW5KU09OKHdyYXBLZXlCeXRlcywgcGFydHNbMF0sIHBhcnRzWzFdKTsKICBpZiAoIXYgfHwgdHlwZW9mIHYudyAhPT0gJ3N0cmluZycpIHRocm93IG5ldyBFcnJvcignYmFkIHdyYXBwZWQgcGF5bG9hZCcpOwogIHJldHVybiB1bmI2NCh2LncpOwp9CgovLyAtLS0tLS0tLS0tIOmihOazqOWFpeaXp+agvOW8j+W6k++8iOaooeaLnyBOQVMg546w54q277yadmVyaWZpZXIgKyAxIOadoeaXp+eslOiusO+8iSAtLS0tLS0tLS0tCmNvbnN0IGxlZ2FjeVNhbHRCNjQgPSBiNjQobm9kZUNyeXB0by5yYW5kb21CeXRlcygxNikpOwpjb25zdCBsZWdhY3lLZXkgPSBkZXJpdmVLZXlCeXRlcyhPTERfVkFVTFRfUEFTUywgbGVnYWN5U2FsdEI2NCwgUEJLREYyX0lURVIpOwoKY29uc3QgdlNlYWwgPSBzZWFsSlNPTihsZWdhY3lLZXksIHsgY2hlY2s6ICduYXMtbm90ZXMtdmF1bHQtdjEnIH0pOwpjb25zdCB2ZXJpZmllckZpZWxkID0gdlNlYWwuaXYgKyAnOicgKyB2U2VhbC5wYXlsb2FkOwoKY29uc3Qgbm90ZVBsYWluID0geyB0aXRsZTogJ+aXp+S+v+etvicsIGJvZHk6ICfov4Hnp7vmvJTnu4PmraPmlocnLCBib2R5X2Zvcm1hdDogJ21kJywgZm9sZGVyOiAnJywgYXR0YWNobWVudHM6IFtdIH07CmNvbnN0IG5TZWFsID0gc2VhbEpTT04obGVnYWN5S2V5LCBub3RlUGxhaW4pOwpjb25zdCBub3RlSWQgPSAnbGVnYWN5LW5vdGUtMSc7CmNvbnN0IG5vdyA9ICcyMDI2LTExLTI1VDEwOjAwOjAwLjAwMFonOwoKY29uc3QgZGJQYXRoID0gcGF0aC5qb2luKERBVEEsICdub3Rlcy5kYicpOwp7CiAgY29uc3QgZGIgPSBuZXcgRGF0YWJhc2VTeW5jKGRiUGF0aCk7CiAgZGIuZXhlYygKICAgICdDUkVBVEUgVEFCTEUgbWV0YSAoa2V5IFRFWFQgUFJJTUFSWSBLRVksIHZhbHVlIFRFWFQgTk9UIE5VTEwpOycgKwogICAgJ0NSRUFURSBUQUJMRSBub3RlcyAoaWQgVEVYVCBQUklNQVJZIEtFWSwgaXYgVEVYVCBOT1QgTlVMTCBERUZBVUxUIFwnXCcsJyArCiAgICAnIHBheWxvYWQgVEVYVCBOT1QgTlVMTCBERUZBVUxUIFwnXCcsIGNyZWF0ZWRfYXQgVEVYVCBOT1QgTlVMTCBERUZBVUxUIFwnXCcsJyArCiAgICAnIHVwZGF0ZWRfYXQgVEVYVCBOT1QgTlVMTCBERUZBVUxUIFwnXCcsIGRlbGV0ZWQgSU5URUdFUiBOT1QgTlVMTCBERUZBVUxUIDAsJyArCiAgICAnIGRldmljZSBURVhUIE5PVCBOVUxMIERFRkFVTFQgXCdcJyk7JwogICk7CiAgLy8g5penIHZhdWx077ya5pyJIHZlcmlmaWVy44CB5pegIHdyYXBwZWQg4oCU4oCUIOS4juaWsOW6k+e7k+aehOWMuuWIhueahOWFs+mUrgogIGRiLnByZXBhcmUoJ0lOU0VSVCBJTlRPIG1ldGEgKGtleSx2YWx1ZSkgVkFMVUVTICg/LD8pJykucnVuKAogICAgJ3ZhdWx0JywgSlNPTi5zdHJpbmdpZnkoeyBzYWx0OiBsZWdhY3lTYWx0QjY0LCB2ZXJpZmllcjogdmVyaWZpZXJGaWVsZCwgaXRlcmF0aW9uczogUEJLREYyX0lURVIsIHZlcnNpb246IDEgfSkKICApOwogIGRiLnByZXBhcmUoJ0lOU0VSVCBJTlRPIG5vdGVzIChpZCxpdixwYXlsb2FkLGNyZWF0ZWRfYXQsdXBkYXRlZF9hdCxkZWxldGVkLGRldmljZSkgVkFMVUVTICg/LD8sPyw/LD8sMCw/KScpCiAgICAucnVuKG5vdGVJZCwgblNlYWwuaXYsIG5TZWFsLnBheWxvYWQsIG5vdywgbm93LCAnb2xkZGV2Jyk7CiAgZGIuY2xvc2UoKTsKfQoKLy8gLS0tLS0tLS0tLSDotbfnnJ/lrp7mnI3liqHlmaggLS0tLS0tLS0tLQpjb25zdCBQWSA9IHByb2Nlc3MuZW52Lk5OX1BZVEhPTiB8fCAncHl0aG9uJzsKY29uc3QgcHJvYyA9IHNwYXduKFBZLCBbcGF0aC5qb2luKFJPT1QsICdzZXJ2ZXIucHknKV0sIHsKICBlbnY6IE9iamVjdC5hc3NpZ24oe30sIHByb2Nlc3MuZW52LCB7CiAgICBQT1JUOiBTdHJpbmcoUE9SVCksIERBVEFfRElSOiBEQVRBLCBTVEFUSUNfRElSOiBwYXRoLmpvaW4oUk9PVCwgJ3N0YXRpYycpLAogIH0pLAogIHN0ZGlvOiAnaWdub3JlJywKfSk7Cgphc3luYyBmdW5jdGlvbiByZXEobWV0aG9kLCB1cmxQYXRoLCBib2R5LCB0b2tlbikgewogIGNvbnN0IGhlYWRlcnMgPSB7ICdDb250ZW50LVR5cGUnOiAnYXBwbGljYXRpb24vanNvbicgfTsKICBpZiAodG9rZW4pIGhlYWRlcnNbJ1gtVG9rZW4nXSA9IHRva2VuOwogIGNvbnN0IHJlcyA9IGF3YWl0IGZldGNoKEJBU0UgKyB1cmxQYXRoLCB7CiAgICBtZXRob2QsIGhlYWRlcnMsIGJvZHk6IGJvZHkgPT09IHVuZGVmaW5lZCA/IHVuZGVmaW5lZCA6IEpTT04uc3RyaW5naWZ5KGJvZHkpLAogIH0pOwogIGxldCBqc29uID0ge307CiAgdHJ5IHsganNvbiA9IGF3YWl0IHJlcy5qc29uKCk7IH0gY2F0Y2ggKGUpIHsgLyogZW1wdHkgKi8gfQogIHJldHVybiB7IHN0YXR1czogcmVzLnN0YXR1cywgYm9keToganNvbiB9Owp9CgovLyDmlrDnmbvlvZXmtYHnqIvvvJrotKbmiLflkI0gKyDlr4bnoIHvvIjkuI3lho3pnIDopoHlj5bnm5Av5rS+55Sf5Yet6K+B77yJ44CCCmZ1bmN0aW9uIGxvZ2luRmllbGRzKHBhc3NwaHJhc2UpIHsKICByZXR1cm4geyB1c2VybmFtZTogJ2FkbWluJywgcGFzc3dvcmQ6IHBhc3NwaHJhc2UgfTsKfQoKKGFzeW5jICgpID0+IHsKICAvLyDnrYnlvoUgL2FwaS9oZWFsdGgg5bCx57uqCiAgbGV0IHVwID0gZmFsc2U7CiAgZm9yIChsZXQgaSA9IDA7IGkgPCA0MCAmJiAhdXA7IGkrKykgewogICAgdHJ5IHsKICAgICAgY29uc3QgcmVzID0gYXdhaXQgZmV0Y2goQkFTRSArICcvYXBpL2hlYWx0aCcsIHsgc2lnbmFsOiBBYm9ydFNpZ25hbC50aW1lb3V0KDEwMDApIH0pOwogICAgICB1cCA9IHJlcy5vazsKICAgIH0gY2F0Y2ggKGUpIHsgYXdhaXQgbmV3IFByb21pc2UoKHIpID0+IHNldFRpbWVvdXQociwgMjUwKSk7IH0KICB9CiAgaWYgKCF1cCkgdGhyb3cgbmV3IEVycm9yKCdzZXJ2ZXIgZGlkIG5vdCBzdGFydCcpOwoKICAvLyAtLS0tIOWJjeerryBoYW5kbGVVbmxvY2sg5bqP5YiXIC0tLS0KICBsZXQgciA9IGF3YWl0IHJlcSgnUE9TVCcsICcvYXBpL2xvZ2luJywgbG9naW5GaWVsZHMoTkVXX0xPR0lOX1BBU1MpKTsKICBvaygn55m75b2VIGFkbWluL2FkbWluIDIwMCcsIHIuc3RhdHVzID09PSAyMDAgJiYgQm9vbGVhbihyLmJvZHkudG9rZW4pKTsKICBjb25zdCB0b2tlbiA9IHIuYm9keS50b2tlbiB8fCAnJzsKCiAgbGV0IG1ldGEgPSAoYXdhaXQgcmVxKCdHRVQnLCAnL2FwaS9tZXRhJywgdW5kZWZpbmVkLCB0b2tlbikpLmJvZHk7CiAgY29uc3QgaXNMZWdhY3kgPSBCb29sZWFuKG1ldGEudmVyaWZpZXIgJiYgIW1ldGEud3JhcHBlZCk7CiAgb2soJ0dFVCBtZXRhIOivhuWIq+S4uuaXp+W6kycsIGlzTGVnYWN5ICYmIG1ldGEuc2FsdCA9PT0gbGVnYWN5U2FsdEI2NCk7CgogIC8vIGNoZWNrTGVnYWN5VmVyaWZpZXLvvJrml6flj6Pku6TmtL7nlJ8g4oaSIOinoyB2ZXJpZmllcgogIGxldCBva1ZlcmlmaWVyID0gZmFsc2U7CiAgdHJ5IHsKICAgIGNvbnN0IHYgPSBvcGVuSlNPTihsZWdhY3lLZXksIC4uLihtZXRhLnZlcmlmaWVyLnNwbGl0KCc6JykpKTsKICAgIG9rVmVyaWZpZXIgPSB2LmNoZWNrID09PSAnbmFzLW5vdGVzLXZhdWx0LXYxJzsKICB9IGNhdGNoIChlKSB7IC8qIGV4cGVjdGVkLWZhbHNlICovIH0KICBvaygn5pen5Yqg5a+G5Y+j5Luk5qCh6aqMIHZlcmlmaWVyIOmAmui/hycsIG9rVmVyaWZpZXIpOwoKICAvLyDnmbvlvZXlj6Pku6QoYWRtaW4p5rS+55Sf5qCh6aqM5bqU5aSx6LSlIOKGkiDop6blj5HliY3nq6/igJzooaXpl67ml6fliqDlr4blj6Pku6TigJ3liIbmlK8KICBjb25zdCBrZXlMb2dpbiA9IGRlcml2ZUtleUJ5dGVzKE5FV19MT0dJTl9QQVNTLCBtZXRhLnNhbHQsIG1ldGEuaXRlcmF0aW9ucyk7CiAgbGV0IGxvZ2luRGVyaXZlRmFpbHMgPSBmYWxzZTsKICB0cnkgeyBnY21PcGVuKGtleUxvZ2luLCAuLi5tZXRhLnZlcmlmaWVyLnNwbGl0KCc6JykpOyB9IGNhdGNoIChlKSB7IGxvZ2luRGVyaXZlRmFpbHMgPSB0cnVlOyB9CiAgb2soJ+eZu+W9leWvhueggeKJoOaXp+W6k+WPo+S7pOaXtuagoemqjOWksei0pe+8iOS4jeW8uSBwcm9tcHTvvIknLCBsb2dpbkRlcml2ZUZhaWxzKTsKCiAgLy8gbWlncmF0ZUxlZ2FjeVZhdWx077ya5pawIHNhbHQrd3JhcEtleSjnmbvlvZXlj6Pku6QpK3drZXkg4oaSIHJlcGxhY2Ug5pu/5o2iIHZhdWx0CiAgY29uc3QgbWlnU2FsdEI2NCA9IGI2NChub2RlQ3J5cHRvLnJhbmRvbUJ5dGVzKDE2KSk7CiAgY29uc3Qgd3JhcEtleSA9IGRlcml2ZUtleUJ5dGVzKE5FV19MT0dJTl9QQVNTLCBtaWdTYWx0QjY0LCBQQktERjJfSVRFUik7CiAgY29uc3Qgd2tleSA9IG5ldyBVaW50OEFycmF5KG5vZGVDcnlwdG8ucmFuZG9tQnl0ZXMoMzIpKTsKICByID0gYXdhaXQgcmVxKCdQVVQnLCAnL2FwaS9tZXRhJywgewogICAgc2FsdDogbWlnU2FsdEI2NCwgd3JhcHBlZDogd3JhcFZhdWx0QjY0KHdyYXBLZXksIHdrZXkpLAogICAgaXRlcmF0aW9uczogUEJLREYyX0lURVIsIHZlcnNpb246IDEsIHJlcGxhY2U6IHRydWUsCiAgfSwgdG9rZW4pOwogIG9rKCdyZXBsYWNlIOabv+aNoiB2YXVsdCAyMDAnLCByLnN0YXR1cyA9PT0gMjAwICYmIHIuYm9keS5pbml0aWFsaXplZCA9PT0gdHJ1ZSk7CgogIC8vIOaXp+eslOiusO+8muaXp+WvhuaWh+S7jeWcqCDihpIg5pen5Y+j5Luk6Kej5a+GIOKGkiB3a2V5IOmHjeWKoOWvhiDihpIgUFVUCiAgbGV0IG5vdGVzID0gKGF3YWl0IHJlcSgnR0VUJywgJy9hcGkvbm90ZXMnLCB1bmRlZmluZWQsIHRva2VuKSkuYm9keS5ub3RlcyB8fCBbXTsKICBsZXQgbm90ZSA9IG5vdGVzLmZpbmQoKG4pID0+IG4uaWQgPT09IG5vdGVJZCk7CiAgb2soJ+aXp+eslOiusOS7jeWcqO+8iOaXp+WvhuaWh++8iScsIEJvb2xlYW4obm90ZSkgJiYgbm90ZS5wYXlsb2FkID09PSBuU2VhbC5wYXlsb2FkKTsKICBjb25zdCBsZWdhY3lEZWNvZGVkID0gb3BlbkpTT04obGVnYWN5S2V5LCBub3RlLml2LCBub3RlLnBheWxvYWQpOwogIG9rKCfml6flj6Pku6Top6Plh7rmraPmlocnLCBsZWdhY3lEZWNvZGVkLmJvZHkgPT09IG5vdGVQbGFpbi5ib2R5KTsKICBjb25zdCByZXNlYWxlZCA9IHNlYWxKU09OKHdrZXksIGxlZ2FjeURlY29kZWQpOwogIHIgPSBhd2FpdCByZXEoJ1BVVCcsICcvYXBpL25vdGVzLycgKyBub3RlSWQsIHsKICAgIGl2OiByZXNlYWxlZC5pdiwgcGF5bG9hZDogcmVzZWFsZWQucGF5bG9hZCwKICAgIHVwZGF0ZWRfYXQ6ICcyMDI2LTExLTI1VDEyOjAwOjAwLjAwMFonLCBkZXZpY2U6ICdtaWdyYXRlZGV2JywKICB9LCB0b2tlbik7CiAgb2soJ3drZXkg6YeN5Yqg5a+G5ZCO5o6o6YCBIDIwMCcsIHIuc3RhdHVzID09PSAyMDAgJiYgci5ib2R5LmFwcGxpZWQgPT09IHRydWUpOwoKICAvLyDmlrDnu5PmnoTop6PplIHlvoDov5TvvJrnmbvlvZXlj6Pku6Qg4oaSIHVud3JhcCDihpIgd2tleSDihpIg6Kej5a+G56yU6K6wCiAgbWV0YSA9IChhd2FpdCByZXEoJ0dFVCcsICcvYXBpL21ldGEnLCB1bmRlZmluZWQsIHRva2VuKSkuYm9keTsKICBjb25zdCB3a2V5QmFjayA9IHVud3JhcFZhdWx0QjY0KHdyYXBLZXksIG1ldGEud3JhcHBlZCk7CiAgb2soJ3Vud3JhcCDlj5blm54gd2tleSDlrZfoioLkuIDoh7QnLCBCdWZmZXIuZnJvbSh3a2V5QmFjaykuZXF1YWxzKEJ1ZmZlci5mcm9tKHdrZXkpKSk7CiAgbm90ZXMgPSAoYXdhaXQgcmVxKCdHRVQnLCAnL2FwaS9ub3RlcycsIHVuZGVmaW5lZCwgdG9rZW4pKS5ib2R5Lm5vdGVzIHx8IFtdOwogIG5vdGUgPSBub3Rlcy5maW5kKChuKSA9PiBuLmlkID09PSBub3RlSWQpOwogIGNvbnN0IG1pZ3JhdGVkID0gb3BlbkpTT04od2tleUJhY2ssIG5vdGUuaXYsIG5vdGUucGF5bG9hZCk7CiAgb2soJ+i/geenu+WQjiB3a2V5IOino+Wvhuato+aWh+S4gOiHtCcsIG1pZ3JhdGVkLnRpdGxlID09PSAn5pen5L6/562+JyAmJiBtaWdyYXRlZC5ib2R5ID09PSBub3RlUGxhaW4uYm9keSk7CgogIC8vIC0tLS0gc2F2ZUFjY291bnQg5pS55a+G5bqP5YiX77yI6LSm5oi35ZOI5biMICsg5YyF6KO55Y6f5a2Q5pu/5o2i77yJIC0tLS0KICBjb25zdCBuZXdXcmFwU2FsdEI2NCA9IGI2NChub2RlQ3J5cHRvLnJhbmRvbUJ5dGVzKDE2KSk7CiAgY29uc3QgbmV3V3JhcEtleSA9IGRlcml2ZUtleUJ5dGVzKE5FV19QQVNTX0FGVEVSLCBuZXdXcmFwU2FsdEI2NCwgUEJLREYyX0lURVIpOwogIHIgPSBhd2FpdCByZXEoJ1BVVCcsICcvYXBpL2FjY291bnQnLCB7CiAgICB1c2VybmFtZTogJ2FkbWluJywKICAgIGN1cnJlbnRfcGFzc3dvcmQ6IE5FV19MT0dJTl9QQVNTLAogICAgbmV3X3Bhc3N3b3JkOiBORVdfUEFTU19BRlRFUiwKICAgIHZhdWx0OiB7CiAgICAgIHNhbHQ6IG5ld1dyYXBTYWx0QjY0LCB3cmFwcGVkOiB3cmFwVmF1bHRCNjQobmV3V3JhcEtleSwgd2tleSksCiAgICAgIGl0ZXJhdGlvbnM6IFBCS0RGMl9JVEVSLCB2ZXJzaW9uOiAxLAogICAgfSwKICB9LCB0b2tlbik7CiAgb2soJ+aUueWvhivph43ljIXoo7kgMjAwJywgci5zdGF0dXMgPT09IDIwMCAmJiByLmJvZHkub2sgPT09IHRydWUpOwogIG9rKCfmlLnlr4blkI7ml6fkvJror53ooqvmkqTplIAnLCAoYXdhaXQgcmVxKCdHRVQnLCAnL2FwaS9tZXRhJywgdW5kZWZpbmVkLCB0b2tlbikpLnN0YXR1cyA9PT0gNDAxKTsKCiAgLy8g5paw5Y+j5Luk55m75b2VIOKGkiDop6PljIUg4oaSIOino+eslOiusO+8iHdrZXkg5LiN5Y+Y77yM56yU6K6w5a+G5paH5peg6ZyA5YaN5Yqo77yJCiAgciA9IGF3YWl0IHJlcSgnUE9TVCcsICcvYXBpL2xvZ2luJywgbG9naW5GaWVsZHMoTkVXX1BBU1NfQUZURVIpKTsKICBvaygn5paw5Y+j5Luk55m75b2VIDIwMCcsIHIuc3RhdHVzID09PSAyMDAgJiYgQm9vbGVhbihyLmJvZHkudG9rZW4pKTsKICBjb25zdCB0b2tlbjMgPSByLmJvZHkudG9rZW4gfHwgJyc7CiAgbWV0YSA9IChhd2FpdCByZXEoJ0dFVCcsICcvYXBpL21ldGEnLCB1bmRlZmluZWQsIHRva2VuMykpLmJvZHk7CiAgY29uc3Qgd2tleTMgPSB1bndyYXBWYXVsdEI2NChuZXdXcmFwS2V5LCBtZXRhLndyYXBwZWQpOwogIG9rKCfmlLnlr4blkI7op6PljIUgd2tleSDkuI3lj5gnLCBCdWZmZXIuZnJvbSh3a2V5MykuZXF1YWxzKEJ1ZmZlci5mcm9tKHdrZXkpKSk7CiAgbm90ZXMgPSAoYXdhaXQgcmVxKCdHRVQnLCAnL2FwaS9ub3RlcycsIHVuZGVmaW5lZCwgdG9rZW4zKSkuYm9keS5ub3RlcyB8fCBbXTsKICBub3RlID0gbm90ZXMuZmluZCgobikgPT4gbi5pZCA9PT0gbm90ZUlkKTsKICBjb25zdCBmaW5hbFBsYWluID0gb3BlbkpTT04od2tleTMsIG5vdGUuaXYsIG5vdGUucGF5bG9hZCk7CiAgb2soJ+aUueWvhuWQjueslOiusOS+neeEtuWPr+ino+WvhicsIGZpbmFsUGxhaW4uYm9keSA9PT0gbm90ZVBsYWluLmJvZHkpOwoKICAvLyDml6flj6Pku6TnmbvlvZXlupTlpLHmlYgKICBvaygn5pen5Y+j5Luk55m75b2V5aSx5pWIJywgKGF3YWl0IHJlcSgnUE9TVCcsICcvYXBpL2xvZ2luJywgbG9naW5GaWVsZHMoTkVXX0xPR0lOX1BBU1MpKSkuc3RhdHVzID09PSA0MDEpOwp9KSgpCiAgLmNhdGNoKChlKSA9PiB7IGZhaWwrKzsgY29uc29sZS5lcnJvcignICBGQVRBTCAnICsgKGUgJiYgZS5zdGFjayB8fCBlKSk7IH0pCiAgLmZpbmFsbHkoKCkgPT4gewogICAgdHJ5IHsgcHJvYy5raWxsKCk7IH0gY2F0Y2ggKGUpIHsgLyogZ29uZSAqLyB9CiAgICBmcy5ybVN5bmMoREFUQSwgeyByZWN1cnNpdmU6IHRydWUsIGZvcmNlOiB0cnVlIH0pOwogICAgY29uc29sZS5sb2coJ1xubGVnYWN5IG1pZ3JhdGlvbiB0ZXN0czogJyArIHBhc3MgKyAnIHBhc3MsICcgKyBmYWlsICsgJyBmYWlsJyk7CiAgICBwcm9jZXNzLmV4aXQoZmFpbCA/IDEgOiAwKTsKICB9KTsK
+'use strict';
+// 旧 verifier 加密库 → 新 wkey 包裹结构 的端到端迁移演练（零第三方依赖）。
+//
+// 用 node:sqlite 预注入 NAS 线上同款旧格式 vault（salt+verifier+310k，
+// 口令密钥直加密笔记），起真实 server.py，按前端 handleUnlock /
+// migrateLegacyVault / saveAccount 的调用序列走一遍：
+//   登录 → 旧口令校验 → wkey 重加密 → replace 替换 vault →
+//   改密（账户哈希+包裹原子替换）→ 新口令登录解包 → 解密全部笔记。
+// 客户端侧加解密走 cryptofb.js internals（与前端 http 兜底实现同源、
+// 已验与 WebCrypto/Node 字节级互操作），服务端为真实 server.py。
+//
+// 运行：node tools/test_legacy_migration.js   （NN_MIG_PORT 可覆盖端口）
+
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+const { spawn } = require('child_process');
+const nodeCrypto = require('crypto');
+const { DatabaseSync } = require('node:sqlite');
+
+const ROOT = path.join(__dirname, '..');
+const PORT = Number(process.env.NN_MIG_PORT || '18796');
+const BASE = 'http://127.0.0.1:' + PORT;
+const DATA = fs.mkdtempSync(path.join(os.tmpdir(), 'nn-mig-'));
+
+const PBKDF2_ITER = 310000;
+const LOGIN_ITERS = 100000;
+const OLD_VAULT_PASS = 'old-secret-中文';   // 旧版锁屏加密口令（与登录口令不同）
+const NEW_LOGIN_PASS = 'admin';             // 默认登录口令
+const NEW_PASS_AFTER = 'brand-new-p@ss';    // 改密后的新口令
+
+let pass = 0, fail = 0;
+function ok(name, cond) {
+  if (cond) { pass++; console.log('  PASS ' + name); }
+  else { fail++; console.log('  FAIL ' + name); }
+}
+
+// ---------- 客户端加密原语（cryptofb internals，同前端 http 兜底） ----------
+globalThis.__cryptofb_export_internals__ = true;
+eval(fs.readFileSync(path.join(ROOT, 'static', 'cryptofb.js'), 'utf8'));
+const I = globalThis.__cryptofb_internals__;
+const enc = new TextEncoder();
+const dec = new TextDecoder();
+const b64 = (b) => Buffer.from(b).toString('base64');
+const unb64 = (s) => new Uint8Array(Buffer.from(s, 'base64'));
+
+function deriveKeyBytes(passphrase, saltB64, iters) {
+  return I.pbkdf2(enc.encode(passphrase), unb64(saltB64), iters, 32);
+}
+function gcmSeal(keyBytes, ptBytes) {          // → {iv, payload}（同 app.js encryptJSON）
+  const iv = new Uint8Array(nodeCrypto.randomBytes(12));
+  const r = I.gcmEncrypt(I.expandKey(keyBytes), iv, ptBytes, null);
+  return { iv: b64(iv), payload: b64(Buffer.concat([Buffer.from(r.ciphertext), Buffer.from(r.tag)])) };
+}
+function gcmOpen(keyBytes, ivB64, payloadB64) { // → 明文 Uint8Array（失败抛错）
+  const iv = unb64(ivB64), blob = unb64(payloadB64);
+  return I.gcmDecrypt(I.expandKey(keyBytes), iv, blob.subarray(0, blob.length - 16), blob.subarray(blob.length - 16), null);
+}
+function sealJSON(keyBytes, value) { return gcmSeal(keyBytes, enc.encode(JSON.stringify(value))); }
+function openJSON(keyBytes, ivB64, payloadB64) { return JSON.parse(dec.decode(gcmOpen(keyBytes, ivB64, payloadB64))); }
+function wrapVaultB64(wrapKeyBytes, wkeyBytes) {  // 同 app.js wrapVault：iv:payload
+  const s = sealJSON(wrapKeyBytes, { w: b64(wkeyBytes) });
+  return s.iv + ':' + s.payload;
+}
+function unwrapVaultB64(wrapKeyBytes, wrapped) {
+  const parts = String(wrapped).split(':');
+  if (parts.length !== 2) throw new Error('bad wrapped format');
+  const v = openJSON(wrapKeyBytes, parts[0], parts[1]);
+  if (!v || typeof v.w !== 'string') throw new Error('bad wrapped payload');
+  return unb64(v.w);
+}
+
+// ---------- 预注入旧格式库（模拟 NAS 现状：verifier + 1 条旧笔记） ----------
+const legacySaltB64 = b64(nodeCrypto.randomBytes(16));
+const legacyKey = deriveKeyBytes(OLD_VAULT_PASS, legacySaltB64, PBKDF2_ITER);
+
+const vSeal = sealJSON(legacyKey, { check: 'nas-notes-vault-v1' });
+const verifierField = vSeal.iv + ':' + vSeal.payload;
+
+const notePlain = { title: '旧便签', body: '迁移演练正文', body_format: 'md', folder: '', attachments: [] };
+const nSeal = sealJSON(legacyKey, notePlain);
+const noteId = 'legacy-note-1';
+const now = '2026-11-25T10:00:00.000Z';
+
+const dbPath = path.join(DATA, 'notes.db');
+{
+  const db = new DatabaseSync(dbPath);
+  db.exec(
+    'CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);' +
+    'CREATE TABLE notes (id TEXT PRIMARY KEY, iv TEXT NOT NULL DEFAULT \'\',' +
+    ' payload TEXT NOT NULL DEFAULT \'\', created_at TEXT NOT NULL DEFAULT \'\',' +
+    ' updated_at TEXT NOT NULL DEFAULT \'\', deleted INTEGER NOT NULL DEFAULT 0,' +
+    ' device TEXT NOT NULL DEFAULT \'\');'
+  );
+  // 旧 vault：有 verifier、无 wrapped —— 与新库结构区分的关键
+  db.prepare('INSERT INTO meta (key,value) VALUES (?,?)').run(
+    'vault', JSON.stringify({ salt: legacySaltB64, verifier: verifierField, iterations: PBKDF2_ITER, version: 1 })
+  );
+  db.prepare('INSERT INTO notes (id,iv,payload,created_at,updated_at,deleted,device) VALUES (?,?,?,?,?,0,?)')
+    .run(noteId, nSeal.iv, nSeal.payload, now, now, 'olddev');
+  db.close();
+}
+
+// ---------- 起真实服务器 ----------
+const PY = process.env.NN_PYTHON || 'python';
+const proc = spawn(PY, [path.join(ROOT, 'server.py')], {
+  env: Object.assign({}, process.env, {
+    PORT: String(PORT), DATA_DIR: DATA, STATIC_DIR: path.join(ROOT, 'static'),
+  }),
+  stdio: 'ignore',
+});
+
+async function req(method, urlPath, body, token) {
+  const headers = { 'Content-Type': 'application/json' };
+  if (token) headers['X-Token'] = token;
+  const res = await fetch(BASE + urlPath, {
+    method, headers, body: body === undefined ? undefined : JSON.stringify(body),
+  });
+  let json = {};
+  try { json = await res.json(); } catch (e) { /* empty */ }
+  return { status: res.status, body: json };
+}
+
+// 新登录流程：账户名 + 密码（不再需要取盐/派生凭证）。
+function loginFields(passphrase) {
+  return { username: 'admin', password: passphrase };
+}
+
+(async () => {
+  // 等待 /api/health 就绪
+  let up = false;
+  for (let i = 0; i < 40 && !up; i++) {
+    try {
+      const res = await fetch(BASE + '/api/health', { signal: AbortSignal.timeout(1000) });
+      up = res.ok;
+    } catch (e) { await new Promise((r) => setTimeout(r, 250)); }
+  }
+  if (!up) throw new Error('server did not start');
+
+  // ---- 前端 handleUnlock 序列 ----
+  let r = await req('POST', '/api/login', loginFields(NEW_LOGIN_PASS));
+  ok('登录 admin/admin 200', r.status === 200 && Boolean(r.body.token));
+  const token = r.body.token || '';
+
+  let meta = (await req('GET', '/api/meta', undefined, token)).body;
+  const isLegacy = Boolean(meta.verifier && !meta.wrapped);
+  ok('GET meta 识别为旧库', isLegacy && meta.salt === legacySaltB64);
+
+  // checkLegacyVerifier：旧口令派生 → 解 verifier
+  let okVerifier = false;
+  try {
+    const v = openJSON(legacyKey, ...(meta.verifier.split(':')));
+    okVerifier = v.check === 'nas-notes-vault-v1';
+  } catch (e) { /* expected-false */ }
+  ok('旧加密口令校验 verifier 通过', okVerifier);
+
+  // 登录口令(admin)派生校验应失败 → 触发前端“补问旧加密口令”分支
+  const keyLogin = deriveKeyBytes(NEW_LOGIN_PASS, meta.salt, meta.iterations);
+  let loginDeriveFails = false;
+  try { gcmOpen(keyLogin, ...meta.verifier.split(':')); } catch (e) { loginDeriveFails = true; }
+  ok('登录密码≠旧库口令时校验失败（不弹 prompt）', loginDeriveFails);
+
+  // migrateLegacyVault：新 salt+wrapKey(登录口令)+wkey → replace 替换 vault
+  const migSaltB64 = b64(nodeCrypto.randomBytes(16));
+  const wrapKey = deriveKeyBytes(NEW_LOGIN_PASS, migSaltB64, PBKDF2_ITER);
+  const wkey = new Uint8Array(nodeCrypto.randomBytes(32));
+  r = await req('PUT', '/api/meta', {
+    salt: migSaltB64, wrapped: wrapVaultB64(wrapKey, wkey),
+    iterations: PBKDF2_ITER, version: 1, replace: true,
+  }, token);
+  ok('replace 替换 vault 200', r.status === 200 && r.body.initialized === true);
+
+  // 旧笔记：旧密文仍在 → 旧口令解密 → wkey 重加密 → PUT
+  let notes = (await req('GET', '/api/notes', undefined, token)).body.notes || [];
+  let note = notes.find((n) => n.id === noteId);
+  ok('旧笔记仍在（旧密文）', Boolean(note) && note.payload === nSeal.payload);
+  const legacyDecoded = openJSON(legacyKey, note.iv, note.payload);
+  ok('旧口令解出正文', legacyDecoded.body === notePlain.body);
+  const resealed = sealJSON(wkey, legacyDecoded);
+  r = await req('PUT', '/api/notes/' + noteId, {
+    iv: resealed.iv, payload: resealed.payload,
+    updated_at: '2026-11-25T12:00:00.000Z', device: 'migratedev',
+  }, token);
+  ok('wkey 重加密后推送 200', r.status === 200 && r.body.applied === true);
+
+  // 新结构解锁往返：登录口令 → unwrap → wkey → 解密笔记
+  meta = (await req('GET', '/api/meta', undefined, token)).body;
+  const wkeyBack = unwrapVaultB64(wrapKey, meta.wrapped);
+  ok('unwrap 取回 wkey 字节一致', Buffer.from(wkeyBack).equals(Buffer.from(wkey)));
+  notes = (await req('GET', '/api/notes', undefined, token)).body.notes || [];
+  note = notes.find((n) => n.id === noteId);
+  const migrated = openJSON(wkeyBack, note.iv, note.payload);
+  ok('迁移后 wkey 解密正文一致', migrated.title === '旧便签' && migrated.body === notePlain.body);
+
+  // ---- saveAccount 改密序列（账户哈希 + 包裹原子替换） ----
+  const newWrapSaltB64 = b64(nodeCrypto.randomBytes(16));
+  const newWrapKey = deriveKeyBytes(NEW_PASS_AFTER, newWrapSaltB64, PBKDF2_ITER);
+  r = await req('PUT', '/api/account', {
+    username: 'admin',
+    current_password: NEW_LOGIN_PASS,
+    new_password: NEW_PASS_AFTER,
+    vault: {
+      salt: newWrapSaltB64, wrapped: wrapVaultB64(newWrapKey, wkey),
+      iterations: PBKDF2_ITER, version: 1,
+    },
+  }, token);
+  ok('改密+重包裹 200', r.status === 200 && r.body.ok === true);
+  ok('改密后旧会话被撤销', (await req('GET', '/api/meta', undefined, token)).status === 401);
+
+  // 新口令登录 → 解包 → 解笔记（wkey 不变，笔记密文无需再动）
+  r = await req('POST', '/api/login', loginFields(NEW_PASS_AFTER));
+  ok('新口令登录 200', r.status === 200 && Boolean(r.body.token));
+  const token3 = r.body.token || '';
+  meta = (await req('GET', '/api/meta', undefined, token3)).body;
+  const wkey3 = unwrapVaultB64(newWrapKey, meta.wrapped);
+  ok('改密后解包 wkey 不变', Buffer.from(wkey3).equals(Buffer.from(wkey)));
+  notes = (await req('GET', '/api/notes', undefined, token3)).body.notes || [];
+  note = notes.find((n) => n.id === noteId);
+  const finalPlain = openJSON(wkey3, note.iv, note.payload);
+  ok('改密后笔记依然可解密', finalPlain.body === notePlain.body);
+
+  // 旧口令登录应失效
+  ok('旧口令登录失效', (await req('POST', '/api/login', loginFields(NEW_LOGIN_PASS))).status === 401);
+})()
+  .catch((e) => { fail++; console.error('  FATAL ' + (e && e.stack || e)); })
+  .finally(() => {
+    try { proc.kill(); } catch (e) { /* gone */ }
+    fs.rmSync(DATA, { recursive: true, force: true });
+    console.log('\nlegacy migration tests: ' + pass + ' pass, ' + fail + ' fail');
+    process.exit(fail ? 1 : 0);
+  });

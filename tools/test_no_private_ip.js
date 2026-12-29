@@ -1,1 +1,80 @@
-J3VzZSBzdHJpY3QnOw0KLy8g6ZqP5YyF5paH5Lu26ZqQ56eB5Zue5b2S77ya5L2c6ICF55qE5YaF572R5Zyw5Z2AL+ivgeS5pue7neS4jeiDvei/m+S7u+S9leWuieijheWMheOAgg0KLy8g5omr5o+PIFBXQSBzdGF0aWPjgIHlronljZMgYXNzZXRz44CB6bi/6JKZIHJhd2ZpbGUg5LiO5Lik5L6n5Y6f55Sf5rqQ56CB77yaDQovLyAgLSDkuI3lvpflh7rnjrAgMTkyLjE2OC54LnjvvIjkvZzogIXlrrbnlKjlsYDln5/nvZHmrrXvvIkNCi8vICAtIOS4jeW+l+WGjemaj+WMhSBjYS5jcnTvvIjlhoXnva4gcGluIOW3suWcqCB2My4wIOaVtOS9k+mAgOWcuu+8iQ0KLy8g57qv6Z2Z5oCB5qOA5p+l77yM6Zu25L6d6LWW44CC6L+Q6KGM77yabm9kZSB0b29scy90ZXN0X25vX3ByaXZhdGVfaXAuanMNCg0KY29uc3QgZnMgPSByZXF1aXJlKCdmcycpOw0KY29uc3QgcGF0aCA9IHJlcXVpcmUoJ3BhdGgnKTsNCg0KY29uc3QgUk9PVCA9IHBhdGguam9pbihfX2Rpcm5hbWUsICcuLicpOw0KY29uc3QgSEFQX1JPT1QgPSAnRTovSGFybW9ueU9TL25hcy1ub3Rlcy1oYXJtb255JzsNCg0KY29uc3QgRElSUyA9IFsNCiAgcGF0aC5qb2luKFJPT1QsICdzdGF0aWMnKSwNCiAgcGF0aC5qb2luKFJPT1QsICdhbmRyb2lkL2FwcC9zcmMvbWFpbi9hc3NldHMnKSwNCiAgcGF0aC5qb2luKFJPT1QsICdhbmRyb2lkL2FwcC9zcmMvbWFpbi9qYXZhJyksDQogIHBhdGguam9pbihST09ULCAnZGVwbG95JyksDQogIEhBUF9ST09UICsgJy9lbnRyeS9zcmMvbWFpbi9ldHMnLA0KICBIQVBfUk9PVCArICcvZW50cnkvc3JjL21haW4vcmVzb3VyY2VzL3Jhd2ZpbGUnDQpdOw0KLy8gY3J0L3BlbSDmmK8gYmFzZTY077yM5pyN5Yqh5Zmo6K+B5Lmm6YeM5ZCI5rOV5ZCr5pyJIFNBTiBJUO+8jOS4jeWPguS4jiBJUCDmiavmj4/vvJsNCi8vIOOAjOS4jemaj+WMheivgeS5puOAjeeUseS4i+mdouWNleeLrOeahOWtmOWcqOaAp+aWreiogOS/neivgeOAgg0KY29uc3QgU0NBTl9FWFQgPSBuZXcgU2V0KFsnLmpzJywgJy50cycsICcuamF2YScsICcuZXRzJywgJy5odG1sJywgJy5jc3MnLCAnLmpzb24nLCAnLmpzb241JywNCiAgJy53ZWJtYW5pZmVzdCcsICcuc3ZnJywgJy55bWwnLCAnLnlhbWwnLCAnLm1kJywgJy50eHQnLCAnLnB5JywgJy54bWwnLCAnLmt0cycsICcucHJvcGVydGllcyddKTsNCg0KbGV0IHBhc3MgPSAwOw0KZnVuY3Rpb24gb2sobmFtZSwgZm4pIHsNCiAgdHJ5IHsgZm4oKTsgcGFzcysrOyBjb25zb2xlLmxvZygnICBQQVNTICcgKyBuYW1lKTsgfQ0KICBjYXRjaCAoZSkgeyBjb25zb2xlLmVycm9yKCcgIEZBSUwgJyArIG5hbWUgKyAnOiAnICsgZS5tZXNzYWdlKTsgcHJvY2Vzcy5leGl0Q29kZSA9IDE7IH0NCn0NCg0KY29uc3QgUk9PVF9GSUxFUyA9IFsNCiAgJ2RvY2tlci1jb21wb3NlLnltbCcsDQogICdDSEFOR0VMT0cubWQnLA0KICAnUkVBRE1FLm1kJywNCiAgJ3NlcnZlci5weScNCl07DQoNCmZ1bmN0aW9uIHdhbGsoZGlyLCBvdXQpIHsNCiAgaWYgKCFmcy5leGlzdHNTeW5jKGRpcikpIHJldHVybiBvdXQ7DQogIGZvciAoY29uc3QgZW50IG9mIGZzLnJlYWRkaXJTeW5jKGRpciwgeyB3aXRoRmlsZVR5cGVzOiB0cnVlIH0pKSB7DQogICAgY29uc3QgcCA9IHBhdGguam9pbihkaXIsIGVudC5uYW1lKTsNCiAgICBpZiAoZW50LmlzRGlyZWN0b3J5KCkpIHdhbGsocCwgb3V0KTsNCiAgICBlbHNlIGlmIChTQ0FOX0VYVC5oYXMocGF0aC5leHRuYW1lKGVudC5uYW1lKS50b0xvd2VyQ2FzZSgpKSkgb3V0LnB1c2gocCk7DQogIH0NCiAgcmV0dXJuIG91dDsNCn0NCg0Kb2soJ+maj+WMhS/mupDnoIHmlofku7bph4zkuI3lh7rnjrDkvZzogIXlhoXnvZHnvZHmrrUgMTkyLjE2OC4nLCAoKSA9PiB7DQogIGNvbnN0IGhpdHMgPSBbXTsNCiAgZm9yIChjb25zdCBkaXIgb2YgRElSUykgew0KICAgIGZvciAoY29uc3QgZmlsZSBvZiB3YWxrKGRpciwgW10pKSB7DQogICAgICBjb25zdCB0ZXh0ID0gZnMucmVhZEZpbGVTeW5jKGZpbGUsICd1dGY4Jyk7DQogICAgICBpZiAoLzE5MlwuMTY4XC4vLnRlc3QodGV4dCkpIGhpdHMucHVzaChwYXRoLnJlbGF0aXZlKFJPT1QsIGZpbGUpKTsNCiAgICB9DQogIH0NCiAgZm9yIChjb25zdCByZWwgb2YgUk9PVF9GSUxFUykgew0KICAgIGNvbnN0IGZpbGUgPSBwYXRoLmpvaW4oUk9PVCwgcmVsKTsNCiAgICBpZiAoZnMuZXhpc3RzU3luYyhmaWxlKSAmJiAvMTkyXC4xNjhcLi8udGVzdChmcy5yZWFkRmlsZVN5bmMoZmlsZSwgJ3V0ZjgnKSkpIGhpdHMucHVzaChyZWwpOw0KICB9DQogIGFzc2VydDAoaGl0cy5sZW5ndGggPT09IDAsICflkKvlhoXnvZEgSVAg55qE5paH5Lu277yaJyArIGhpdHMuam9pbignLCAnKSk7DQp9KTsNCg0Kb2soJ+WGhee9ruivgeS5puS4jeWGjemaj+WMhe+8iHN0YXRpYyDkuI7puL/okpkgcmF3ZmlsZSDpg73msqHmnIkgY2EuY3J077yJJywgKCkgPT4gew0KICBhc3NlcnQwKCFmcy5leGlzdHNTeW5jKHBhdGguam9pbihST09ULCAnc3RhdGljL2NhLmNydCcpKSwgJ3N0YXRpYy9jYS5jcnQg5LuN5a2Y5ZyoJyk7DQogIGFzc2VydDAoIWZzLmV4aXN0c1N5bmMocGF0aC5qb2luKFJPT1QsICdhbmRyb2lkL2FwcC9zcmMvbWFpbi9hc3NldHMvY2EuY3J0JykpLCAn5a6J5Y2TIGFzc2V0cyDph4zmnIkgY2EuY3J0Jyk7DQogIGFzc2VydDAoIWZzLmV4aXN0c1N5bmMoSEFQX1JPT1QgKyAnL2VudHJ5L3NyYy9tYWluL3Jlc291cmNlcy9yYXdmaWxlL2NhLmNydCcpLCAn6bi/6JKZIHJhd2ZpbGUg6YeM5pyJIGNhLmNydCcpOw0KfSk7DQoNCm9rKCdzeW5jLWFzc2V0cy5qcyDkuI3lho3lkIzmraUgY2EuY3J0IOWIsOm4v+iSmSByYXdmaWxlJywgKCkgPT4gew0KICBjb25zdCB0ZXh0ID0gZnMucmVhZEZpbGVTeW5jKEhBUF9ST09UICsgJy90b29scy9zeW5jLWFzc2V0cy5qcycsICd1dGY4Jyk7DQogIGFzc2VydDAoIS9bJyJdY2FcLmNydFsnIl0vLnRlc3QodGV4dCksICdTVEFUSUNfRklMRVMg5LuN5YyF5ZCrIGNhLmNydCcpOw0KfSk7DQoNCmZ1bmN0aW9uIGFzc2VydDAoY29uZCwgbXNnKSB7DQogIGlmICghY29uZCkgdGhyb3cgbmV3IEVycm9yKG1zZyk7DQp9DQoNCmNvbnNvbGUubG9nKCdcbumaj+WMhemakOengeWbnuW9ku+8micgKyBwYXNzICsgJyBwYXNzJyk7DQo=
+'use strict';
+// 随包文件隐私回归：作者的内网地址/证书绝不能进任何安装包。
+// 扫描 PWA static、安卓 assets、鸿蒙 rawfile 与两侧原生源码：
+//  - 不得出现 192.168.x.x（作者家用局域网段）
+//  - 不得再随包 ca.crt（内置 pin 已在 v3.0 整体退场）
+// 纯静态检查，零依赖。运行：node tools/test_no_private_ip.js
+
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.join(__dirname, '..');
+const HAP_ROOT = 'E:/HarmonyOS/nas-notes-harmony';
+
+const DIRS = [
+  path.join(ROOT, 'static'),
+  path.join(ROOT, 'android/app/src/main/assets'),
+  path.join(ROOT, 'android/app/src/main/java'),
+  path.join(ROOT, 'deploy'),
+  HAP_ROOT + '/entry/src/main/ets',
+  HAP_ROOT + '/entry/src/main/resources/rawfile'
+];
+// crt/pem 是 base64，服务器证书里合法含有 SAN IP，不参与 IP 扫描；
+// 「不随包证书」由下面单独的存在性断言保证。
+const SCAN_EXT = new Set(['.js', '.ts', '.java', '.ets', '.html', '.css', '.json', '.json5',
+  '.webmanifest', '.svg', '.yml', '.yaml', '.md', '.txt', '.py', '.xml', '.kts', '.properties']);
+
+let pass = 0;
+function ok(name, fn) {
+  try { fn(); pass++; console.log('  PASS ' + name); }
+  catch (e) { console.error('  FAIL ' + name + ': ' + e.message); process.exitCode = 1; }
+}
+
+const ROOT_FILES = [
+  'docker-compose.yml',
+  'CHANGELOG.md',
+  'README.md',
+  'server.py'
+];
+
+function walk(dir, out) {
+  if (!fs.existsSync(dir)) return out;
+  for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, ent.name);
+    if (ent.isDirectory()) walk(p, out);
+    else if (SCAN_EXT.has(path.extname(ent.name).toLowerCase())) out.push(p);
+  }
+  return out;
+}
+
+ok('随包/源码文件里不出现作者内网网段 192.168.', () => {
+  const hits = [];
+  for (const dir of DIRS) {
+    for (const file of walk(dir, [])) {
+      const text = fs.readFileSync(file, 'utf8');
+      if (/192\.168\./.test(text)) hits.push(path.relative(ROOT, file));
+    }
+  }
+  for (const rel of ROOT_FILES) {
+    const file = path.join(ROOT, rel);
+    if (fs.existsSync(file) && /192\.168\./.test(fs.readFileSync(file, 'utf8'))) hits.push(rel);
+  }
+  assert0(hits.length === 0, '含内网 IP 的文件：' + hits.join(', '));
+});
+
+ok('内置证书不再随包（static 与鸿蒙 rawfile 都没有 ca.crt）', () => {
+  assert0(!fs.existsSync(path.join(ROOT, 'static/ca.crt')), 'static/ca.crt 仍存在');
+  assert0(!fs.existsSync(path.join(ROOT, 'android/app/src/main/assets/ca.crt')), '安卓 assets 里有 ca.crt');
+  assert0(!fs.existsSync(HAP_ROOT + '/entry/src/main/resources/rawfile/ca.crt'), '鸿蒙 rawfile 里有 ca.crt');
+});
+
+ok('sync-assets.js 不再同步 ca.crt 到鸿蒙 rawfile', () => {
+  const text = fs.readFileSync(HAP_ROOT + '/tools/sync-assets.js', 'utf8');
+  assert0(!/['"]ca\.crt['"]/.test(text), 'STATIC_FILES 仍包含 ca.crt');
+});
+
+function assert0(cond, msg) {
+  if (!cond) throw new Error(msg);
+}
+
+console.log('\n随包隐私回归：' + pass + ' pass');

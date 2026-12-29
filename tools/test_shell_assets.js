@@ -1,1 +1,135 @@
-J3VzZSBzdHJpY3QnOwovLyDlronljZPlo7PpnZnmgIHlm57lvZLvvJrlhoXogZTpobXmnoTlu7rjgIFXZWJSZXNvdXJjZVJlc3BvbnNlIOe8lueggeOAgeWOn+eUn+ahpeWTjeW6lOino+aekOOAggovLyDnuq/pnZnmgIHmo4Dmn6XvvIzpm7bkvp3otZbjgILov5DooYzvvJpub2RlIHRvb2xzL3Rlc3Rfc2hlbGxfYXNzZXRzLmpzCi8vCi8vIOiDjOaZr++8muWjs+aXqeacn+aKiiAidGV4dC9odG1sOyBjaGFyc2V0PXV0Zi04IiDmi4bmiJAgKCJ0ZXh0IiwiaHRtbCIpIOS8oOe7mQovLyBXZWJSZXNvdXJjZVJlc3BvbnNl77yI56ys5LqM5Liq5Y+C5pWw5piv5a2X56ym57yW56CB77yJ77yMV2ViVmlldyDmiorpppbpobXlvZPnuq/mlofmnKzvvIwKLy8g6KOF5Yiw5omL5py65LiK5bCx5piv5LiA54mH55m944CC6L+Z57uE5pat6KiA6Ziy5q2i5YaN54qv77yM5ZCM5pe25L+d6K+BIGluZGV4Lmh0bWwg55qE5qCH562+Ci8vIOS4jiBKYXZhIOmHjOeahOWGheiBlOabv+aNouS4suS4gOiHtO+8iOaUueWJjeerr+W/mOS6huWQjOatpeWjs++8jOWwseS8mumdmem7mOmAgOWbnueZveWxj++8ieOAggoKY29uc3QgZnMgPSByZXF1aXJlKCdmcycpOwpjb25zdCBwYXRoID0gcmVxdWlyZSgncGF0aCcpOwpjb25zdCBhc3NlcnQgPSByZXF1aXJlKCdub2RlOmFzc2VydCcpOwoKY29uc3QgUk9PVCA9IHBhdGguam9pbihfX2Rpcm5hbWUsICcuLicpOwpjb25zdCByZWFkRmlsZSA9IChwKSA9PiBmcy5yZWFkRmlsZVN5bmMocGF0aC5qb2luKFJPT1QsIHApLCAndXRmOCcpOwpjb25zdCBodG1sID0gcmVhZEZpbGUoJ3N0YXRpYy9pbmRleC5odG1sJyk7CmNvbnN0IGphdmEgPSByZWFkRmlsZSgnYW5kcm9pZC9hcHAvc3JjL21haW4vamF2YS9jb20vbmFzbm90ZXMvYXBwL01haW5BY3Rpdml0eS5qYXZhJyk7CmNvbnN0IGJyaWRnZSA9IHJlYWRGaWxlKCdhbmRyb2lkL2FwcC9zcmMvbWFpbi9hc3NldHMvX2JyaWRnZS5qcycpOwpjb25zdCBncmFkbGUgPSByZWFkRmlsZSgnYW5kcm9pZC9hcHAvYnVpbGQuZ3JhZGxlLmt0cycpOwoKbGV0IHBhc3MgPSAwOwpmdW5jdGlvbiBvayhuYW1lLCBmbikgewogIHRyeSB7IGZuKCk7IHBhc3MrKzsgY29uc29sZS5sb2coJyAgUEFTUyAnICsgbmFtZSk7IH0KICBjYXRjaCAoZSkgeyBjb25zb2xlLmVycm9yKCcgIEZBSUwgJyArIG5hbWUgKyAnOiAnICsgZS5tZXNzYWdlKTsgcHJvY2Vzcy5leGl0Q29kZSA9IDE7IH0KfQoKb2soJ1dlYlJlc291cmNlUmVzcG9uc2Ug55So5q2j56GuIE1JTUUg5LiOIHV0Zi04IOe8luegge+8iOeZveWxj+agueWboO+8iScsICgpID0+IHsKICBhc3NlcnQubWF0Y2goamF2YSwgL25ldyBXZWJSZXNvdXJjZVJlc3BvbnNlXChtZWRpYVR5cGVPZlwobWltZVwpLCAidXRmLTgiLyk7CiAgYXNzZXJ0Lm1hdGNoKGphdmEsIC9wcml2YXRlIHN0YXRpYyBTdHJpbmcgbWVkaWFUeXBlT2ZcKFN0cmluZyBtaW1lXCkvKTsKICBhc3NlcnQuZG9lc05vdE1hdGNoKGphdmEsIC9taW1lU3BsaXR8bWltZVN1Yi8pOwp9KTsKCm9rKCfpppbpobXkvJjlhYjotbDomZrmi5/ln5/vvIznqbrnmb3ml7boh6rliqjpmY3nuqfliLDlhoXogZTpobUnLCAoKSA9PiB7CiAgYXNzZXJ0Lm1hdGNoKGphdmEsIC93ZWJWaWV3XC5sb2FkVXJsXChBU1NFVF9PUklHSU4gXCsgIlwvIlwpLyk7CiAgYXNzZXJ0Lm1hdGNoKGphdmEsIC9wcml2YXRlIHZvaWQgZmFsbGJhY2tUb0lubGluZVwoU3RyaW5nIHJlYXNvblwpLyk7CiAgYXNzZXJ0Lm1hdGNoKGphdmEsIC93ZWJWaWV3XC5sb2FkRGF0YVdpdGhCYXNlVVJMXChiYXNlLCBidWlsZElubGluZVBhZ2VcKFwpLCAidGV4dFwvaHRtbCIsICJ1dGYtOCIsIGJhc2VcKS8pOwogIGFzc2VydC5tYXRjaChqYXZhLCAvZmFsbGJhY2tUb0lubGluZVwoIuS4u+aWh+aho+WKoOi9veWksei0pe+8miIvKTsKICBhc3NlcnQubWF0Y2goamF2YSwgL2lmIFwoYXR0ZW1wdCA9PSAwXCkgXHtccypmYWxsYmFja1RvSW5saW5lLyk7Cn0pOwoKb2soJ+WGheiBlOmhteaKiiBDU1Mg5LiO5Zub5Liq6ISa5pys6YO95aGe6L+bIEhUTUzvvIzlubblnKggPC9oZWFkPiDliY3ms6jlhaXljp/nlJ/moaUnLCAoKSA9PiB7CiAgYXNzZXJ0Lm9rKGh0bWwuaW5kZXhPZignPGxpbmsgcmVsPSJzdHlsZXNoZWV0IiBocmVmPSIvc3R5bGUuY3NzIj4nKSA+PSAwLCAnaW5kZXguaHRtbCDnvLrlsJEgc3R5bGUuY3NzIOW8leeUqCcpOwogIGFzc2VydC5tYXRjaChqYXZhLCAvPGxpbmsgcmVsPVxcInN0eWxlc2hlZXRcXCIgaHJlZj1cXCJcL3N0eWxlXC5jc3NcXCI+Lyk7CiAgZm9yIChjb25zdCBqcyBvZiBbJ2NyeXB0b2ZiLmpzJywgJ21kLmpzJywgJ2h0bWwybWQuanMnLCAnYXBwLmpzJ10pIHsKICAgIGFzc2VydC5vayhodG1sLmluZGV4T2YoJzxzY3JpcHQgc3JjPSIvJyArIGpzICsgJyI+PC9zY3JpcHQ+JykgPj0gMCwgJ2luZGV4Lmh0bWwg57y65bCRICcgKyBqcyk7CiAgICBhc3NlcnQub2soamF2YS5pbmRleE9mKCciPHNjcmlwdCBzcmM9XFwiLyIgKyBqcyArICJcXCI+PC9zY3JpcHQ+IicpID49IDAsICdKYXZhIOWGheiBlOS4suS4jiBpbmRleC5odG1sIOS4jeWMuemFje+8micgKyBqcyk7CiAgfQogIGFzc2VydC5tYXRjaChqYXZhLCAvcmVwbGFjZU9uY2VcKGh0bWwsICI8XC9oZWFkPiIsLyk7CiAgYXNzZXJ0Lm1hdGNoKGphdmEsIC93aW5kb3dcLl9fTk5fU0hFTExfXz10cnVlOy8pOwogIGFzc2VydC5tYXRjaChqYXZhLCAvZXNjYXBlRm9ySW5saW5lU2NyaXB0XCgvKTsKICBhc3NlcnQubWF0Y2goamF2YSwgLzxcL3NjcmlwdCIsICI8XFxcXFwvc2NyaXB0Ii8pOwp9KTsKCm9rKCflo7PlhoXkuI3ms6jlhowgU2VydmljZSBXb3JrZXLvvIjpnZnmgIHotYTmupDlt7LlhoXogZTvvIzmsqHmnInlj6/nvJPlrZjnmoTnvZHnu5zotYTmupDvvIknLCAoKSA9PiB7CiAgYXNzZXJ0Lm1hdGNoKHJlYWRGaWxlKCdzdGF0aWMvYXBwLmpzJyksIC9pZiBcKCdzZXJ2aWNlV29ya2VyJyBpbiBuYXZpZ2F0b3IgJiYgIXdpbmRvd1wuX19OTl9TSEVMTF9fXCkvKTsKfSk7Cgpvaygn5Y6f55Sf5qGl5oqKIGhlYWRlcnMgSlNPTiDop6PmnpDmiJDlr7nosaHvvIxzdGF0dXM9MCDmmI7noa7mjInnvZHnu5zlpLHotKXlpITnkIYnLCAoKSA9PiB7CiAgYXNzZXJ0Lm1hdGNoKGJyaWRnZSwgL0pTT05cLnBhcnNlXChyZXNwSGVhZGVyc1wpLyk7CiAgYXNzZXJ0Lm1hdGNoKGJyaWRnZSwgL2lmIFwoIXN0YXR1c1wpIFx7Lyk7CiAgYXNzZXJ0Lm1hdGNoKGJyaWRnZSwgL25ldyBSZXNwb25zZVwodGV4dCwgXHsgc3RhdHVzOiBzdGF0dXMsIGhlYWRlcnM6IGhkcnMgXH1cKS8pOwp9KTsKCm9rKCfomZrmi5/ln5/ov5Tlm57pppbpobXkuZ/ms6jlhaXlo7PmoIforrDkuI7moaXvvIjlkKbliJkgL2FwaS8g5LyaIDUwMiBCcmlkZ2UgVW5hdmFpbGFibGXvvIknLCAoKSA9PiB7CiAgY29uc3QgYmxvY2sgPSBqYXZhLnNsaWNlKGphdmEuaW5kZXhPZigncHJpdmF0ZSBXZWJSZXNvdXJjZVJlc3BvbnNlIGFzc2V0UmVzcG9uc2UnKSwKICAgIGphdmEuaW5kZXhPZigncHJpdmF0ZSBieXRlW10gcmVhZEFzc2V0Qnl0ZXMnKSk7CiAgYXNzZXJ0Lm1hdGNoKGJsb2NrLCAvImluZGV4XC5odG1sIlwuZXF1YWxzXChhc3NldE5hbWVcKS8pOwogIGFzc2VydC5tYXRjaChibG9jaywgL2luamVjdFNoZWxsU2NyaXB0c1woYmFzZVwpLyk7CiAgYXNzZXJ0Lm1hdGNoKGphdmEsIC9wcml2YXRlIFN0cmluZyBpbmplY3RTaGVsbFNjcmlwdHNcKFN0cmluZyBodG1sXCkvKTsKICAvLyDkuKTmnaHliqDovb3ot6/lvoTvvIjmi6bmiKrlmaggLyDlhoXogZTpmY3nuqfvvInlv4XpobvlhbHnlKjlkIzkuIDkuKrms6jlhaXlh73mlbAKICBjb25zdCBpbmxpbmUgPSBqYXZhLnNsaWNlKGphdmEuaW5kZXhPZigncHJpdmF0ZSBTdHJpbmcgYnVpbGRJbmxpbmVQYWdlJyksCiAgICBqYXZhLmluZGV4T2YoJ3ByaXZhdGUgU3RyaW5nIGluamVjdFNoZWxsU2NyaXB0cycpKTsKICBhc3NlcnQubWF0Y2goaW5saW5lLCAvcmV0dXJuIGluamVjdFNoZWxsU2NyaXB0c1woaHRtbFwpLyk7Cn0pOwoKb2soJ0FQSyDmiZPljIXphY3nva7vvJpzdGF0aWMg5LiOIG1haW4vYXNzZXRzIOmDvei/myBhc3NldHPvvIzniYjmnKzlj7flt7LpgJLlop4nLCAoKSA9PiB7CiAgYXNzZXJ0Lm1hdGNoKGdyYWRsZSwgL2Fzc2V0c1wuc3JjRGlyc1woInNyY1wvbWFpblwvYXNzZXRzIiwgc3RhdGljRGlyXC5wYXRoXCkvKTsKICBjb25zdCBjb2RlID0gL3ZlcnNpb25Db2RlID0gKFxkKykvLmV4ZWMoZ3JhZGxlKTsKICBhc3NlcnQub2soY29kZSAmJiBOdW1iZXIoY29kZVsxXSkgPj0gMjAsICd2ZXJzaW9uQ29kZSDlupTpgJLlop7vvIzlvZPliY0gJyArIChjb2RlICYmIGNvZGVbMV0pKTsKfSk7Cgpvaygn5LiK5p626buY6K6k57qv5pys5py677ya5LiN6aKE5aGrIE5BUyDlnLDlnYDvvIznqbrlnLDlnYDml7YgYXBpQXN5bmMg57ud5LiN5Ye6572RJywgKCkgPT4gewogIGFzc2VydC5tYXRjaChqYXZhLCAvcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIERFRkFVTFRfU0VSVkVSID0gIiI7Lyk7CiAgYXNzZXJ0Lm1hdGNoKGphdmEsIC9pZiBcKHNlcnZlclwuaXNFbXB0eVwoXClcKSBce1tcc1xTXSo/bm8gc2VydmVyIGNvbmZpZ3VyZWQvKTsKfSk7Cgpvaygn55So5oi3IENBIOahpe+8mnNldENhIOagoemqjCBQRU3jgIFnZXRDYS9jbGVhckNhIOm9kOWkh++8jOWtmCBTaGFyZWRQcmVmZXJlbmNlcyDkuI3lh7rnvZEnLCAoKSA9PiB7CiAgYXNzZXJ0Lm1hdGNoKGphdmEsIC9wdWJsaWMgU3RyaW5nIHNldENhXChTdHJpbmcgcGVtXCkvKTsKICBhc3NlcnQubWF0Y2goamF2YSwgL3B1YmxpYyBTdHJpbmcgZ2V0Q2FcKFwpLyk7CiAgYXNzZXJ0Lm1hdGNoKGphdmEsIC9wdWJsaWMgdm9pZCBjbGVhckNhXChcKS8pOwogIGFzc2VydC5tYXRjaChqYXZhLCAvcGFyc2VQZW1DZXJ0c1wocGVtXCkgPT0gbnVsbC8pOwogIGFzc2VydC5tYXRjaChqYXZhLCAvcHV0U3RyaW5nXChQUkVGX0NBLCBwZW1cKS8pOwp9KTsKCm9rKCdIVFRQUyDkv6Hku7vvvJrkuI3lhoXnva7ku7vkvZUgQ0EvcGlu77yM5a+85YWl6L+HIENBIOi1sOOAjOezu+e7n+ague+8i+WvvOWFpSBDQeOAjeWPoOWKoCcsICgpID0+IHsKICAvLyDlhoXnva4gcGluIOaVtOS9k+mAgOWcuu+8iHYzLjDvvInvvJrkuI3lvpflho3or7sgYXNzZXRzIOmHjOeahCBjYS5jcnTvvIzkuZ/kuI3lvpfmjInnoaznvJbnoIHkuLvmnLrmlL7ooYwKICBhc3NlcnQuZG9lc05vdE1hdGNoKGphdmEsIC9nZXRBc3NldHNcKFwpXC5vcGVuXCgiY2FcLmNydCJcKS8pOwogIGFzc2VydC5kb2VzTm90TWF0Y2goamF2YSwgL2J1aWxkUGlubmVkVHJ1c3QvKTsKICBhc3NlcnQuZG9lc05vdE1hdGNoKGphdmEsIC9waW5uZWRUcnVzdHxwaW5uZWRTc2xDb250ZXh0Lyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChqYXZhLCAvMTkyXC4xNjhcLi8pOwogIGFzc2VydC5tYXRjaChqYXZhLCAvY29tcG9zaXRlQ29udGV4dFwocHJlZnNcLmdldFN0cmluZ1woUFJFRl9DQSwgIiJcKVwpLyk7CiAgLy8g5aSN5ZCI5L+h5Lu777ya57O757uf6buY6K6k5qC55LiO55So5oi3IENBIOmDveWPguS4jumqjOetvu+8iHRyeSDkuIDkuKogY2F0Y2gg5YaN6K+V5Y+m5LiA5Liq77yJCiAgYXNzZXJ0Lm1hdGNoKGphdmEsIC9zeXNUbWZcLmluaXRcKFwoS2V5U3RvcmVcKSBudWxsXCkvKTsKICBhc3NlcnQubWF0Y2goamF2YSwgL2FcLmNoZWNrU2VydmVyVHJ1c3RlZFwoY2hhaW4sIGF1dGhUeXBlXCk7IFx9IGNhdGNoW1xzXFNdKj9iXC5jaGVja1NlcnZlclRydXN0ZWQvKTsKfSk7Cgpvaygn6K6+5aSH5a+G6ZKl5LiO5pyN5Yqh5Zmo6LSm5oi35qGl6b2Q5aSH77yI5pen5bqT6L+B56e75LiO6Z2Z6buY6YeN55m755qE5qC55Z+677yM5Y+q5a2YIFNoYXJlZFByZWZlcmVuY2Vz77yJJywgKCkgPT4gewogIGFzc2VydC5tYXRjaChqYXZhLCAvcHVibGljIFN0cmluZyBnZXREZXZpY2VTZWNyZXRcKFwpLyk7CiAgYXNzZXJ0Lm1hdGNoKGphdmEsIC9wcml2YXRlIHN0YXRpYyBmaW5hbCBTdHJpbmcgUFJFRl9ERVZfU0VDUkVUID0gImRldl9zZWNyZXQiOy8pOwogIGFzc2VydC5tYXRjaChqYXZhLCAvbmV3IGphdmFcLnNlY3VyaXR5XC5TZWN1cmVSYW5kb21cKFwpXC5uZXh0Qnl0ZXNcKGJ1ZlwpLyk7CiAgYXNzZXJ0Lm1hdGNoKGphdmEsIC9wdWJsaWMgU3RyaW5nIHNhdmVTZXJ2ZXJBY2NvdW50XChTdHJpbmcgdXNlcm5hbWUsIFN0cmluZyBwYXNzd29yZFwpLyk7CiAgYXNzZXJ0Lm1hdGNoKGphdmEsIC9wdWJsaWMgU3RyaW5nIGdldFNlcnZlckFjY291bnRcKFwpLyk7CiAgYXNzZXJ0Lm1hdGNoKGphdmEsIC9wdWJsaWMgdm9pZCBjbGVhclNlcnZlckFjY291bnRcKFwpLyk7Cn0pOwoKb2soJ+ahpeaOpeiEmuacrOazqOWFpeOAjOi/nuaOpeacjeWKoeWZqOOAjeihqOWNle+8iOWcsOWdgCvotKbmiLcr5a+G56CBK+i/nuaOpeW5tuWQjOatpe+8iScsICgpID0+IHsKICBhc3NlcnQubWF0Y2goYnJpZGdlLCAvaWQ9Im5uLXNlcnZlci1pbnB1dCIvKTsKICBhc3NlcnQubWF0Y2goYnJpZGdlLCAvaWQ9Im5uLXVzZXItaW5wdXQiLyk7CiAgYXNzZXJ0Lm1hdGNoKGJyaWRnZSwgL2lkPSJubi1wYXNzLWlucHV0Ii8pOwogIGFzc2VydC5tYXRjaChicmlkZ2UsIC9pZD0ibm4tY29ubmVjdC1idG4iLyk7CiAgYXNzZXJ0Lm1hdGNoKGJyaWRnZSwgL3dpbmRvd1wuTm5Db25uZWN0U2VydmVyXChceyBzZXJ2ZXI6IHYsIHVzZXJuYW1lOiB1c2VyLCBwYXNzd29yZDogcGFzcyBcfVwpLyk7CiAgYXNzZXJ0Lm1hdGNoKGJyaWRnZSwgL05hc05hdGl2ZVtcc1xTXXswLDQwMH1nZXRTZXJ2ZXJBY2NvdW50fGdldFNlcnZlckFjY291bnRcKFwpLyk7CiAgLy8g5pen44CM5L+d5a2Y5bm25rWL6K+V6L+e5o6l44CN6KGM77yI5pu+6aKE5aGr5L2c6ICF5YaF572R5Zyw5Z2A77yJ5b+F6aG75raI5aSxCiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChicmlkZ2UsIC/kv53lrZjlubbmtYvor5UvKTsKICBhc3NlcnQuZG9lc05vdE1hdGNoKGJyaWRnZSwgLzE5MlwuMTY4XC4vKTsKfSk7Cgpvaygn5qGl5o6l6ISa5pys5rOo5YWl44CM5a+85YWl5pys5ZywIENBIOivgeS5puOAjeaOp+S7tuW5tuWkhOeQhueKtuaAgS/muIXpmaQv5LqL5Lu25Yi35pawJywgKCkgPT4gewogIGFzc2VydC5tYXRjaChicmlkZ2UsIC9pZD0ibm4tY2EtZmlsZSIvKTsKICBhc3NlcnQubWF0Y2goYnJpZGdlLCAvYXBpXC5zZXRDYVwodGV4dFwpLyk7CiAgYXNzZXJ0Lm1hdGNoKGJyaWRnZSwgL25uLWNhLWNsZWFyLyk7CiAgYXNzZXJ0Lm1hdGNoKGJyaWRnZSwgL2FkZEV2ZW50TGlzdGVuZXJcKCdubjpzZXR0aW5ncy1vcGVuJy8pOwp9KTsKCmNvbnNvbGUubG9nKCdcblNoZWxsIGFzc2V0cyB0ZXN0czogJyArIHBhc3MgKyAnIHBhc3MnKTsK
+'use strict';
+// 安卓壳静态回归：内联页构建、WebResourceResponse 编码、原生桥响应解析。
+// 纯静态检查，零依赖。运行：node tools/test_shell_assets.js
+//
+// 背景：壳早期把 "text/html; charset=utf-8" 拆成 ("text","html") 传给
+// WebResourceResponse（第二个参数是字符编码），WebView 把首页当纯文本，
+// 装到手机上就是一片白。这组断言防止再犯，同时保证 index.html 的标签
+// 与 Java 里的内联替换串一致（改前端忘了同步壳，就会静默退回白屏）。
+
+const fs = require('fs');
+const path = require('path');
+const assert = require('node:assert');
+
+const ROOT = path.join(__dirname, '..');
+const readFile = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
+const html = readFile('static/index.html');
+const java = readFile('android/app/src/main/java/com/nasnotes/app/MainActivity.java');
+const bridge = readFile('android/app/src/main/assets/_bridge.js');
+const gradle = readFile('android/app/build.gradle.kts');
+
+let pass = 0;
+function ok(name, fn) {
+  try { fn(); pass++; console.log('  PASS ' + name); }
+  catch (e) { console.error('  FAIL ' + name + ': ' + e.message); process.exitCode = 1; }
+}
+
+ok('WebResourceResponse 用正确 MIME 与 utf-8 编码（白屏根因）', () => {
+  assert.match(java, /new WebResourceResponse\(mediaTypeOf\(mime\), "utf-8"/);
+  assert.match(java, /private static String mediaTypeOf\(String mime\)/);
+  assert.doesNotMatch(java, /mimeSplit|mimeSub/);
+});
+
+ok('首页优先走虚拟域，空白时自动降级到内联页', () => {
+  assert.match(java, /webView\.loadUrl\(ASSET_ORIGIN \+ "\/"\)/);
+  assert.match(java, /private void fallbackToInline\(String reason\)/);
+  assert.match(java, /webView\.loadDataWithBaseURL\(base, buildInlinePage\(\), "text\/html", "utf-8", base\)/);
+  assert.match(java, /fallbackToInline\("主文档加载失败："/);
+  assert.match(java, /if \(attempt == 0\) \{\s*fallbackToInline/);
+});
+
+ok('内联页把 CSS 与四个脚本都塞进 HTML，并在 </head> 前注入原生桥', () => {
+  assert.ok(html.indexOf('<link rel="stylesheet" href="/style.css">') >= 0, 'index.html 缺少 style.css 引用');
+  assert.match(java, /<link rel=\\"stylesheet\\" href=\\"\/style\.css\\">/);
+  for (const js of ['cryptofb.js', 'md.js', 'html2md.js', 'app.js']) {
+    assert.ok(html.indexOf('<script src="/' + js + '"></script>') >= 0, 'index.html 缺少 ' + js);
+    assert.ok(java.indexOf('"<script src=\\"/" + js + "\\"></script>"') >= 0, 'Java 内联串与 index.html 不匹配：' + js);
+  }
+  assert.match(java, /replaceOnce\(html, "<\/head>",/);
+  assert.match(java, /window\.__NN_SHELL__=true;/);
+  assert.match(java, /escapeForInlineScript\(/);
+  assert.match(java, /<\/script", "<\\\\\/script"/);
+});
+
+ok('壳内不注册 Service Worker（静态资源已内联，没有可缓存的网络资源）', () => {
+  assert.match(readFile('static/app.js'), /if \('serviceWorker' in navigator && !window\.__NN_SHELL__\)/);
+});
+
+ok('原生桥把 headers JSON 解析成对象，status=0 明确按网络失败处理', () => {
+  assert.match(bridge, /JSON\.parse\(respHeaders\)/);
+  assert.match(bridge, /if \(!status\) \{/);
+  assert.match(bridge, /new Response\(text, \{ status: status, headers: hdrs \}\)/);
+});
+
+ok('虚拟域返回首页也注入壳标记与桥（否则 /api/ 会 502 Bridge Unavailable）', () => {
+  const block = java.slice(java.indexOf('private WebResourceResponse assetResponse'),
+    java.indexOf('private byte[] readAssetBytes'));
+  assert.match(block, /"index\.html"\.equals\(assetName\)/);
+  assert.match(block, /injectShellScripts\(base\)/);
+  assert.match(java, /private String injectShellScripts\(String html\)/);
+  // 两条加载路径（拦截器 / 内联降级）必须共用同一个注入函数
+  const inline = java.slice(java.indexOf('private String buildInlinePage'),
+    java.indexOf('private String injectShellScripts'));
+  assert.match(inline, /return injectShellScripts\(html\)/);
+});
+
+ok('APK 打包配置：static 与 main/assets 都进 assets，版本号已递增', () => {
+  assert.match(gradle, /assets\.srcDirs\("src\/main\/assets", staticDir\.path\)/);
+  const code = /versionCode = (\d+)/.exec(gradle);
+  assert.ok(code && Number(code[1]) >= 20, 'versionCode 应递增，当前 ' + (code && code[1]));
+});
+
+ok('上架默认纯本机：不预填 NAS 地址，空地址时 apiAsync 绝不出网', () => {
+  assert.match(java, /private static final String DEFAULT_SERVER = "";/);
+  assert.match(java, /if \(server\.isEmpty\(\)\) \{[\s\S]*?no server configured/);
+});
+
+ok('用户 CA 桥：setCa 校验 PEM、getCa/clearCa 齐备，存 SharedPreferences 不出网', () => {
+  assert.match(java, /public String setCa\(String pem\)/);
+  assert.match(java, /public String getCa\(\)/);
+  assert.match(java, /public void clearCa\(\)/);
+  assert.match(java, /parsePemCerts\(pem\) == null/);
+  assert.match(java, /putString\(PREF_CA, pem\)/);
+});
+
+ok('HTTPS 信任：不内置任何 CA/pin，导入过 CA 走「系统根＋导入 CA」叠加', () => {
+  // 内置 pin 整体退场（v3.0）：不得再读 assets 里的 ca.crt，也不得按硬编码主机放行
+  assert.doesNotMatch(java, /getAssets\(\)\.open\("ca\.crt"\)/);
+  assert.doesNotMatch(java, /buildPinnedTrust/);
+  assert.doesNotMatch(java, /pinnedTrust|pinnedSslContext/);
+  assert.doesNotMatch(java, /192\.168\./);
+  assert.match(java, /compositeContext\(prefs\.getString\(PREF_CA, ""\)\)/);
+  // 复合信任：系统默认根与用户 CA 都参与验签（try 一个 catch 再试另一个）
+  assert.match(java, /sysTmf\.init\(\(KeyStore\) null\)/);
+  assert.match(java, /a\.checkServerTrusted\(chain, authType\); \} catch[\s\S]*?b\.checkServerTrusted/);
+});
+
+ok('设备密钥与服务器账户桥齐备（旧库迁移与静默重登的根基，只存 SharedPreferences）', () => {
+  assert.match(java, /public String getDeviceSecret\(\)/);
+  assert.match(java, /private static final String PREF_DEV_SECRET = "dev_secret";/);
+  assert.match(java, /new java\.security\.SecureRandom\(\)\.nextBytes\(buf\)/);
+  assert.match(java, /public String saveServerAccount\(String username, String password\)/);
+  assert.match(java, /public String getServerAccount\(\)/);
+  assert.match(java, /public void clearServerAccount\(\)/);
+});
+
+ok('桥接脚本注入「连接服务器」表单（地址+账户+密码+连接并同步）', () => {
+  assert.match(bridge, /id="nn-server-input"/);
+  assert.match(bridge, /id="nn-user-input"/);
+  assert.match(bridge, /id="nn-pass-input"/);
+  assert.match(bridge, /id="nn-connect-btn"/);
+  assert.match(bridge, /window\.NnConnectServer\(\{ server: v, username: user, password: pass \}\)/);
+  assert.match(bridge, /NasNative[\s\S]{0,400}getServerAccount|getServerAccount\(\)/);
+  // 旧「保存并测试连接」行（曾预填作者内网地址）必须消失
+  assert.doesNotMatch(bridge, /保存并测试/);
+  assert.doesNotMatch(bridge, /192\.168\./);
+});
+
+ok('桥接脚本注入「导入本地 CA 证书」控件并处理状态/清除/事件刷新', () => {
+  assert.match(bridge, /id="nn-ca-file"/);
+  assert.match(bridge, /api\.setCa\(text\)/);
+  assert.match(bridge, /nn-ca-clear/);
+  assert.match(bridge, /addEventListener\('nn:settings-open'/);
+});
+
+console.log('\nShell assets tests: ' + pass + ' pass');

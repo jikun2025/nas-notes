@@ -1,1 +1,28 @@
-IyEvYmluL2Jhc2gKIyDovbvnrb7vvJpEb2NrZXIg5bqU55So55qE5ZCv5YGc55Sx6aOe54mb5bqU55So5Lit5b+D5omn6KGMIGNvbXBvc2XvvIzmnKzohJrmnKzlj6rotJ/otKPlm57nrZTov5DooYznirbmgIHjgIIKIyDpgIDlh7rnoIHvvJowIOi/kOihjOS4rSAvIDMg5pyq6L+Q6KGMIC8gMSDlj4LmlbDplJnor6/jgIIKCkNPTlRBSU5FUl9OQU1FPSJuYXNub3RlcyIKCmlzX3J1bm5pbmcoKSB7CiAgICBbICIkKGRvY2tlciBpbnNwZWN0IC1mICd7ey5TdGF0ZS5SdW5uaW5nfX0nICIkQ09OVEFJTkVSX05BTUUiIDI+L2Rldi9udWxsKSIgPSAidHJ1ZSIgXQp9CgpjYXNlICIkMSIgaW4KICAgIHN0YXJ0KQogICAgICAgIGV4aXQgMAogICAgICAgIDs7CiAgICBzdG9wKQogICAgICAgIGV4aXQgMAogICAgICAgIDs7CiAgICBzdGF0dXMpCiAgICAgICAgaWYgaXNfcnVubmluZzsgdGhlbgogICAgICAgICAgICBleGl0IDAKICAgICAgICBmaQogICAgICAgIGV4aXQgMwogICAgICAgIDs7CiAgICAqKQogICAgICAgIGVjaG8gIlVua25vd24gY29tbWFuZDogJDEiID4gIiRUUklNX1RFTVBfTE9HRklMRSIKICAgICAgICBleGl0IDEKICAgICAgICA7Owplc2FjCg==
+#!/bin/bash
+# 轻签：Docker 应用的启停由飞牛应用中心执行 compose，本脚本只负责回答运行状态。
+# 退出码：0 运行中 / 3 未运行 / 1 参数错误。
+
+CONTAINER_NAME="nasnotes"
+
+is_running() {
+    [ "$(docker inspect -f '{{.State.Running}}' "$CONTAINER_NAME" 2>/dev/null)" = "true" ]
+}
+
+case "$1" in
+    start)
+        exit 0
+        ;;
+    stop)
+        exit 0
+        ;;
+    status)
+        if is_running; then
+            exit 0
+        fi
+        exit 3
+        ;;
+    *)
+        echo "Unknown command: $1" > "$TRIM_TEMP_LOGFILE"
+        exit 1
+        ;;
+esac

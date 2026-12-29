@@ -1,1 +1,15 @@
-IyEvYmluL2Jhc2gKIyDlronoo4XlkI7vvJrlh4blpIfmlbDmja7nm67lvZXvvIjmlbDmja7lupPkuI7pmYTku7bpg73lnKjov5nph4zvvIzpmo/lupTnlKjljYfnuqfkv53nlZnvvInjgIIKIyDor6XohJrmnKzlj6/og73ooqvph43lpI3miafooYzvvIzlv4Xpobvlj6/ph43lhaXjgIIKCkRBVEFfRElSPSIke1RSSU1fUEtHVkFSOi0vdmFyL2FwcHMvJHtUUklNX0FQUE5BTUU6LW5hc25vdGVzfS92YXJ9IgoKaWYgISBta2RpciAtcCAiJERBVEFfRElSIiAyPi9kZXYvbnVsbDsgdGhlbgogICAgZWNobyAi5peg5rOV5Yib5bu65pWw5o2u55uu5b2VICR7REFUQV9ESVJ977yM6K+35qOA5p+l5a2Y5YKo56m66Ze05p2D6ZmQ44CCIiA+ICIkVFJJTV9URU1QX0xPR0ZJTEUiCiAgICBleGl0IDEKZmkKCiMg5pWw5o2u5bqT5YaF5ZCr5Yqg5a+G5ZCO55qE56yU6K6w77yM5LuF5YWB6K645bqU55So6Ieq6Lqr6K6/6Zeu44CCCmNobW9kIDcwMCAiJERBVEFfRElSIiAyPi9kZXYvbnVsbCB8fCB0cnVlCgpleGl0IDAK
+#!/bin/bash
+# 安装后：准备数据目录（数据库与附件都在这里，随应用升级保留）。
+# 该脚本可能被重复执行，必须可重入。
+
+DATA_DIR="${TRIM_PKGVAR:-/var/apps/${TRIM_APPNAME:-nasnotes}/var}"
+
+if ! mkdir -p "$DATA_DIR" 2>/dev/null; then
+    echo "无法创建数据目录 ${DATA_DIR}，请检查存储空间权限。" > "$TRIM_TEMP_LOGFILE"
+    exit 1
+fi
+
+# 数据库内含加密后的笔记，仅允许应用自身访问。
+chmod 700 "$DATA_DIR" 2>/dev/null || true
+
+exit 0

@@ -1,1 +1,7 @@
-IyDkuI3oh6rliqjovazmjaLmjaLooYzvvJrmupDmlofku7bph4wgLmpzIOaYryBDUkxG44CBLnB5IOaYryBMRu+8jOa1i+ivleeUqOS+i+WSjOWjs+WGheiBlOmhtQojIOmDveaMieWOn+Wtl+iKguivu+WPlu+8jOiuqSBnaXQg5pS55YaZ5Lya5byV5YWl5pW05paH5Lu257qnIGRpZmYg5bm25b2x5ZON5omT5YyF5qCh6aqM44CCCiogLXRleHQKCioucG5nIGJpbmFyeQoqLmpwZyBiaW5hcnkKKi5hcGsgYmluYXJ5Cg==
+# 不自动转换换行：源文件里 .js 是 CRLF、.py 是 LF，测试用例和壳内联页
+# 都按原字节读取，让 git 改写会引入整文件级 diff 并影响打包校验。
+* -text
+
+*.png binary
+*.jpg binary
+*.apk binary

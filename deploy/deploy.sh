@@ -1,1 +1,31 @@
-IyDkuIDplK7pg6jnvbLovbvnrb4gTmFzTm90ZXMg5Yiw6aOe54mbIE5BU++8iOWcqCBOQVMg55qEIFNTSC/nvZHpobXnu4jnq6/ph4zmiafooYzvvIkNCiMg55So5rOV77ya5oqK5pW05Liq5LuT5bqT55uu5b2V5Lyg5YiwIE5BU++8iOS+i+WmgiB+L25hcy1ub3Rlc++8ie+8jGNkIOi/m+WOu+WQjuaJp+ihjCBiYXNoIGRlcGxveS9kZXBsb3kuc2gNCnNldCAtZXVvIHBpcGVmYWlsDQoNClRBUkdFVF9ESVI9IiQoY2QgIiQoZGlybmFtZSAiJDAiKS8uLiIgJiYgcHdkKSINCmNkICIkVEFSR0VUX0RJUiINCmVjaG8gIumDqOe9suebruW9lTogJFRBUkdFVF9ESVIiDQoNCiMg5Y+v6YCJ6LSm5oi35byV5a+877yaLmVudiDph4zlj6/lhpkgTk9URVNfVVNFUiAvIE5PVEVTX1BBU1PvvIjku4XpppbmrKHlu7rlupPml7bnlJ/mlYjvvInjgIINCiMg5LiN6K6+5YiZ6buY6K6k6LSm5oi3IGFkbWluIC8gYWRtaW7vvIzor7fpppbmrKHnmbvlvZXlkI7lnKjnvZHpobXjgIzorr7nva7jgI3kuK3kv67mlLnlj6Pku6TjgIINCg0KIyDpo57niZvoh6rluKYgRG9ja2Vy77yb6Iul5pegIGNvbXBvc2UgdjIg5o+S5Lu25YiZ6YCA5ZueIGRvY2tlci1jb21wb3NlDQppZiBkb2NrZXIgY29tcG9zZSB2ZXJzaW9uID4vZGV2L251bGwgMj4mMTsgdGhlbg0KICBEQz0iZG9ja2VyIGNvbXBvc2UiDQplbGlmIGNvbW1hbmQgLXYgZG9ja2VyLWNvbXBvc2UgPi9kZXYvbnVsbCAyPiYxOyB0aGVuDQogIERDPSJkb2NrZXItY29tcG9zZSINCmVsc2UNCiAgZWNobyAi5pyq5om+5YiwIGRvY2tlciBjb21wb3Nl77yM6K+35YWI5Zyo6aOe54mb44CMRG9ja2Vy44CN5bqU55So6YeM5ZCv55SoIENvbXBvc2UiID4mMg0KICBleGl0IDENCmZpDQoNCiREQyBidWlsZA0KJERDIHVwIC1kDQpzbGVlcCAyDQplY2hvICI9PSDlgaXlurfmo4Dmn6UgPT0iDQpjdXJsIC1zZiBodHRwOi8vMTI3LjAuMC4xOjI4MDgwL2FwaS9oZWFsdGggJiYgZWNobyB8fCBlY2hvICLlgaXlurfmo4Dmn6XmnKrpgJrov4fvvIzmn6XnnIvml6Xlv5c6ICREQyBsb2dzIC0tdGFpbCA1MCINCg0KZWNobyAiPT0g5a6M5oiQID09Ig0KZWNobyAi5bGA5Z+f572R6K6/6ZeuOiBodHRwOi8vJChob3N0bmFtZSAtSSAyPi9kZXYvbnVsbCB8IGF3ayAne3ByaW50ICQxfScgfHwgZWNobyBOQVNfSVApOjI4MDgwIg0KZWNobyAi6buY6K6k6LSm5oi3IGFkbWluIC8gYWRtaW7vvIjmiJYgLmVudiDph4wgTk9URVNfVVNFUi9OT1RFU19QQVNTIOaMh+WumueahOi0puaIt++8ie+8jOivt+mmluasoeeZu+W9leWQjuWcqOe9kemhteOAjOiuvue9ruOAjeS4reS/ruaUueWPo+S7pOOAgiINCmVjaG8gIuaPkOmGku+8muaJi+acuua1j+iniOWZqCBQV0Eg5LiO6bqm5YWL6aOO6ZyA6KaBIEhUVFBT77yI5Y+N5Luj6K+B5Lmm77yJ77yb5a6J5Y2TIEFQSyDlo7Pml6DpnIAgSFRUUFPjgIIiDQo=
+# 一键部署轻签 NasNotes 到飞牛 NAS（在 NAS 的 SSH/网页终端里执行）
+# 用法：把整个仓库目录传到 NAS（例如 ~/nas-notes），cd 进去后执行 bash deploy/deploy.sh
+set -euo pipefail
+
+TARGET_DIR="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$TARGET_DIR"
+echo "部署目录: $TARGET_DIR"
+
+# 可选账户引导：.env 里可写 NOTES_USER / NOTES_PASS（仅首次建库时生效）。
+# 不设则默认账户 admin / admin，请首次登录后在网页「设置」中修改口令。
+
+# 飞牛自带 Docker；若无 compose v2 插件则退回 docker-compose
+if docker compose version >/dev/null 2>&1; then
+  DC="docker compose"
+elif command -v docker-compose >/dev/null 2>&1; then
+  DC="docker-compose"
+else
+  echo "未找到 docker compose，请先在飞牛「Docker」应用里启用 Compose" >&2
+  exit 1
+fi
+
+$DC build
+$DC up -d
+sleep 2
+echo "== 健康检查 =="
+curl -sf http://127.0.0.1:28080/api/health && echo || echo "健康检查未通过，查看日志: $DC logs --tail 50"
+
+echo "== 完成 =="
+echo "局域网访问: http://$(hostname -I 2>/dev/null | awk '{print $1}' || echo NAS_IP):28080"
+echo "默认账户 admin / admin（或 .env 里 NOTES_USER/NOTES_PASS 指定的账户），请首次登录后在网页「设置」中修改口令。"
+echo "提醒：手机浏览器 PWA 与麦克风需要 HTTPS（反代证书）；安卓 APK 壳无需 HTTPS。"
