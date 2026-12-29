@@ -261,6 +261,9 @@
             <div class="settings-group">
               <button type="button" class="settings-group-item" data-settings-panel="about"><span class="sg-icon"><span data-icon="info"></span></span><span class="sg-text"><span class="sg-title">关于</span><span class="sg-desc">版本与历史更新记录</span></span><span class="sg-arrow" data-icon="chevron"></span></button>
             </div>
+            <div class="settings-group">
+              <button type="button" class="settings-group-item" data-settings-panel="help"><span class="sg-icon"><span data-icon="book"></span></span><span class="sg-text"><span class="sg-title">使用说明</span><span class="sg-desc">快速上手、加密备份、同步与常见问题</span></span><span class="sg-arrow" data-icon="chevron"></span></button>
+            </div>
           </section>
           <section class="settings-panel" data-panel="account" hidden>
             <p class="settings-lead">账户名和密码可随时修改。密码既是本机加密库的解锁口令，也是登录所连 NAS 的账户口令：改密码时应用会自动重新封装加密库，已有便签不受影响。</p>
@@ -353,6 +356,55 @@
             </div>
             <div class="about-changelog" id="aboutChangelog">
               <h5>历史更新记录</h5>
+            </div>
+          </section>
+          <section class="settings-panel" data-panel="help" hidden>
+            <p class="settings-lead">轻签是一款端到端加密的便签应用：内容先加密写进本机，再按需与 NAS 同步。以下说明按「上手 → 加密 → 同步 → 附件 → 常见问题」排列，覆盖日常使用与数据恢复的全部关键操作。</p>
+            <div class="help-card">
+              <h5>快速上手</h5>
+              <ol class="help-list">
+                <li><b>解锁进入</b>：每次打开应用都要输入本机账户密码（默认口令 admin，首次使用会强制修改，至少 8 位）。</li>
+                <li><b>新建便签</b>：点底部「新建」或列表上方的 ＋；空白便签直接进富文本，方便立刻输入。</li>
+                <li><b>编辑与保存</b>：工具栏支持加粗、列表、代办、表格、图片、录音、颜色等；点「✓ 保存」或离开编辑区自动保存。</li>
+                <li><b>分类管理</b>：侧栏（手机端点 ☰）可新建、改名、删除分类；列表按「父级分类 → 子级便签」层级展示。</li>
+                <li><b>搜索</b>：顶部搜索框全文检索，命中词高亮并可用「上一个 / 下一个」跳转，退出搜索按钮一键清空。</li>
+              </ol>
+            </div>
+            <div class="help-card">
+              <h5>加密与数据备份</h5>
+              <ol class="help-list">
+                <li><b>端到端加密</b>：便签用随机密钥 AES-256-GCM 加密，密钥再由你的口令派生密钥封装；服务端与本机数据库只存密文。</li>
+                <li><b>导出加密备份</b>：设置 → 数据与备份 → 导出，得到密文 JSON（含 KDF 参数与全部便签密文，不含明文）。</li>
+                <li><b>导入恢复</b>：设置 → 数据与备份 → 导入，选择备份文件并输入同一账户密码；导入会替换本机库，请先导出当前备份。</li>
+                <li><b>忘记口令怎么办</b>：本机便签与 NAS 上的密文都无法解密，只能重头开始——这是端到端加密的代价，请务必记牢口令。</li>
+              </ol>
+            </div>
+            <div class="help-card">
+              <h5>同步与多端使用</h5>
+              <ol class="help-list">
+                <li><b>本机优先</b>：断网也能读写，改动进入待同步队列；联网后点「立即同步」上传。</li>
+                <li><b>连接 NAS</b>：设置 → 连接服务器填写地址与账户密码；HTTPS 自签服务可导入自家 CA 证书。</li>
+                <li><b>同步方式</b>：手动（推荐，点按钮才联网）或自动（编辑后、解锁、联网及定时同步，间隔可设 10 秒～24 小时）。</li>
+                <li><b>冲突裁决</b>：多端同时编辑按时间戳裁决，时间相同按设备标识；本机数据以服务端为准刷新。</li>
+              </ol>
+            </div>
+            <div class="help-card">
+              <h5>附件与排版</h5>
+              <ol class="help-list">
+                <li><b>图片</b>：工具栏插入，默认均衡压缩（正文文字仍清晰），可选清晰 / 极小；压缩在设备端完成。</li>
+                <li><b>录音</b>：默认均衡压缩约 32 kbps，单条最长 5 分钟；鸿蒙 / 安卓首次使用需授权麦克风。</li>
+                <li><b>四种视图</b>：富文本（所见即所得）、Markdown 源码、分栏（源码 + 实时预览）、仅预览；可在「外观与编辑」设默认视图。</li>
+                <li><b>撤销 / 重做</b>：工具栏 ↩ / ↪ 或 Ctrl+Z / Ctrl+Shift+Z；切换便签会重置撤销栈。</li>
+              </ol>
+            </div>
+            <div class="help-card">
+              <h5>常见问题</h5>
+              <ol class="help-list">
+                <li><b>便签变空白了？</b>：多为本地缓存未同步，先「立即同步」；若仍异常，用「数据与备份」导出后导入恢复，或联系 NAS 端从修订历史还原。</li>
+                <li><b>连不上 NAS？</b>：检查地址端口、账户密码与 CA 证书；壳内地址在「连接服务器」面板填写。</li>
+                <li><b>想换设备继续用？</b>：在新设备安装同一应用，用同一账户登录并导入加密备份即可无缝接入。</li>
+                <li><b>数据存在哪里？</b>：本机在应用私有目录（IndexedDB），NAS 在服务器数据库；两处都是密文，明文只在解锁期间存在内存。</li>
+              </ol>
             </div>
           </section>
         </div>

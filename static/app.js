@@ -243,7 +243,8 @@ const NN_ICONS = {
   folder: nnSvg('<path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>'),
   note: nnSvg('<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/>'),
   undo: nnSvg('<path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/>'),
-  redo: nnSvg('<path d="M21 7v6h-6"/><path d="M3 17a9 9 0 0 1 9-9 9 9 0 0 1 6 2.3L21 13"/>')
+  redo: nnSvg('<path d="M21 7v6h-6"/><path d="M3 17a9 9 0 0 1 9-9 9 9 0 0 1 6 2.3L21 13"/>'),
+  book: nnSvg('<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>')
 };
 function icon(name) { return NN_ICONS[name] || ''; }
 function hydrateIcons(root) {
@@ -5474,10 +5475,10 @@ window.addEventListener('offline', () => {
 
 const SETTINGS_PANEL_TITLES = {
   home: '设置',
-  account: '账户', sync: '连接服务器', appearance: '外观与编辑', data: '数据与备份', about: '关于'
+  account: '账户', sync: '连接服务器', appearance: '外观与编辑', data: '数据与备份', about: '关于', help: '使用说明'
 };
 
-// 设置页：卡片列表首页（home）↔ 五个子页。子页顶部出现「< 设置」返回按钮。
+// 设置页：卡片列表首页（home）↔ 六个子页。子页顶部出现「< 设置」返回按钮。
 // moveFocus 为 true 时把焦点移到新面板（鼠标点击也触发：面板换掉后原焦点
 // 元素可能已被 hidden 隐藏，焦点会掉回 body，键盘 Tab 会从头开始）。
 function showSettingsPanel(name, moveFocus) {

@@ -753,6 +753,20 @@ dialog input:focus, dialog select:focus { border-color: var(--primary); }
 .about-changelog-list .about-ver { flex: none; min-width: 44px; font-weight: 600; color: var(--primary); }
 .about-changelog-list .about-note { color: var(--muted); }
 
+/* 设置 → 使用说明：分组卡片 + 编号步骤列表 */
+.help-card { margin: 14px 0; padding: 16px 18px; border: 1px solid var(--border); border-radius: 12px; background: var(--panel); }
+.help-card h5 { margin: 0 0 10px; font-size: 13px; font-weight: 650; color: var(--text); }
+.help-list { list-style: none; margin: 0; padding: 0; counter-reset: help-step; }
+.help-list li { position: relative; padding: 6px 0 6px 30px; font-size: 12px; line-height: 1.7; color: var(--text-soft); border-bottom: 1px dashed var(--border); }
+.help-list li:last-child { border-bottom: 0; }
+.help-list li::before {
+  counter-increment: help-step; content: counter(help-step);
+  position: absolute; left: 0; top: 8px; width: 20px; height: 20px; border-radius: 6px;
+  background: var(--primary-soft); color: var(--primary); font-size: 11px; font-weight: 600;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.help-list li b { color: var(--text); font-weight: 650; }
+
 .context-menu {
   position: fixed; z-index: 250; min-width: 172px; padding: 6px;
   border: 1px solid var(--border); border-radius: 12px; background: var(--panel); box-shadow: var(--shadow-md);

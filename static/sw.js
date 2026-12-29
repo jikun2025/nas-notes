@@ -1,4 +1,4 @@
-const CACHE = 'nas-notes-v49';
+const CACHE = 'nas-notes-v50';
 const SHELL = [
   '/',
   '/index.html',

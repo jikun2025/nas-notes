@@ -22,12 +22,12 @@ function ok(name, fn) {
   catch (e) { console.error('  FAIL ' + name + ': ' + e.message); process.exitCode = 1; }
 }
 
-ok('设置为两级结构：卡片列表首页 + 五个子页', () => {
+ok('设置为两级结构：卡片列表首页 + 六个子页', () => {
   const nav = html.match(/data-settings-panel="/g) || [];
   const panels = html.match(/class="settings-panel"/g) || [];
-  // 首页 5 个入口 + 5 个子页面板（另有 home 面板本身，见下一断言）
-  assert.strictEqual(nav.length, 5);
-  assert.strictEqual(panels.length, 6);
+  // 首页 6 个入口 + 6 个子页面板（另有 home 面板本身，见下一断言）
+  assert.strictEqual(nav.length, 6);
+  assert.strictEqual(panels.length, 7);
   assert.match(html, /class="settings-group"/);
   assert.match(html, /class="settings-group-item"/);
   assert.match(html, /data-panel="home"/);
@@ -36,13 +36,32 @@ ok('设置为两级结构：卡片列表首页 + 五个子页', () => {
 
 ok('设置面板默认显示首页列表，子页默认隐藏', () => {
   const panels = html.match(/<section class="settings-panel"[^>]*>/g) || [];
-  assert.strictEqual(panels.length, 6);
+  assert.strictEqual(panels.length, 7);
   panels.forEach((tag, i) => {
     assert.strictEqual(/\shidden/.test(tag), i !== 0, 'panel ' + i + ' hidden 状态不对');
   });
   assert.match(app, /function showSettingsPanel\(name, moveFocus\)/);
   // 子页顶部有返回按钮，回到首页
   assert.match(app, /settingsBack\.addEventListener\('click'/);
+});
+
+ok('设置含「使用说明」面板：入口、标题与分组内容齐全', () => {
+  // 首页入口：book 图标 + help 面板链接
+  assert.match(html, /data-settings-panel="help"[\s\S]{0,200}data-icon="book"/);
+  // 面板本体 + 五个分组卡片
+  assert.match(html, /class="settings-panel" data-panel="help"/);
+  const helpPanel = html.slice(html.indexOf('data-panel="help"'), html.indexOf('</section>', html.indexOf('data-panel="help"')));
+  assert.strictEqual((helpPanel.match(/class="help-card"/g) || []).length, 5, 'help-card 应有 5 个分组');
+  assert.ok(helpPanel.indexOf('快速上手') >= 0, '缺少「快速上手」');
+  assert.ok(helpPanel.indexOf('加密与数据备份') >= 0, '缺少「加密与数据备份」');
+  assert.ok(helpPanel.indexOf('同步与多端使用') >= 0, '缺少「同步与多端使用」');
+  assert.ok(helpPanel.indexOf('附件与排版') >= 0, '缺少「附件与排版」');
+  assert.ok(helpPanel.indexOf('常见问题') >= 0, '缺少「常见问题」');
+  // 标题注册 + 图标定义 + 样式
+  assert.match(app, /help:\s*'使用说明'/);
+  assert.match(app, /book:\s*nnSvg\(/);
+  assert.match(css, /\.help-card\s*\{/);
+  assert.match(css, /\.help-list\s+li::before\s*\{/);
 });
 
 ok('外观设置含主题与编辑字号，保存写入本机', () => {
