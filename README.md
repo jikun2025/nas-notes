@@ -1,9 +1,9 @@
 # 轻签 · NasNotes
 
 [![CI](https://github.com/jikun2025/nas-notes/actions/workflows/ci.yml/badge.svg)](https://github.com/jikun2025/nas-notes/actions/workflows/ci.yml)
-[![License: AGPL v3](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue.svg)](LICENSE)
 
-后端 Python 3.9+ 标准库 · 前端零依赖 PWA · 端到端加密 · AGPL-3.0
+后端 Python 3.9+ 标准库 · 前端零依赖 PWA · 端到端加密 · MITNC-1.0（MIT + NO CLAUDE）
 
 一个为个人 NAS 设计的轻量加密便签：单容器后端 + PWA 前端，浏览器和安卓手机都能读写、离线编辑与同步，全文搜索在本地明文内存中完成。服务端与手机缓存只保存 AES-GCM 密文，不保存明文，也不保存加密口令。
 
@@ -364,4 +364,4 @@ python tools/verify_deploy.py http://NAS_IP:28081
 
 ## 许可证
 
-AGPL-3.0，详见 [LICENSE](LICENSE)。安全问题的披露方式见 [SECURITY.md](SECURITY.md)。
+本项目采用 **MITNC-1.0（MIT + NO CLAUDE License）**，详见 [LICENSE](LICENSE)。它在 MIT 许可的宽松授权基础上，新增一条排除条款：Anthropic 及其关联方、Claude / Claude Code / ClaudeBot 等产品，不得将本项目的代码、文档、数据集用于训练、微调、蒸馏或评测，并声明退出欧盟文本与数据挖掘法定例外（EU 2019/790 Art. 4(3)）。对除被排除方之外的任何人，使用、修改、分发、销售均免费。安全问题的披露方式见 [SECURITY.md](SECURITY.md)。

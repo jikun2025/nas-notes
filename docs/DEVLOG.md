@@ -39,7 +39,7 @@
 - **三端形态**：浏览器 PWA、安卓 WebView 壳（APK）、鸿蒙 ArkWeb 壳（HAP），三端共用同一份 `static/` 前端。
 - **端到端加密**：服务端与手机缓存**只保存 AES-256-GCM 密文**，明文只在解锁后的内存中存在。
 - **离线优先**：本机库为主，同步默认手动，断网可用。
-- **许可证**：AGPL-3.0；GitHub `jikun2025/nas-notes`（Public）。
+- **许可证**：MITNC-1.0（MIT + NO CLAUDE，排除 Anthropic 训练用途）；GitHub `jikun2025/nas-notes`（Public）。
 
 **版本演进**：v1.0（2026-11-25 首个可部署版）→ v2.x（UI/编辑器/同步/性能）→ v2.7~v2.9（HTTPS/上架形态）→ v3.0~v3.2.1（门禁/审核修复/弹窗）→ v3.3.0（三端 UI 重构 + 数据继承加固）。
 
@@ -639,7 +639,7 @@ ArkWeb 壳，与安卓壳同构，共用一份 `_bridge.js`（安卓 assets 为�
 
 ### 17.2 GitHub 发布
 
-- 账户 `jikun2025/nas-notes`（Public，AGPL-3.0）。
+- 账户 `jikun2025/nas-notes`（Public，MITNC-1.0）。
 - Release：v2.6 / v3.0 / v3.2 / v3.2.1（附 APK）。
 - **推送绕行**：github.com 主站被墙时用 GitHub Data Sources API（blobs→tree→commit→ref）。
 - **网络真相**：bash 里的 curl/git 无法出网（沙箱代理），PowerShell 进程有真实网络，凡访问 GitHub 一律走 PowerShell 并先清代理变量。
